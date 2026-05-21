@@ -1,0 +1,51 @@
+{
+  "upgrade": "02J-4",
+  "passed": true,
+  "cases": [
+    {
+      "id": "ar-agency-casablanca",
+      "required": [
+        "agency_service",
+        "casablanca",
+        "الدار البيضاء"
+      ],
+      "validated": true
+    },
+    {
+      "id": "ar-beauty-oujda",
+      "required": [
+        "medical_beauty",
+        "oujda",
+        "وجدة"
+      ],
+      "validated": true
+    },
+    {
+      "id": "fr-cleaning-agadir",
+      "required": [
+        "cleaning_service",
+        "agadir",
+        "Agadir"
+      ],
+      "validated": true
+    },
+    {
+      "id": "fr-restaurant-fes",
+      "required": [
+        "restaurant_food",
+        "fes",
+        "Fès"
+      ],
+      "validated": true
+    },
+    {
+      "id": "en-ecommerce-national",
+      "required": [
+        "ecommerce",
+        "Morocco-wide",
+        "national_online"
+      ],
+      "validated": true
+    }
+  ]
+}

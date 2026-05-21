@@ -1,0 +1,23 @@
+const fs = require('fs');
+const path = require('path');
+const root = path.resolve(__dirname, '..');
+const js = fs.readFileSync(path.join(root, 'assets/js/namaa.js'), 'utf8');
+const html = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
+function assert(condition, message){ if(!condition){ throw new Error(message); } }
+assert(html.includes('id="projectBuilderModal"'), 'index.html must contain the canonical projectBuilderModal');
+assert(!html.includes('id="projectPopup"'), 'legacy projectPopup markup should not be present');
+assert(!js.includes('initProjectPopup();'), 'legacy initProjectPopup must not be called');
+assert(js.includes("const BUILDER_SCHEMA_VERSION = 'namaa-builder-v2.1'"), 'canonical builder schema version is missing');
+assert(js.includes('function buildCanonicalBriefPayload()'), 'buildCanonicalBriefPayload helper is missing');
+assert(js.includes('function persistCanonicalBrief(payload)'), 'persistCanonicalBrief helper is missing');
+assert(js.includes("schemaVersion: BUILDER_SCHEMA_VERSION"), 'payload must include schemaVersion');
+assert(js.includes("source: 'projectBuilderModal'"), 'payload must include canonical source');
+assert(js.includes("stage: 'idea'"), 'payload must default hidden internal stage to idea');
+assert(js.includes("marketScope: isNational ? 'national_or_online' : 'local_or_regional'"), 'payload must include marketScope');
+assert(js.includes("localStorage.setItem('namaa_project_output_lang'"), 'output language compatibility key is missing');
+assert(js.includes("localStorage.setItem('namaa_react_dashboard_active_stage', 'concept')"), 'builder should prepare dashboard concept stage');
+assert(js.includes("sessionStorage.setItem('namaa_dashboard_open_stage01_once', '1')"), 'builder should set one-time Stage 01 session flag');
+const visibleStepsMatch = js.match(/function visibleSteps\(\)\{[\s\S]*?return steps;\n  \}/);
+assert(visibleStepsMatch, 'visibleSteps function was not found');
+assert(visibleStepsMatch[0].includes('const steps = [0,2,3];'), 'visibleSteps should skip removed project stage step 1');
+console.log('Fix 04 one builder state schema QA passed');

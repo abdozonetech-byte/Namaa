@@ -1,0 +1,1246 @@
+{
+  "version": "2.1.0",
+  "registryId": "morocco_regions_stage_01",
+  "title": "Morocco Regions Intelligence — Stage 01 Project Concept",
+  "purpose": "Give Namaa a Morocco-wide regional layer so Stage 01 can connect a project idea to the selected region before the city-level database is added.",
+  "lastReviewed": "2026-05-20",
+  "sourcePolicy": {
+    "principle": "Regional guidance is a strategic signal, not a guarantee of success, funding, eligibility, or demand.",
+    "mustUseSourceIds": [
+      "hcp_morocco_statistics",
+      "micepp_cri_regions_map",
+      "cri_invest_platform"
+    ],
+    "freshCheckRequiredFor": [
+      "exact funding amounts",
+      "eligibility",
+      "deadlines",
+      "live calls for projects",
+      "legal procedures",
+      "tax or authorization claims"
+    ],
+    "displayRule": "For dashboard cards, show short source names only. Exact program details require live verification.",
+    "nationalVsRegionalRule": "National sources support Morocco-wide claims; regional CRI sources support local/regional verification paths; city signals are directional only."
+  },
+  "nationalSupportLayer": {
+    "description": "National mechanisms that may apply across Morocco depending on legal status, project stage, sector, and eligibility.",
+    "sourceIds": [
+      "maroc_pme_pacte_tpme",
+      "cri_invest_platform",
+      "tamwilcom_financing_guarantees",
+      "forsa_program_faq",
+      "anapec_entrepreneuriat_autoentrepreneur",
+      "ompic_creation_company_brand",
+      "hcp_morocco_statistics",
+      "datareportal_morocco_digital",
+      "amdie_investment_charter"
+    ],
+    "agentInstruction": "Mention national sources as possible verification paths. Never imply automatic eligibility."
+  },
+  "regionScoringLegend": {
+    "strongFit": "Good regional signal for this project type, but still needs offer and competitor validation.",
+    "promisingValidate": "Potential exists, but the founder should test local demand before investing heavily.",
+    "careful": "The project may work, but the first version should be smaller, more focused, or target a broader market.",
+    "onlineNational": "Best considered as a national/online project rather than only a city project."
+  },
+  "regions": [
+    {
+      "id": "casablanca_settat",
+      "name": {
+        "ar": "الدار البيضاء-سطات",
+        "fr": "Casablanca-Settat",
+        "en": "Casablanca-Settat"
+      },
+      "keywords": [
+        "casablanca settat",
+        "casablanca-settat",
+        "casablanca-settat",
+        "الدار البيضاء-سطات"
+      ],
+      "mainCities": [
+        "Casablanca",
+        "Mohammedia",
+        "El Jadida",
+        "Settat",
+        "Berrechid",
+        "Benslimane",
+        "Sidi Bennour",
+        "Nouaceur",
+        "Mediouna"
+      ],
+      "profile": {
+        "ar": "أكبر قطب اقتصادي ومالي وصناعي وخدماتي بالمغرب، مناسب للمشاريع ذات الطلب المرتفع والمنافسة القوية.",
+        "fr": "Premier pôle économique, financier, industriel et serviciel du Maroc, avec une forte demande mais aussi une concurrence élevée.",
+        "en": "Morocco’s leading economic, financial, industrial, and service hub, with strong demand and strong competition."
+      },
+      "bestFitProjectTags": [
+        "b2b_services",
+        "real_estate",
+        "health_beauty",
+        "education_training",
+        "ecommerce",
+        "industry",
+        "logistics",
+        "restaurant_food"
+      ],
+      "carefulProjectTags": [
+        "generic_agencies_without_positioning",
+        "low_trust_services_without_proof",
+        "premium_offers_without_differentiation"
+      ],
+      "opportunitySignals": [
+        {
+          "ar": "ربط الفكرة بالطلب الجهوي قبل توسيع الاستثمار.",
+          "fr": "Relier l’idée à la demande régionale avant d’élargir l’investissement.",
+          "en": "Connect the idea to regional demand before expanding investment."
+        },
+        {
+          "ar": "استعمال CRI والبيانات الرسمية للتحقق من المسار المحلي.",
+          "fr": "Utiliser le CRI et les données officielles pour vérifier le parcours local.",
+          "en": "Use the regional CRI and official data to verify the local path."
+        }
+      ],
+      "riskSignals": [
+        {
+          "ar": "المنافسة أو حجم الطلب يختلف داخل نفس الجهة بين المدن.",
+          "fr": "La concurrence et la demande varient entre les villes d’une même région.",
+          "en": "Competition and demand vary between cities within the same region."
+        },
+        {
+          "ar": "أي دعم أو تمويل يحتاج تحقق مباشر قبل عرضه كحقيقة.",
+          "fr": "Tout soutien ou financement doit être vérifié en direct avant d’être présenté comme un fait.",
+          "en": "Any support or financing needs live verification before being presented as fact."
+        }
+      ],
+      "sourceIds": [
+        "hcp_morocco_statistics",
+        "cri_invest_platform",
+        "micepp_cri_regions_map",
+        "casainvest_kit_accompagnement",
+        "region_cri_casablanca_settat"
+      ],
+      "stage01Use": [
+        "regional_opportunity",
+        "local_fit",
+        "support_direction",
+        "risk_control"
+      ],
+      "agentInstruction": "Use this region as a strategic context layer. Combine it with the project category, future city profile, and national support layer. Avoid absolute success/failure claims.",
+      "regionalSupportLayer": {
+        "primarySourceId": "region_cri_casablanca_settat",
+        "sourceName": {
+          "ar": "CRI الدار البيضاء-سطات / CasaInvest",
+          "fr": "CRI Casablanca-Settat / CasaInvest",
+          "en": "Casablanca-Settat RIC / CasaInvest"
+        },
+        "role": "Regional verification and orientation path for local investment, support, procedures, and territorial opportunities.",
+        "agentInstruction": "Mention as a checkpoint/source to verify local/regional project path. Do not infer exact program eligibility without live verification."
+      },
+      "hubCity": {
+        "id": "casablanca",
+        "name": {
+          "ar": "الدار البيضاء",
+          "fr": "Casablanca",
+          "en": "Casablanca"
+        },
+        "role": "main_reference_city_for_popup_distances"
+      },
+      "distancePolicy": "Use approximate road distance from the regional hub only as orientation in the popup and local context. Do not present it as exact navigation distance."
+    },
+    {
+      "id": "rabat_sale_kenitra",
+      "name": {
+        "ar": "الرباط-سلا-القنيطرة",
+        "fr": "Rabat-Salé-Kénitra",
+        "en": "Rabat-Salé-Kénitra"
+      },
+      "keywords": [
+        "rabat sale kenitra",
+        "rabat-salé-kénitra",
+        "rabat-salé-kénitra",
+        "الرباط-سلا-القنيطرة"
+      ],
+      "mainCities": [
+        "Rabat",
+        "Salé",
+        "Kénitra",
+        "Témara",
+        "Skhirate",
+        "Sidi Slimane",
+        "Sidi Kacem",
+        "Khemisset"
+      ],
+      "profile": {
+        "ar": "جهة مؤسساتية وإدارية وتعليمية وصناعية ناشئة، مناسبة للخدمات المهنية، التعليم، الصحة، والمشاريع التي تحتاج ثقة وتنظيم.",
+        "fr": "Région institutionnelle, administrative, éducative et industrielle, adaptée aux services professionnels, à l’éducation, à la santé et aux projets fondés sur la confiance.",
+        "en": "Institutional, administrative, education, and growing industrial region, suitable for professional services, education, health, and trust-led projects."
+      },
+      "bestFitProjectTags": [
+        "professional_services",
+        "education_training",
+        "health_beauty",
+        "public_private_services",
+        "industry",
+        "local_services",
+        "ecommerce"
+      ],
+      "carefulProjectTags": [
+        "informal_positioning",
+        "offers_without_clear_credentials",
+        "high_price_services_without_trust"
+      ],
+      "opportunitySignals": [
+        {
+          "ar": "ربط الفكرة بالطلب الجهوي قبل توسيع الاستثمار.",
+          "fr": "Relier l’idée à la demande régionale avant d’élargir l’investissement.",
+          "en": "Connect the idea to regional demand before expanding investment."
+        },
+        {
+          "ar": "استعمال CRI والبيانات الرسمية للتحقق من المسار المحلي.",
+          "fr": "Utiliser le CRI et les données officielles pour vérifier le parcours local.",
+          "en": "Use the regional CRI and official data to verify the local path."
+        }
+      ],
+      "riskSignals": [
+        {
+          "ar": "المنافسة أو حجم الطلب يختلف داخل نفس الجهة بين المدن.",
+          "fr": "La concurrence et la demande varient entre les villes d’une même région.",
+          "en": "Competition and demand vary between cities within the same region."
+        },
+        {
+          "ar": "أي دعم أو تمويل يحتاج تحقق مباشر قبل عرضه كحقيقة.",
+          "fr": "Tout soutien ou financement doit être vérifié en direct avant d’être présenté comme un fait.",
+          "en": "Any support or financing needs live verification before being presented as fact."
+        }
+      ],
+      "sourceIds": [
+        "hcp_morocco_statistics",
+        "cri_invest_platform",
+        "micepp_cri_regions_map",
+        "micepp_cri_regions_map",
+        "region_cri_rabat_sale_kenitra"
+      ],
+      "stage01Use": [
+        "regional_opportunity",
+        "local_fit",
+        "support_direction",
+        "risk_control"
+      ],
+      "agentInstruction": "Use this region as a strategic context layer. Combine it with the project category, future city profile, and national support layer. Avoid absolute success/failure claims.",
+      "regionalSupportLayer": {
+        "primarySourceId": "region_cri_rabat_sale_kenitra",
+        "sourceName": {
+          "ar": "CRI الرباط-سلا-القنيطرة",
+          "fr": "CRI Rabat-Salé-Kénitra",
+          "en": "Rabat-Salé-Kénitra RIC"
+        },
+        "role": "Regional verification and orientation path for local investment, support, procedures, and territorial opportunities.",
+        "agentInstruction": "Mention as a checkpoint/source to verify local/regional project path. Do not infer exact program eligibility without live verification."
+      },
+      "hubCity": {
+        "id": "rabat",
+        "name": {
+          "ar": "الرباط",
+          "fr": "Rabat",
+          "en": "Rabat"
+        },
+        "role": "main_reference_city_for_popup_distances"
+      },
+      "distancePolicy": "Use approximate road distance from the regional hub only as orientation in the popup and local context. Do not present it as exact navigation distance."
+    },
+    {
+      "id": "marrakech_safi",
+      "name": {
+        "ar": "مراكش-آسفي",
+        "fr": "Marrakech-Safi",
+        "en": "Marrakech-Safi"
+      },
+      "keywords": [
+        "marrakech safi",
+        "marrakech-safi",
+        "marrakech-safi",
+        "مراكش-آسفي"
+      ],
+      "mainCities": [
+        "Marrakech",
+        "Safi",
+        "Essaouira",
+        "Chichaoua",
+        "El Kelaa des Sraghna",
+        "Youssoufia",
+        "Rehamna",
+        "Al Haouz"
+      ],
+      "profile": {
+        "ar": "جهة قوية في السياحة، الضيافة، المطاعم، الرفاه، الصناعات التقليدية وبعض الأنشطة الصناعية والفلاحية.",
+        "fr": "Région forte en tourisme, hospitalité, restauration, bien-être, artisanat, et certaines activités industrielles et agricoles.",
+        "en": "Region strong in tourism, hospitality, food, wellness, crafts, and selected industrial/agricultural activities."
+      },
+      "bestFitProjectTags": [
+        "tourism_services",
+        "restaurant_food",
+        "beauty_wellness",
+        "crafts_local_products",
+        "real_estate",
+        "events",
+        "agri_food"
+      ],
+      "carefulProjectTags": [
+        "tourism_only_offers_without_seasonality_plan",
+        "luxury_services_without_targeting",
+        "generic_food_concepts_in_crowded_zones"
+      ],
+      "opportunitySignals": [
+        {
+          "ar": "ربط الفكرة بالطلب الجهوي قبل توسيع الاستثمار.",
+          "fr": "Relier l’idée à la demande régionale avant d’élargir l’investissement.",
+          "en": "Connect the idea to regional demand before expanding investment."
+        },
+        {
+          "ar": "استعمال CRI والبيانات الرسمية للتحقق من المسار المحلي.",
+          "fr": "Utiliser le CRI et les données officielles pour vérifier le parcours local.",
+          "en": "Use the regional CRI and official data to verify the local path."
+        }
+      ],
+      "riskSignals": [
+        {
+          "ar": "المنافسة أو حجم الطلب يختلف داخل نفس الجهة بين المدن.",
+          "fr": "La concurrence et la demande varient entre les villes d’une même région.",
+          "en": "Competition and demand vary between cities within the same region."
+        },
+        {
+          "ar": "أي دعم أو تمويل يحتاج تحقق مباشر قبل عرضه كحقيقة.",
+          "fr": "Tout soutien ou financement doit être vérifié en direct avant d’être présenté comme un fait.",
+          "en": "Any support or financing needs live verification before being presented as fact."
+        }
+      ],
+      "sourceIds": [
+        "hcp_morocco_statistics",
+        "cri_invest_platform",
+        "micepp_cri_regions_map",
+        "micepp_cri_regions_map",
+        "region_cri_marrakech_safi"
+      ],
+      "stage01Use": [
+        "regional_opportunity",
+        "local_fit",
+        "support_direction",
+        "risk_control"
+      ],
+      "agentInstruction": "Use this region as a strategic context layer. Combine it with the project category, future city profile, and national support layer. Avoid absolute success/failure claims.",
+      "regionalSupportLayer": {
+        "primarySourceId": "region_cri_marrakech_safi",
+        "sourceName": {
+          "ar": "CRI مراكش-آسفي",
+          "fr": "CRI Marrakech-Safi",
+          "en": "Marrakech-Safi RIC"
+        },
+        "role": "Regional verification and orientation path for local investment, support, procedures, and territorial opportunities.",
+        "agentInstruction": "Mention as a checkpoint/source to verify local/regional project path. Do not infer exact program eligibility without live verification."
+      },
+      "hubCity": {
+        "id": "marrakech",
+        "name": {
+          "ar": "مراكش",
+          "fr": "Marrakech",
+          "en": "Marrakesh"
+        },
+        "role": "main_reference_city_for_popup_distances"
+      },
+      "distancePolicy": "Use approximate road distance from the regional hub only as orientation in the popup and local context. Do not present it as exact navigation distance."
+    },
+    {
+      "id": "fes_meknes",
+      "name": {
+        "ar": "فاس-مكناس",
+        "fr": "Fès-Meknès",
+        "en": "Fès-Meknès"
+      },
+      "keywords": [
+        "fes meknes",
+        "fès-meknès",
+        "fès-meknès",
+        "فاس-مكناس"
+      ],
+      "mainCities": [
+        "Fès",
+        "Meknès",
+        "Ifrane",
+        "Sefrou",
+        "Taza",
+        "Taounate",
+        "El Hajeb",
+        "Boulemane",
+        "Moulay Yacoub"
+      ],
+      "profile": {
+        "ar": "جهة ذات عمق ثقافي وتعليمي وفلاحي وسياحي، مناسبة للتعليم، المنتجات المحلية، السياحة الثقافية، والخدمات المنظمة.",
+        "fr": "Région à fort capital culturel, éducatif, agricole et touristique, adaptée à l’éducation, aux produits locaux, au tourisme culturel et aux services structurés.",
+        "en": "Region with strong cultural, education, agricultural, and tourism assets, suited to education, local products, cultural tourism, and organized services."
+      },
+      "bestFitProjectTags": [
+        "education_training",
+        "tourism_culture",
+        "local_products",
+        "restaurant_food",
+        "agri_food",
+        "health_beauty",
+        "crafts"
+      ],
+      "carefulProjectTags": [
+        "premium_offers_without_local_trust",
+        "copy_paste_ecommerce_without_supply_advantage",
+        "undifferentiated_training_centers"
+      ],
+      "opportunitySignals": [
+        {
+          "ar": "ربط الفكرة بالطلب الجهوي قبل توسيع الاستثمار.",
+          "fr": "Relier l’idée à la demande régionale avant d’élargir l’investissement.",
+          "en": "Connect the idea to regional demand before expanding investment."
+        },
+        {
+          "ar": "استعمال CRI والبيانات الرسمية للتحقق من المسار المحلي.",
+          "fr": "Utiliser le CRI et les données officielles pour vérifier le parcours local.",
+          "en": "Use the regional CRI and official data to verify the local path."
+        }
+      ],
+      "riskSignals": [
+        {
+          "ar": "المنافسة أو حجم الطلب يختلف داخل نفس الجهة بين المدن.",
+          "fr": "La concurrence et la demande varient entre les villes d’une même région.",
+          "en": "Competition and demand vary between cities within the same region."
+        },
+        {
+          "ar": "أي دعم أو تمويل يحتاج تحقق مباشر قبل عرضه كحقيقة.",
+          "fr": "Tout soutien ou financement doit être vérifié en direct avant d’être présenté comme un fait.",
+          "en": "Any support or financing needs live verification before being presented as fact."
+        }
+      ],
+      "sourceIds": [
+        "hcp_morocco_statistics",
+        "cri_invest_platform",
+        "micepp_cri_regions_map",
+        "micepp_cri_regions_map",
+        "region_cri_fes_meknes"
+      ],
+      "stage01Use": [
+        "regional_opportunity",
+        "local_fit",
+        "support_direction",
+        "risk_control"
+      ],
+      "agentInstruction": "Use this region as a strategic context layer. Combine it with the project category, future city profile, and national support layer. Avoid absolute success/failure claims.",
+      "regionalSupportLayer": {
+        "primarySourceId": "region_cri_fes_meknes",
+        "sourceName": {
+          "ar": "CRI فاس-مكناس",
+          "fr": "CRI Fès-Meknès",
+          "en": "Fès-Meknès RIC"
+        },
+        "role": "Regional verification and orientation path for local investment, support, procedures, and territorial opportunities.",
+        "agentInstruction": "Mention as a checkpoint/source to verify local/regional project path. Do not infer exact program eligibility without live verification."
+      },
+      "hubCity": {
+        "id": "fes",
+        "name": {
+          "ar": "فاس",
+          "fr": "Fès",
+          "en": "Fez"
+        },
+        "role": "main_reference_city_for_popup_distances"
+      },
+      "distancePolicy": "Use approximate road distance from the regional hub only as orientation in the popup and local context. Do not present it as exact navigation distance."
+    },
+    {
+      "id": "souss_massa",
+      "name": {
+        "ar": "سوس-ماسة",
+        "fr": "Souss-Massa",
+        "en": "Souss-Massa"
+      },
+      "keywords": [
+        "souss massa",
+        "souss-massa",
+        "souss-massa",
+        "سوس-ماسة"
+      ],
+      "mainCities": [
+        "Agadir",
+        "Inezgane",
+        "Aït Melloul",
+        "Taroudant",
+        "Tiznit",
+        "Tata",
+        "Chtouka Aït Baha"
+      ],
+      "profile": {
+        "ar": "جهة مرتبطة بالسياحة، الفلاحة، الصيد، الصناعات الغذائية، والخدمات المحلية، مع فرص قوية للمنتجات الجهوية والتجارب السياحية.",
+        "fr": "Région liée au tourisme, à l’agriculture, à la pêche, à l’agro-industrie et aux services locaux, avec un potentiel pour les produits régionaux et les expériences touristiques.",
+        "en": "Region tied to tourism, agriculture, fishing, agri-food, and local services, with potential for regional products and tourism experiences."
+      },
+      "bestFitProjectTags": [
+        "tourism_services",
+        "agri_business",
+        "agri_food",
+        "restaurant_food",
+        "beauty_wellness",
+        "local_services",
+        "ecommerce_local_products",
+        "fishing_related"
+      ],
+      "carefulProjectTags": [
+        "high_end_b2b_without_national_target",
+        "seasonal_tourism_without_low_season_plan",
+        "generic_local_services_without_reviews"
+      ],
+      "opportunitySignals": [
+        {
+          "ar": "ربط الفكرة بالطلب الجهوي قبل توسيع الاستثمار.",
+          "fr": "Relier l’idée à la demande régionale avant d’élargir l’investissement.",
+          "en": "Connect the idea to regional demand before expanding investment."
+        },
+        {
+          "ar": "استعمال CRI والبيانات الرسمية للتحقق من المسار المحلي.",
+          "fr": "Utiliser le CRI et les données officielles pour vérifier le parcours local.",
+          "en": "Use the regional CRI and official data to verify the local path."
+        }
+      ],
+      "riskSignals": [
+        {
+          "ar": "المنافسة أو حجم الطلب يختلف داخل نفس الجهة بين المدن.",
+          "fr": "La concurrence et la demande varient entre les villes d’une même région.",
+          "en": "Competition and demand vary between cities within the same region."
+        },
+        {
+          "ar": "أي دعم أو تمويل يحتاج تحقق مباشر قبل عرضه كحقيقة.",
+          "fr": "Tout soutien ou financement doit être vérifié en direct avant d’être présenté comme un fait.",
+          "en": "Any support or financing needs live verification before being presented as fact."
+        }
+      ],
+      "sourceIds": [
+        "hcp_morocco_statistics",
+        "cri_invest_platform",
+        "micepp_cri_regions_map",
+        "micepp_cri_regions_map",
+        "region_cri_souss_massa"
+      ],
+      "stage01Use": [
+        "regional_opportunity",
+        "local_fit",
+        "support_direction",
+        "risk_control"
+      ],
+      "agentInstruction": "Use this region as a strategic context layer. Combine it with the project category, future city profile, and national support layer. Avoid absolute success/failure claims.",
+      "regionalSupportLayer": {
+        "primarySourceId": "region_cri_souss_massa",
+        "sourceName": {
+          "ar": "CRI سوس-ماسة / Agadir Invest",
+          "fr": "CRI Souss-Massa / Agadir Invest",
+          "en": "Souss-Massa RIC / Agadir Invest"
+        },
+        "role": "Regional verification and orientation path for local investment, support, procedures, and territorial opportunities.",
+        "agentInstruction": "Mention as a checkpoint/source to verify local/regional project path. Do not infer exact program eligibility without live verification."
+      },
+      "hubCity": {
+        "id": "agadir",
+        "name": {
+          "ar": "أكادير",
+          "fr": "Agadir",
+          "en": "Agadir"
+        },
+        "role": "main_reference_city_for_popup_distances"
+      },
+      "distancePolicy": "Use approximate road distance from the regional hub only as orientation in the popup and local context. Do not present it as exact navigation distance."
+    },
+    {
+      "id": "oriental",
+      "name": {
+        "ar": "الشرق",
+        "fr": "L’Oriental",
+        "en": "Oriental"
+      },
+      "keywords": [
+        "oriental",
+        "l’oriental",
+        "oriental",
+        "الشرق"
+      ],
+      "mainCities": [
+        "Oujda",
+        "Nador",
+        "Berkane",
+        "Taourirt",
+        "Driouch",
+        "Jerada",
+        "Guercif",
+        "Figuig"
+      ],
+      "profile": {
+        "ar": "جهة حدودية وساحلية وفلاحية وتجارية، فيها فرص في الخدمات المحلية، التجارة، السياحة، الفلاحة، وربط العرض بالسوق الوطني أو الجالية.",
+        "fr": "Région frontalière, littorale, agricole et commerciale, avec des opportunités dans les services locaux, le commerce, le tourisme, l’agriculture et la diaspora.",
+        "en": "Border, coastal, agricultural, and commercial region with opportunities in local services, trade, tourism, agriculture, and diaspora-linked offers."
+      },
+      "bestFitProjectTags": [
+        "local_services",
+        "commerce",
+        "tourism_services",
+        "agri_business",
+        "restaurant_food",
+        "health_beauty",
+        "diaspora_services",
+        "ecommerce"
+      ],
+      "carefulProjectTags": [
+        "projects_depending_only_on_local_premium_demand",
+        "b2b_saas_without_national_scope",
+        "offers_without_distribution_plan"
+      ],
+      "opportunitySignals": [
+        {
+          "ar": "ربط الفكرة بالطلب الجهوي قبل توسيع الاستثمار.",
+          "fr": "Relier l’idée à la demande régionale avant d’élargir l’investissement.",
+          "en": "Connect the idea to regional demand before expanding investment."
+        },
+        {
+          "ar": "استعمال CRI والبيانات الرسمية للتحقق من المسار المحلي.",
+          "fr": "Utiliser le CRI et les données officielles pour vérifier le parcours local.",
+          "en": "Use the regional CRI and official data to verify the local path."
+        }
+      ],
+      "riskSignals": [
+        {
+          "ar": "المنافسة أو حجم الطلب يختلف داخل نفس الجهة بين المدن.",
+          "fr": "La concurrence et la demande varient entre les villes d’une même région.",
+          "en": "Competition and demand vary between cities within the same region."
+        },
+        {
+          "ar": "أي دعم أو تمويل يحتاج تحقق مباشر قبل عرضه كحقيقة.",
+          "fr": "Tout soutien ou financement doit être vérifié en direct avant d’être présenté comme un fait.",
+          "en": "Any support or financing needs live verification before being presented as fact."
+        }
+      ],
+      "sourceIds": [
+        "hcp_morocco_statistics",
+        "cri_invest_platform",
+        "micepp_cri_regions_map",
+        "micepp_cri_regions_map",
+        "region_cri_oriental"
+      ],
+      "stage01Use": [
+        "regional_opportunity",
+        "local_fit",
+        "support_direction",
+        "risk_control"
+      ],
+      "agentInstruction": "Use this region as a strategic context layer. Combine it with the project category, future city profile, and national support layer. Avoid absolute success/failure claims.",
+      "regionalSupportLayer": {
+        "primarySourceId": "region_cri_oriental",
+        "sourceName": {
+          "ar": "CRI الشرق / Oriental Invest",
+          "fr": "CRI Oriental / Oriental Invest",
+          "en": "Oriental RIC / Oriental Invest"
+        },
+        "role": "Regional verification and orientation path for local investment, support, procedures, and territorial opportunities.",
+        "agentInstruction": "Mention as a checkpoint/source to verify local/regional project path. Do not infer exact program eligibility without live verification."
+      },
+      "hubCity": {
+        "id": "oujda",
+        "name": {
+          "ar": "وجدة",
+          "fr": "Oujda",
+          "en": "Oujda"
+        },
+        "role": "main_reference_city_for_popup_distances"
+      },
+      "distancePolicy": "Use approximate road distance from the regional hub only as orientation in the popup and local context. Do not present it as exact navigation distance."
+    },
+    {
+      "id": "tanger_tetouan_al_hoceima",
+      "name": {
+        "ar": "طنجة-تطوان-الحسيمة",
+        "fr": "Tanger-Tétouan-Al Hoceïma",
+        "en": "Tangier-Tetouan-Al Hoceima"
+      },
+      "keywords": [
+        "tanger tetouan al hoceima",
+        "tanger-tétouan-al hoceïma",
+        "tangier-tetouan-al hoceima",
+        "طنجة-تطوان-الحسيمة"
+      ],
+      "mainCities": [
+        "Tanger",
+        "Tétouan",
+        "Al Hoceïma",
+        "Larache",
+        "Ksar El Kébir",
+        "Chefchaouen",
+        "M'diq",
+        "Fnideq",
+        "Ouezzane"
+      ],
+      "profile": {
+        "ar": "جهة قوية في الصناعة، اللوجستيك، الموانئ، السياحة الشمالية، والخدمات المرتبطة بالتجارة والتنقل.",
+        "fr": "Région forte en industrie, logistique, ports, tourisme du Nord et services liés au commerce et à la mobilité.",
+        "en": "Region strong in industry, logistics, ports, northern tourism, and services linked to trade and mobility."
+      },
+      "bestFitProjectTags": [
+        "industry_services",
+        "logistics",
+        "tourism_services",
+        "restaurant_food",
+        "real_estate",
+        "local_services",
+        "b2b_services",
+        "ecommerce"
+      ],
+      "carefulProjectTags": [
+        "generic_real_estate_without_trust",
+        "tourism_without_location_strategy",
+        "small_b2b_without_industrial_angle"
+      ],
+      "opportunitySignals": [
+        {
+          "ar": "ربط الفكرة بالطلب الجهوي قبل توسيع الاستثمار.",
+          "fr": "Relier l’idée à la demande régionale avant d’élargir l’investissement.",
+          "en": "Connect the idea to regional demand before expanding investment."
+        },
+        {
+          "ar": "استعمال CRI والبيانات الرسمية للتحقق من المسار المحلي.",
+          "fr": "Utiliser le CRI et les données officielles pour vérifier le parcours local.",
+          "en": "Use the regional CRI and official data to verify the local path."
+        }
+      ],
+      "riskSignals": [
+        {
+          "ar": "المنافسة أو حجم الطلب يختلف داخل نفس الجهة بين المدن.",
+          "fr": "La concurrence et la demande varient entre les villes d’une même région.",
+          "en": "Competition and demand vary between cities within the same region."
+        },
+        {
+          "ar": "أي دعم أو تمويل يحتاج تحقق مباشر قبل عرضه كحقيقة.",
+          "fr": "Tout soutien ou financement doit être vérifié en direct avant d’être présenté comme un fait.",
+          "en": "Any support or financing needs live verification before being presented as fact."
+        }
+      ],
+      "sourceIds": [
+        "hcp_morocco_statistics",
+        "cri_invest_platform",
+        "micepp_cri_regions_map",
+        "micepp_cri_regions_map",
+        "region_cri_tanger_tetouan_al_hoceima"
+      ],
+      "stage01Use": [
+        "regional_opportunity",
+        "local_fit",
+        "support_direction",
+        "risk_control"
+      ],
+      "agentInstruction": "Use this region as a strategic context layer. Combine it with the project category, future city profile, and national support layer. Avoid absolute success/failure claims.",
+      "regionalSupportLayer": {
+        "primarySourceId": "region_cri_tanger_tetouan_al_hoceima",
+        "sourceName": {
+          "ar": "CRI طنجة-تطوان-الحسيمة",
+          "fr": "CRI Tanger-Tétouan-Al Hoceïma",
+          "en": "Tangier-Tetouan-Al Hoceima RIC"
+        },
+        "role": "Regional verification and orientation path for local investment, support, procedures, and territorial opportunities.",
+        "agentInstruction": "Mention as a checkpoint/source to verify local/regional project path. Do not infer exact program eligibility without live verification."
+      },
+      "hubCity": {
+        "id": "tanger",
+        "name": {
+          "ar": "طنجة",
+          "fr": "Tanger",
+          "en": "Tangier"
+        },
+        "role": "main_reference_city_for_popup_distances"
+      },
+      "distancePolicy": "Use approximate road distance from the regional hub only as orientation in the popup and local context. Do not present it as exact navigation distance."
+    },
+    {
+      "id": "beni_mellal_khenifra",
+      "name": {
+        "ar": "بني ملال-خنيفرة",
+        "fr": "Béni Mellal-Khénifra",
+        "en": "Beni Mellal-Khenifra"
+      },
+      "keywords": [
+        "beni mellal khenifra",
+        "béni mellal-khénifra",
+        "beni mellal-khenifra",
+        "بني ملال-خنيفرة"
+      ],
+      "mainCities": [
+        "Béni Mellal",
+        "Khénifra",
+        "Khouribga",
+        "Fquih Ben Salah",
+        "Azilal"
+      ],
+      "profile": {
+        "ar": "جهة داخلية ذات وزن فلاحي وموارد طبيعية ومدن متوسطة، مناسبة للخدمات المحلية، الفلاحة، التعليم، والتجارة الجهوية.",
+        "fr": "Région intérieure à potentiel agricole, ressources naturelles et villes moyennes, adaptée aux services locaux, à l’agriculture, à l’éducation et au commerce régional.",
+        "en": "Interior region with agricultural strength, natural resources, and mid-sized cities, suited to local services, agriculture, education, and regional trade."
+      },
+      "bestFitProjectTags": [
+        "agri_business",
+        "local_services",
+        "education_training",
+        "commerce",
+        "health_beauty",
+        "restaurant_food",
+        "local_products"
+      ],
+      "carefulProjectTags": [
+        "luxury_only_offers_without_affordability_test",
+        "niche_services_without_demand_validation",
+        "online_projects_without_distribution"
+      ],
+      "opportunitySignals": [
+        {
+          "ar": "ربط الفكرة بالطلب الجهوي قبل توسيع الاستثمار.",
+          "fr": "Relier l’idée à la demande régionale avant d’élargir l’investissement.",
+          "en": "Connect the idea to regional demand before expanding investment."
+        },
+        {
+          "ar": "استعمال CRI والبيانات الرسمية للتحقق من المسار المحلي.",
+          "fr": "Utiliser le CRI et les données officielles pour vérifier le parcours local.",
+          "en": "Use the regional CRI and official data to verify the local path."
+        }
+      ],
+      "riskSignals": [
+        {
+          "ar": "المنافسة أو حجم الطلب يختلف داخل نفس الجهة بين المدن.",
+          "fr": "La concurrence et la demande varient entre les villes d’une même région.",
+          "en": "Competition and demand vary between cities within the same region."
+        },
+        {
+          "ar": "أي دعم أو تمويل يحتاج تحقق مباشر قبل عرضه كحقيقة.",
+          "fr": "Tout soutien ou financement doit être vérifié en direct avant d’être présenté comme un fait.",
+          "en": "Any support or financing needs live verification before being presented as fact."
+        }
+      ],
+      "sourceIds": [
+        "hcp_morocco_statistics",
+        "cri_invest_platform",
+        "micepp_cri_regions_map",
+        "micepp_cri_regions_map",
+        "region_cri_beni_mellal_khenifra"
+      ],
+      "stage01Use": [
+        "regional_opportunity",
+        "local_fit",
+        "support_direction",
+        "risk_control"
+      ],
+      "agentInstruction": "Use this region as a strategic context layer. Combine it with the project category, future city profile, and national support layer. Avoid absolute success/failure claims.",
+      "regionalSupportLayer": {
+        "primarySourceId": "region_cri_beni_mellal_khenifra",
+        "sourceName": {
+          "ar": "CRI بني ملال-خنيفرة",
+          "fr": "CRI Béni Mellal-Khénifra",
+          "en": "Béni Mellal-Khénifra RIC"
+        },
+        "role": "Regional verification and orientation path for local investment, support, procedures, and territorial opportunities.",
+        "agentInstruction": "Mention as a checkpoint/source to verify local/regional project path. Do not infer exact program eligibility without live verification."
+      },
+      "hubCity": {
+        "id": "beni_mellal",
+        "name": {
+          "ar": "بني ملال",
+          "fr": "Béni Mellal",
+          "en": "Beni Mellal"
+        },
+        "role": "main_reference_city_for_popup_distances"
+      },
+      "distancePolicy": "Use approximate road distance from the regional hub only as orientation in the popup and local context. Do not present it as exact navigation distance."
+    },
+    {
+      "id": "draa_tafilalet",
+      "name": {
+        "ar": "درعة-تافيلالت",
+        "fr": "Drâa-Tafilalet",
+        "en": "Draa-Tafilalet"
+      },
+      "keywords": [
+        "draa tafilalet",
+        "drâa-tafilalet",
+        "draa-tafilalet",
+        "درعة-تافيلالت"
+      ],
+      "mainCities": [
+        "Errachidia",
+        "Ouarzazate",
+        "Zagora",
+        "Tinghir",
+        "Midelt"
+      ],
+      "profile": {
+        "ar": "جهة صحراوية وواحاتية وسياحية وفلاحية، مناسبة للسياحة التجريبية، المنتجات المحلية، الخدمات القريبة، والمشاريع المرتبطة بالتراث والطبيعة.",
+        "fr": "Région saharienne, oasienne, touristique et agricole, adaptée au tourisme expérientiel, aux produits locaux, aux services de proximité et aux projets liés au patrimoine/nature.",
+        "en": "Saharan, oasis, tourism, and agricultural region, suited to experiential tourism, local products, nearby services, and heritage/nature projects."
+      },
+      "bestFitProjectTags": [
+        "tourism_experience",
+        "local_products",
+        "agri_business",
+        "restaurant_food",
+        "crafts",
+        "local_services",
+        "eco_tourism"
+      ],
+      "carefulProjectTags": [
+        "projects_requiring_dense_urban_demand",
+        "premium_services_without_tourist_or_online_target",
+        "logistics_heavy_ecommerce_without_plan"
+      ],
+      "opportunitySignals": [
+        {
+          "ar": "ربط الفكرة بالطلب الجهوي قبل توسيع الاستثمار.",
+          "fr": "Relier l’idée à la demande régionale avant d’élargir l’investissement.",
+          "en": "Connect the idea to regional demand before expanding investment."
+        },
+        {
+          "ar": "استعمال CRI والبيانات الرسمية للتحقق من المسار المحلي.",
+          "fr": "Utiliser le CRI et les données officielles pour vérifier le parcours local.",
+          "en": "Use the regional CRI and official data to verify the local path."
+        }
+      ],
+      "riskSignals": [
+        {
+          "ar": "المنافسة أو حجم الطلب يختلف داخل نفس الجهة بين المدن.",
+          "fr": "La concurrence et la demande varient entre les villes d’une même région.",
+          "en": "Competition and demand vary between cities within the same region."
+        },
+        {
+          "ar": "أي دعم أو تمويل يحتاج تحقق مباشر قبل عرضه كحقيقة.",
+          "fr": "Tout soutien ou financement doit être vérifié en direct avant d’être présenté comme un fait.",
+          "en": "Any support or financing needs live verification before being presented as fact."
+        }
+      ],
+      "sourceIds": [
+        "hcp_morocco_statistics",
+        "cri_invest_platform",
+        "micepp_cri_regions_map",
+        "micepp_cri_regions_map",
+        "region_cri_draa_tafilalet"
+      ],
+      "stage01Use": [
+        "regional_opportunity",
+        "local_fit",
+        "support_direction",
+        "risk_control"
+      ],
+      "agentInstruction": "Use this region as a strategic context layer. Combine it with the project category, future city profile, and national support layer. Avoid absolute success/failure claims.",
+      "regionalSupportLayer": {
+        "primarySourceId": "region_cri_draa_tafilalet",
+        "sourceName": {
+          "ar": "CRI درعة-تافيلالت",
+          "fr": "CRI Drâa-Tafilalet",
+          "en": "Drâa-Tafilalet RIC"
+        },
+        "role": "Regional verification and orientation path for local investment, support, procedures, and territorial opportunities.",
+        "agentInstruction": "Mention as a checkpoint/source to verify local/regional project path. Do not infer exact program eligibility without live verification."
+      },
+      "hubCity": {
+        "id": "errachidia",
+        "name": {
+          "ar": "الرشيدية",
+          "fr": "Errachidia",
+          "en": "Errachidia"
+        },
+        "role": "main_reference_city_for_popup_distances"
+      },
+      "distancePolicy": "Use approximate road distance from the regional hub only as orientation in the popup and local context. Do not present it as exact navigation distance."
+    },
+    {
+      "id": "guelmim_oued_noun",
+      "name": {
+        "ar": "كلميم-واد نون",
+        "fr": "Guelmim-Oued Noun",
+        "en": "Guelmim-Oued Noun"
+      },
+      "keywords": [
+        "guelmim oued noun",
+        "guelmim-oued noun",
+        "guelmim-oued noun",
+        "كلميم-واد نون"
+      ],
+      "mainCities": [
+        "Guelmim",
+        "Sidi Ifni",
+        "Tan-Tan",
+        "Assa-Zag"
+      ],
+      "profile": {
+        "ar": "جهة بوابة الصحراء، مرتبطة بالخدمات المحلية، الصيد، السياحة الساحلية/الصحراوية، والتجارة الجهوية.",
+        "fr": "Région porte du Sahara, liée aux services locaux, à la pêche, au tourisme côtier/saharien et au commerce régional.",
+        "en": "Gateway-to-Sahara region linked to local services, fishing, coastal/desert tourism, and regional commerce."
+      },
+      "bestFitProjectTags": [
+        "local_services",
+        "tourism_services",
+        "fishing_related",
+        "commerce",
+        "local_products",
+        "restaurant_food"
+      ],
+      "carefulProjectTags": [
+        "dense_city_models_without_population_test",
+        "high_fixed_cost_projects_without_validation",
+        "offers_without_regional_distribution"
+      ],
+      "opportunitySignals": [
+        {
+          "ar": "ربط الفكرة بالطلب الجهوي قبل توسيع الاستثمار.",
+          "fr": "Relier l’idée à la demande régionale avant d’élargir l’investissement.",
+          "en": "Connect the idea to regional demand before expanding investment."
+        },
+        {
+          "ar": "استعمال CRI والبيانات الرسمية للتحقق من المسار المحلي.",
+          "fr": "Utiliser le CRI et les données officielles pour vérifier le parcours local.",
+          "en": "Use the regional CRI and official data to verify the local path."
+        }
+      ],
+      "riskSignals": [
+        {
+          "ar": "المنافسة أو حجم الطلب يختلف داخل نفس الجهة بين المدن.",
+          "fr": "La concurrence et la demande varient entre les villes d’une même région.",
+          "en": "Competition and demand vary between cities within the same region."
+        },
+        {
+          "ar": "أي دعم أو تمويل يحتاج تحقق مباشر قبل عرضه كحقيقة.",
+          "fr": "Tout soutien ou financement doit être vérifié en direct avant d’être présenté comme un fait.",
+          "en": "Any support or financing needs live verification before being presented as fact."
+        }
+      ],
+      "sourceIds": [
+        "hcp_morocco_statistics",
+        "cri_invest_platform",
+        "micepp_cri_regions_map",
+        "micepp_cri_regions_map",
+        "region_cri_guelmim_oued_noun"
+      ],
+      "stage01Use": [
+        "regional_opportunity",
+        "local_fit",
+        "support_direction",
+        "risk_control"
+      ],
+      "agentInstruction": "Use this region as a strategic context layer. Combine it with the project category, future city profile, and national support layer. Avoid absolute success/failure claims.",
+      "regionalSupportLayer": {
+        "primarySourceId": "region_cri_guelmim_oued_noun",
+        "sourceName": {
+          "ar": "CRI كلميم-واد نون",
+          "fr": "CRI Guelmim-Oued Noun",
+          "en": "Guelmim-Oued Noun RIC"
+        },
+        "role": "Regional verification and orientation path for local investment, support, procedures, and territorial opportunities.",
+        "agentInstruction": "Mention as a checkpoint/source to verify local/regional project path. Do not infer exact program eligibility without live verification."
+      },
+      "hubCity": {
+        "id": "guelmim",
+        "name": {
+          "ar": "كلميم",
+          "fr": "Guelmim",
+          "en": "Guelmim"
+        },
+        "role": "main_reference_city_for_popup_distances"
+      },
+      "distancePolicy": "Use approximate road distance from the regional hub only as orientation in the popup and local context. Do not present it as exact navigation distance."
+    },
+    {
+      "id": "laayoune_sakia_el_hamra",
+      "name": {
+        "ar": "العيون-الساقية الحمراء",
+        "fr": "Laâyoune-Sakia El Hamra",
+        "en": "Laayoune-Sakia El Hamra"
+      },
+      "keywords": [
+        "laayoune sakia el hamra",
+        "laâyoune-sakia el hamra",
+        "laayoune-sakia el hamra",
+        "العيون-الساقية الحمراء"
+      ],
+      "mainCities": [
+        "Laâyoune",
+        "Boujdour",
+        "Tarfaya",
+        "Es-Semara"
+      ],
+      "profile": {
+        "ar": "جهة جنوبية استراتيجية فيها خدمات إدارية وتجارية وبحرية وسياحية، وتحتاج المشاريع فيها لقراءة محلية دقيقة وشراكات ثقة.",
+        "fr": "Région du Sud stratégique avec des services administratifs, commerciaux, maritimes et touristiques; les projets doivent être validés localement et par la confiance.",
+        "en": "Strategic southern region with administrative, commercial, maritime, and tourism services; projects need local validation and trusted partnerships."
+      },
+      "bestFitProjectTags": [
+        "local_services",
+        "commerce",
+        "fishing_related",
+        "tourism_services",
+        "administrative_services",
+        "restaurant_food",
+        "real_estate"
+      ],
+      "carefulProjectTags": [
+        "projects_without_local_partner_trust",
+        "premium_only_models_without_demand_test",
+        "copy_paste_northern_models"
+      ],
+      "opportunitySignals": [
+        {
+          "ar": "ربط الفكرة بالطلب الجهوي قبل توسيع الاستثمار.",
+          "fr": "Relier l’idée à la demande régionale avant d’élargir l’investissement.",
+          "en": "Connect the idea to regional demand before expanding investment."
+        },
+        {
+          "ar": "استعمال CRI والبيانات الرسمية للتحقق من المسار المحلي.",
+          "fr": "Utiliser le CRI et les données officielles pour vérifier le parcours local.",
+          "en": "Use the regional CRI and official data to verify the local path."
+        }
+      ],
+      "riskSignals": [
+        {
+          "ar": "المنافسة أو حجم الطلب يختلف داخل نفس الجهة بين المدن.",
+          "fr": "La concurrence et la demande varient entre les villes d’une même région.",
+          "en": "Competition and demand vary between cities within the same region."
+        },
+        {
+          "ar": "أي دعم أو تمويل يحتاج تحقق مباشر قبل عرضه كحقيقة.",
+          "fr": "Tout soutien ou financement doit être vérifié en direct avant d’être présenté comme un fait.",
+          "en": "Any support or financing needs live verification before being presented as fact."
+        }
+      ],
+      "sourceIds": [
+        "hcp_morocco_statistics",
+        "cri_invest_platform",
+        "micepp_cri_regions_map",
+        "micepp_cri_regions_map",
+        "region_cri_laayoune_sakia_el_hamra"
+      ],
+      "stage01Use": [
+        "regional_opportunity",
+        "local_fit",
+        "support_direction",
+        "risk_control"
+      ],
+      "agentInstruction": "Use this region as a strategic context layer. Combine it with the project category, future city profile, and national support layer. Avoid absolute success/failure claims.",
+      "regionalSupportLayer": {
+        "primarySourceId": "region_cri_laayoune_sakia_el_hamra",
+        "sourceName": {
+          "ar": "CRI العيون-الساقية الحمراء",
+          "fr": "CRI Laâyoune-Sakia El Hamra",
+          "en": "Laâyoune-Sakia El Hamra RIC"
+        },
+        "role": "Regional verification and orientation path for local investment, support, procedures, and territorial opportunities.",
+        "agentInstruction": "Mention as a checkpoint/source to verify local/regional project path. Do not infer exact program eligibility without live verification."
+      },
+      "hubCity": {
+        "id": "laayoune",
+        "name": {
+          "ar": "العيون",
+          "fr": "Laâyoune",
+          "en": "Laayoune"
+        },
+        "role": "main_reference_city_for_popup_distances"
+      },
+      "distancePolicy": "Use approximate road distance from the regional hub only as orientation in the popup and local context. Do not present it as exact navigation distance."
+    },
+    {
+      "id": "dakhla_oued_ed_dahab",
+      "name": {
+        "ar": "الداخلة-وادي الذهب",
+        "fr": "Dakhla-Oued Ed-Dahab",
+        "en": "Dakhla-Oued Ed-Dahab"
+      },
+      "keywords": [
+        "dakhla oued ed dahab",
+        "dakhla-oued ed-dahab",
+        "dakhla-oued ed-dahab",
+        "الداخلة-وادي الذهب"
+      ],
+      "mainCities": [
+        "Dakhla",
+        "Aousserd"
+      ],
+      "profile": {
+        "ar": "جهة ذات صورة قوية في السياحة البحرية والرياضية، الصيد، والفرص المرتبطة بالاستثمار الجنوبي، مع سوق محلي أصغر يتطلب اختباراً واضحاً.",
+        "fr": "Région à forte image dans le tourisme nautique/sportif, la pêche et les opportunités d’investissement du Sud; le marché local plus petit exige un test clair.",
+        "en": "Region with strong image in nautical/sport tourism, fishing, and southern investment opportunities; smaller local demand requires clear testing."
+      },
+      "bestFitProjectTags": [
+        "tourism_experience",
+        "water_sports",
+        "fishing_related",
+        "restaurant_food",
+        "local_services",
+        "hospitality",
+        "commerce"
+      ],
+      "carefulProjectTags": [
+        "mass_market_models_without_visitors_or_online_scope",
+        "high_fixed_cost_services_without_seasonality_plan",
+        "projects_needing_large_local_population_only"
+      ],
+      "opportunitySignals": [
+        {
+          "ar": "ربط الفكرة بالطلب الجهوي قبل توسيع الاستثمار.",
+          "fr": "Relier l’idée à la demande régionale avant d’élargir l’investissement.",
+          "en": "Connect the idea to regional demand before expanding investment."
+        },
+        {
+          "ar": "استعمال CRI والبيانات الرسمية للتحقق من المسار المحلي.",
+          "fr": "Utiliser le CRI et les données officielles pour vérifier le parcours local.",
+          "en": "Use the regional CRI and official data to verify the local path."
+        }
+      ],
+      "riskSignals": [
+        {
+          "ar": "المنافسة أو حجم الطلب يختلف داخل نفس الجهة بين المدن.",
+          "fr": "La concurrence et la demande varient entre les villes d’une même région.",
+          "en": "Competition and demand vary between cities within the same region."
+        },
+        {
+          "ar": "أي دعم أو تمويل يحتاج تحقق مباشر قبل عرضه كحقيقة.",
+          "fr": "Tout soutien ou financement doit être vérifié en direct avant d’être présenté comme un fait.",
+          "en": "Any support or financing needs live verification before being presented as fact."
+        }
+      ],
+      "sourceIds": [
+        "hcp_morocco_statistics",
+        "cri_invest_platform",
+        "micepp_cri_regions_map",
+        "micepp_cri_regions_map",
+        "region_cri_dakhla_oued_ed_dahab"
+      ],
+      "stage01Use": [
+        "regional_opportunity",
+        "local_fit",
+        "support_direction",
+        "risk_control"
+      ],
+      "agentInstruction": "Use this region as a strategic context layer. Combine it with the project category, future city profile, and national support layer. Avoid absolute success/failure claims.",
+      "regionalSupportLayer": {
+        "primarySourceId": "region_cri_dakhla_oued_ed_dahab",
+        "sourceName": {
+          "ar": "CRI الداخلة-وادي الذهب",
+          "fr": "CRI Dakhla-Oued Ed-Dahab",
+          "en": "Dakhla-Oued Ed-Dahab RIC"
+        },
+        "role": "Regional verification and orientation path for local investment, support, procedures, and territorial opportunities.",
+        "agentInstruction": "Mention as a checkpoint/source to verify local/regional project path. Do not infer exact program eligibility without live verification."
+      },
+      "hubCity": {
+        "id": "dakhla",
+        "name": {
+          "ar": "الداخلة",
+          "fr": "Dakhla",
+          "en": "Dakhla"
+        },
+        "role": "main_reference_city_for_popup_distances"
+      },
+      "distancePolicy": "Use approximate road distance from the regional hub only as orientation in the popup and local context. Do not present it as exact navigation distance."
+    }
+  ],
+  "lastUpgrade": "02H-1 regional hub city references for popup distance display."
+}

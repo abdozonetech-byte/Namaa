@@ -1,0 +1,72 @@
+{
+  "name": {
+    "ar": "PDF / العرض النهائي",
+    "fr": "PDF / Présentation finale",
+    "en": "PDF / Final Presentation"
+  },
+  "purpose": "Summarize project outputs and guide to founder review.",
+  "fallback": {
+    "summary": {
+      "ar": "العرض النهائي يلخص الرؤية ويوجه المستخدم نحو مراجعة المؤسس.",
+      "fr": "La présentation finale résume la vision et dirige vers la revue fondateur.",
+      "en": "The final presentation summarizes the vision and guides toward founder review."
+    },
+    "cards": [
+      {
+        "title": {
+          "ar": "الملخص",
+          "fr": "Résumé",
+          "en": "Summary"
+        },
+        "status": {
+          "ar": "مختصر",
+          "fr": "Concise",
+          "en": "Concise"
+        },
+        "insight": {
+          "ar": "اجمع أهم القرارات فقط، لا كل التفاصيل.",
+          "fr": "Garder uniquement les décisions importantes, pas tous les détails.",
+          "en": "Keep only important decisions, not every detail."
+        },
+        "points": {
+          "ar": [
+            "رؤية واضحة",
+            "CTA للمؤسس"
+          ],
+          "fr": [
+            "Vision claire",
+            "CTA fondateur"
+          ],
+          "en": [
+            "Clear vision",
+            "Founder CTA"
+          ]
+        }
+      }
+    ],
+    "final": {
+      "status": {
+        "ar": "جاهز للمراجعة",
+        "fr": "Prêt pour revue",
+        "en": "Ready for review"
+      },
+      "reason": {
+        "ar": "المرحلة النهائية يجب أن تفتح نقاشاً عميقاً.",
+        "fr": "La fin doit ouvrir une discussion plus profonde.",
+        "en": "The final step should open a deeper discussion."
+      },
+      "nextStep": {
+        "ar": "اطلب مراجعة المؤسس.",
+        "fr": "Demander la revue fondateur.",
+        "en": "Request founder review."
+      }
+    }
+  },
+  "contextKeys": [
+    "summary",
+    "presentation flow",
+    "CTA",
+    "founder review",
+    "download logic"
+  ]
+}

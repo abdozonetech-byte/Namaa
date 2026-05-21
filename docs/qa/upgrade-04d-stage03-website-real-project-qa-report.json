@@ -1,0 +1,56 @@
+{
+  "upgrade": "04D",
+  "passed": 7,
+  "total": 7,
+  "cases": [
+    {
+      "profileId": "agency_service",
+      "websiteType": "trust_service_site",
+      "sections": 7,
+      "trustElements": 5,
+      "status": "passed"
+    },
+    {
+      "profileId": "medical_beauty",
+      "websiteType": "local_seo_site",
+      "sections": 6,
+      "trustElements": 5,
+      "status": "passed"
+    },
+    {
+      "profileId": "cleaning_service",
+      "websiteType": "conversion_landing",
+      "sections": 6,
+      "trustElements": 5,
+      "status": "passed"
+    },
+    {
+      "profileId": "restaurant_food",
+      "websiteType": "catalog_showcase",
+      "sections": 6,
+      "trustElements": 5,
+      "status": "passed"
+    },
+    {
+      "profileId": "ecommerce",
+      "websiteType": "catalog_showcase",
+      "sections": 5,
+      "trustElements": 5,
+      "status": "passed"
+    },
+    {
+      "profileId": "education_training",
+      "websiteType": "trust_service_site",
+      "sections": 7,
+      "trustElements": 5,
+      "status": "passed"
+    },
+    {
+      "profileId": "real_estate",
+      "websiteType": "catalog_showcase",
+      "sections": 6,
+      "trustElements": 5,
+      "status": "passed"
+    }
+  ]
+}

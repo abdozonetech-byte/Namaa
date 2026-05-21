@@ -1,0 +1,184 @@
+{
+  "upgrade": "02G-6",
+  "name": "Stage 01 Live Output QA with Real Projects",
+  "generatedAt": "2026-05-20T16:03:39.460Z",
+  "scope": "Stage 01 / Project Concept client-facing dashboard output validation only",
+  "cases": [
+    {
+      "id": "ar-agency-casablanca",
+      "lang": "ar",
+      "market": "الدار البيضاء",
+      "categoryKey": "agency_service",
+      "fitLabel": "قوية لكن تنافسية",
+      "sourceCount": 7,
+      "evidenceSections": {
+        "snapshot": 2,
+        "context": 3,
+        "opportunity": 3,
+        "audience": 2,
+        "risks": 3,
+        "actions": 3
+      },
+      "matchedRequiredSignals": [
+        "الدار البيضاء",
+        "وكالة",
+        "تسويق",
+        "المنافسة",
+        "التموقع",
+        "AI",
+        "الذكاء"
+      ],
+      "passed": true
+    },
+    {
+      "id": "ar-beauty-oujda",
+      "lang": "ar",
+      "market": "وجدة",
+      "categoryKey": "medical_beauty",
+      "fitLabel": "واعد مع بناء الثقة محلياً",
+      "sourceCount": 8,
+      "evidenceSections": {
+        "snapshot": 2,
+        "context": 3,
+        "opportunity": 3,
+        "audience": 2,
+        "risks": 3,
+        "actions": 3
+      },
+      "matchedRequiredSignals": [
+        "وجدة",
+        "الثقة",
+        "الحجز",
+        "الشرق",
+        "تجميل"
+      ],
+      "passed": true
+    },
+    {
+      "id": "fr-cleaning-agadir",
+      "lang": "fr",
+      "market": "Agadir",
+      "categoryKey": "agency_service",
+      "fitLabel": "Prometteur à valider",
+      "sourceCount": 6,
+      "evidenceSections": {
+        "snapshot": 2,
+        "context": 3,
+        "opportunity": 3,
+        "audience": 2,
+        "risks": 3,
+        "actions": 3
+      },
+      "matchedRequiredSignals": [
+        "Agadir",
+        "Souss",
+        "confiance",
+        "service"
+      ],
+      "passed": true
+    },
+    {
+      "id": "fr-restaurant-fes",
+      "lang": "fr",
+      "market": "Fès",
+      "categoryKey": "restaurant_food",
+      "fitLabel": "Prometteur avec ancrage local",
+      "sourceCount": 7,
+      "evidenceSections": {
+        "snapshot": 2,
+        "context": 3,
+        "opportunity": 3,
+        "audience": 2,
+        "risks": 3,
+        "actions": 3
+      },
+      "matchedRequiredSignals": [
+        "Fès",
+        "restaurant",
+        "local",
+        "tourisme",
+        "différenciation"
+      ],
+      "passed": true
+    },
+    {
+      "id": "en-ecommerce-national",
+      "lang": "en",
+      "market": "Morocco-wide / online",
+      "categoryKey": "ecommerce",
+      "fitLabel": "Promising if national-first",
+      "sourceCount": 5,
+      "evidenceSections": {
+        "snapshot": 2,
+        "context": 3,
+        "opportunity": 3,
+        "audience": 2,
+        "risks": 3,
+        "actions": 3
+      },
+      "matchedRequiredSignals": [
+        "Morocco",
+        "e-commerce",
+        "online",
+        "trust",
+        "delivery"
+      ],
+      "passed": true
+    },
+    {
+      "id": "en-training-rabat",
+      "lang": "en",
+      "market": "Rabat",
+      "categoryKey": "education_training",
+      "fitLabel": "Strong if program is clear",
+      "sourceCount": 8,
+      "evidenceSections": {
+        "snapshot": 2,
+        "context": 3,
+        "opportunity": 3,
+        "audience": 2,
+        "risks": 3,
+        "actions": 3
+      },
+      "matchedRequiredSignals": [
+        "Rabat",
+        "training",
+        "education",
+        "skills",
+        "credibility"
+      ],
+      "passed": true
+    },
+    {
+      "id": "ar-realestate-tanger",
+      "lang": "ar",
+      "market": "طنجة",
+      "categoryKey": "real_estate",
+      "fitLabel": "قوي لكن يحتاج ثقة عالية",
+      "sourceCount": 7,
+      "evidenceSections": {
+        "snapshot": 2,
+        "context": 3,
+        "opportunity": 3,
+        "audience": 2,
+        "risks": 3,
+        "actions": 3
+      },
+      "matchedRequiredSignals": [
+        "طنجة",
+        "العقار",
+        "الثقة",
+        "استثمار",
+        "المنافسة"
+      ],
+      "passed": true
+    }
+  ],
+  "summary": {
+    "totalCases": 7,
+    "passedCases": 7,
+    "failedCases": 0,
+    "failures": [],
+    "result": "PASSED"
+  }
+}

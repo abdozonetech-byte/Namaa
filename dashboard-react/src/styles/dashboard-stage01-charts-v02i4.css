@@ -1,0 +1,289 @@
+/* Upgrade 02I-4 — Stage 01 Premium Charts UI
+   Lightweight SVG/CSS charts for the client-facing Morocco market study. */
+.nd-slot-card.nd-slot-id-context,
+.nd-slot-card.nd-slot-id-opportunity,
+.nd-slot-card.nd-slot-id-risks,
+.nd-slot-card.nd-slot-id-actions,
+.nd-slot-card.nd-slot-id-sources {
+  overflow: hidden;
+}
+
+.nd-chart-frame {
+  position: relative;
+  border: 1px solid rgba(255,255,255,0.09);
+  background: linear-gradient(135deg, rgba(255,255,255,0.065), rgba(255,255,255,0.025));
+  border-radius: 20px;
+  padding: 14px;
+  box-shadow: inset 0 1px 0 rgba(255,255,255,0.06), 0 18px 55px rgba(0,0,0,0.18);
+}
+
+.nd-chart-frame::before {
+  content: '';
+  position: absolute;
+  inset: -1px;
+  border-radius: inherit;
+  pointer-events: none;
+  background: radial-gradient(circle at 18% 8%, rgba(246, 191, 88, 0.22), transparent 35%),
+              radial-gradient(circle at 82% 18%, rgba(65, 211, 194, 0.16), transparent 38%);
+  opacity: .7;
+}
+
+.nd-chart-frame-head,
+.nd-donut-gauge,
+.nd-signal-bars,
+.nd-pressure-meter,
+.nd-checklist-meter {
+  position: relative;
+  z-index: 1;
+}
+
+.nd-chart-frame-head {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  align-items: flex-start;
+  margin-bottom: 12px;
+}
+
+.nd-chart-frame-head span {
+  font-size: .78rem;
+  font-weight: 900;
+  color: rgba(255,255,255,0.9);
+}
+
+.nd-chart-frame-head small {
+  font-size: .68rem;
+  color: rgba(255,255,255,0.55);
+  text-align: end;
+  max-width: 52%;
+}
+
+.nd-donut-gauge {
+  width: 120px;
+  min-height: 116px;
+  margin: 0 auto;
+  display: grid;
+  place-items: center;
+}
+
+.nd-donut-gauge svg {
+  width: 112px;
+  height: 112px;
+  transform: rotate(-90deg);
+  filter: drop-shadow(0 14px 22px rgba(0,0,0,0.28));
+}
+
+.nd-donut-bg,
+.nd-donut-fill {
+  fill: none;
+  stroke-width: 10;
+}
+
+.nd-donut-bg {
+  stroke: rgba(255,255,255,0.09);
+}
+
+.nd-donut-fill {
+  stroke: url('#nd-missing-gradient');
+  stroke: rgba(246, 191, 88, 0.95);
+  stroke-linecap: round;
+  stroke-dasharray: var(--nd-dash) var(--nd-circumference);
+  animation: ndDonutStroke .72s cubic-bezier(.22,.9,.24,1) both;
+}
+
+.nd-donut-gauge strong {
+  position: absolute;
+  font-size: 1.55rem;
+  letter-spacing: -0.05em;
+  color: #fff;
+  text-shadow: 0 0 20px rgba(246,191,88,0.26);
+}
+
+.nd-donut-gauge small {
+  font-size: .7rem;
+  color: rgba(255,255,255,0.55);
+  margin-inline-start: 2px;
+}
+
+.nd-signal-bars,
+.nd-checklist-meter {
+  display: grid;
+  gap: 10px;
+}
+
+.nd-signal-row {
+  display: grid;
+  grid-template-columns: minmax(92px, 1fr) minmax(110px, 1.4fr) 34px;
+  align-items: center;
+  gap: 10px;
+}
+
+.nd-signal-row span,
+.nd-check-item span,
+.nd-pressure-meta span {
+  color: rgba(255,255,255,0.68);
+  font-size: .72rem;
+  line-height: 1.35;
+}
+
+.nd-signal-row b,
+.nd-check-item b,
+.nd-pressure-meta strong {
+  color: #fff;
+  font-size: .78rem;
+  font-weight: 900;
+}
+
+.nd-signal-track,
+.nd-check-item div,
+.nd-source-confidence-mini div,
+.nd-pressure-track {
+  height: 8px;
+  border-radius: 999px;
+  overflow: hidden;
+  background: rgba(255,255,255,0.08);
+  box-shadow: inset 0 1px 2px rgba(0,0,0,0.25);
+}
+
+.nd-signal-track i,
+.nd-check-item div i,
+.nd-source-confidence-mini div i,
+.nd-pressure-track i {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: linear-gradient(90deg, rgba(65,211,194,0.9), rgba(246,191,88,0.95));
+  transform-origin: left center;
+  animation: ndBarGrow .64s cubic-bezier(.22,.9,.24,1) both;
+}
+
+[dir='rtl'] .nd-signal-track i,
+[dir='rtl'] .nd-check-item div i,
+[dir='rtl'] .nd-source-confidence-mini div i,
+[dir='rtl'] .nd-pressure-track i {
+  transform-origin: right center;
+}
+
+.nd-opportunity-chart-grid {
+  display: grid;
+  grid-template-columns: 172px minmax(0, 1fr);
+  gap: 16px;
+  align-items: center;
+}
+
+.nd-opportunity-chart-grid > strong {
+  display: block;
+  line-height: 1.8;
+}
+
+.nd-pressure-meter {
+  display: grid;
+  gap: 10px;
+}
+
+.nd-pressure-track {
+  height: 12px;
+}
+
+.nd-pressure-track i {
+  width: var(--nd-pressure);
+  background: linear-gradient(90deg, rgba(246,191,88,.95), rgba(255,121,92,.92));
+}
+
+.nd-pressure-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+
+.nd-check-item {
+  display: grid;
+  grid-template-columns: minmax(120px, 1fr) 42px;
+  gap: 8px 10px;
+  align-items: center;
+}
+
+.nd-check-item div {
+  grid-column: 1 / -1;
+}
+
+.nd-source-confidence-mini {
+  border: 1px solid rgba(255,255,255,0.09);
+  background: rgba(255,255,255,0.04);
+  border-radius: 18px;
+  padding: 12px;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 8px 12px;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.nd-source-confidence-mini span {
+  color: rgba(255,255,255,0.72);
+  font-weight: 800;
+}
+
+.nd-source-confidence-mini strong {
+  color: #fff;
+}
+
+.nd-source-confidence-mini div {
+  grid-column: 1 / -1;
+}
+
+.nd-slot-id-context .nd-chart-signal-card {
+  margin: 8px 0 12px;
+}
+
+.nd-slot-id-risks .nd-chart-pressure-card,
+.nd-slot-id-actions .nd-chart-checklist-card {
+  margin-bottom: 12px;
+}
+
+[dir='rtl'] .nd-chart-frame,
+[dir='rtl'] .nd-source-confidence-mini {
+  direction: rtl;
+}
+
+[dir='rtl'] .nd-signal-row,
+[dir='rtl'] .nd-check-item {
+  text-align: right;
+}
+
+@keyframes ndBarGrow {
+  from { transform: scaleX(.08); opacity: .4; }
+  to { transform: scaleX(1); opacity: 1; }
+}
+
+@keyframes ndDonutStroke {
+  from { stroke-dasharray: 0 var(--nd-circumference); opacity: .45; }
+  to { stroke-dasharray: var(--nd-dash) var(--nd-circumference); opacity: 1; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .nd-donut-fill,
+  .nd-signal-track i,
+  .nd-check-item div i,
+  .nd-source-confidence-mini div i,
+  .nd-pressure-track i {
+    animation: none !important;
+  }
+}
+
+@media (max-width: 900px) {
+  .nd-opportunity-chart-grid {
+    grid-template-columns: 1fr;
+  }
+  .nd-donut-gauge {
+    margin-inline: 0;
+  }
+  .nd-signal-row {
+    grid-template-columns: 1fr 32px;
+  }
+  .nd-signal-track {
+    grid-column: 1 / -1;
+    order: 3;
+  }
+}

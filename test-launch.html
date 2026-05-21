@@ -1,0 +1,9 @@
+<!doctype html><meta charset="utf-8"><script>
+localStorage.clear(); sessionStorage.clear();
+const brief={schemaVersion:'namaa-builder-v2.1', projectName:'Afnane Growth', name:'Afnane Growth', idea:'وكالة تسويق رقمية تعتمد على الذكاء الاصطناعي والاستراتيجية لمساعدة المشاريع المغربية', stage:'idea', category:'agency_service', categoryLabel:'وكالة وخدمات', subcategory:'digital_marketing_agency', subcategoryLabel:'وكالة تسويق رقمية', market:'casablanca', marketScope:'local', region:'casablanca_settat', regionLabel:'الدار البيضاء - سطات', city:'casablanca', cityLabel:'الدار البيضاء', marketLabel:'الدار البيضاء — الدار البيضاء - سطات', language:'ar', outputLang:'ar', createdAt:new Date().toISOString()};
+localStorage.setItem('namaa_project_brief', JSON.stringify(brief));
+localStorage.setItem('namaa_project_result_state', JSON.stringify({...brief, dashboardDefaultStage:'concept'}));
+localStorage.setItem('namaa_react_dashboard_active_stage','concept');
+sessionStorage.setItem('namaa_dashboard_open_stage01_once','1');
+location.href='project-result.html';
+</script>

@@ -1,0 +1,277 @@
+{
+  "version": "1.1.0",
+  "upgrade": "02I-4",
+  "title": "Stage 01 Chart Data Model",
+  "purpose": "Define how Namaa Stage 01 converts Morocco market-study signals into lightweight chart-ready data without inventing unsupported statistics.",
+  "moroccoOnly": true,
+  "lastReviewed": "2026-05-20",
+  "corePrinciple": {
+    "ar": "المبيان يظهر فقط عندما تكون لديه قيمة قرار واضحة ومبني على رقم موثق أو درجة محسوبة بقواعد واضحة.",
+    "fr": "Un graphique n’apparaît que s’il aide la décision et s’il est alimenté par une donnée sourcée ou un score calculé avec règles claires.",
+    "en": "A chart appears only when it improves the decision and is fed by sourced data or a clearly-calculated score."
+  },
+  "allowedChartTypes": [
+    {
+      "id": "metric_card",
+      "useFor": [
+        "population_local_demographics",
+        "project_snapshot"
+      ],
+      "performance": "css_only",
+      "animation": "fade_up_once"
+    },
+    {
+      "id": "donut_gauge",
+      "useFor": [
+        "opportunity_fit_score",
+        "source_confidence"
+      ],
+      "performance": "svg_light",
+      "animation": "stroke_once"
+    },
+    {
+      "id": "signal_bar",
+      "useFor": [
+        "market_signals",
+        "digital_market_signal"
+      ],
+      "performance": "css_svg_light",
+      "animation": "width_once"
+    },
+    {
+      "id": "pressure_meter",
+      "useFor": [
+        "competition_density_estimate"
+      ],
+      "performance": "css_only",
+      "animation": "scale_once"
+    },
+    {
+      "id": "readiness_radar",
+      "useFor": [
+        "legal_support_readiness"
+      ],
+      "performance": "svg_light_or_recharts",
+      "animation": "opacity_once"
+    },
+    {
+      "id": "checklist_meter",
+      "useFor": [
+        "legal_formality_readiness",
+        "support_program_currentness"
+      ],
+      "performance": "css_only",
+      "animation": "stagger_once"
+    }
+  ],
+  "doNotChart": [
+    "general positioning advice",
+    "long reasoning paragraphs",
+    "legal disclaimers",
+    "source descriptions",
+    "unverified exact competitor counts",
+    "actions that are clearer as short checklists"
+  ],
+  "sectionChartMap": {
+    "project_snapshot": {
+      "primary": "metric_card",
+      "secondary": null,
+      "requiresSource": false
+    },
+    "local_regional_context": {
+      "primary": "metric_card",
+      "secondary": "signal_bar",
+      "requiresSource": true
+    },
+    "market_signal": {
+      "primary": "signal_bar",
+      "secondary": "donut_gauge",
+      "requiresSource": true
+    },
+    "field_density_competition": {
+      "primary": "pressure_meter",
+      "secondary": "signal_bar",
+      "requiresSource": true,
+      "approximateLabelRequired": true
+    },
+    "legal_support_readiness": {
+      "primary": "checklist_meter",
+      "secondary": "readiness_radar",
+      "requiresSource": true
+    },
+    "initial_opportunity_decision": {
+      "primary": "donut_gauge",
+      "secondary": "signal_bar",
+      "requiresSource": false
+    },
+    "first_validation_actions": {
+      "primary": "checklist_meter",
+      "secondary": null,
+      "requiresSource": false
+    },
+    "sources_used": {
+      "primary": "source_confidence_cards",
+      "secondary": null,
+      "requiresSource": false
+    }
+  },
+  "scoreScale": {
+    "min": 0,
+    "max": 100,
+    "levels": [
+      {
+        "id": "low",
+        "range": [
+          0,
+          44
+        ],
+        "label": {
+          "ar": "ضعيف",
+          "fr": "Faible",
+          "en": "Low"
+        }
+      },
+      {
+        "id": "medium",
+        "range": [
+          45,
+          64
+        ],
+        "label": {
+          "ar": "متوسط",
+          "fr": "Moyen",
+          "en": "Medium"
+        }
+      },
+      {
+        "id": "promising",
+        "range": [
+          65,
+          79
+        ],
+        "label": {
+          "ar": "واعد",
+          "fr": "Prometteur",
+          "en": "Promising"
+        }
+      },
+      {
+        "id": "strong",
+        "range": [
+          80,
+          100
+        ],
+        "label": {
+          "ar": "قوي",
+          "fr": "Fort",
+          "en": "Strong"
+        }
+      }
+    ]
+  },
+  "scoringInputs": {
+    "localFitScore": {
+      "description": "Calculated from city opportunity level, region profile match, project category fit and local/online scope.",
+      "sources": "Directional score from curated KB; not an official statistic.",
+      "showAs": "donut_gauge"
+    },
+    "demandSignalScore": {
+      "description": "Calculated from city/region market signals and category playbook demand context.",
+      "sources": "Uses curated regional/city signals; official numeric demand requires future verified source.",
+      "showAs": "signal_bar"
+    },
+    "competitionPressureScore": {
+      "description": "Directional field-density pressure; can later be upgraded with verified Google Maps/directory sample or sector datasets.",
+      "sources": "Must be labelled approximate unless official sector count exists.",
+      "showAs": "pressure_meter"
+    },
+    "supportReadinessScore": {
+      "description": "Calculated from source availability for CRI, Maroc PME, TAMWILCOM, ANAPEC, OMPIC and whether eligibility needs verification.",
+      "sources": "Must show support sources and freshness label when mentioned.",
+      "showAs": "checklist_meter"
+    },
+    "legalReadinessScore": {
+      "description": "Initial formality readiness from project type, OMPIC/name readiness, CRI path and possible auto-entrepreneur/SARL orientation.",
+      "sources": "Initial guidance only; not legal advice.",
+      "showAs": "readiness_radar"
+    },
+    "sourceConfidenceScore": {
+      "description": "Calculated from number and quality of official/institutional sources supporting the section.",
+      "sources": "Uses source registry trust labels and freshness metadata.",
+      "showAs": "donut_gauge"
+    }
+  },
+  "defaultScoreWeights": {
+    "opportunityDecision": {
+      "localFitScore": 0.25,
+      "demandSignalScore": 0.22,
+      "differentiationScore": 0.18,
+      "competitionPressureInverse": 0.15,
+      "supportReadinessScore": 0.1,
+      "sourceConfidenceScore": 0.1
+    },
+    "marketSignal": {
+      "localFitScore": 0.3,
+      "demandSignalScore": 0.3,
+      "digitalRelevanceScore": 0.2,
+      "businessActivitySignalScore": 0.2
+    },
+    "legalSupportReadiness": {
+      "legalReadinessScore": 0.45,
+      "supportReadinessScore": 0.35,
+      "sourceConfidenceScore": 0.2
+    }
+  },
+  "clientLabels": {
+    "ar": {
+      "localFitScore": "ملاءمة محلية",
+      "demandSignalScore": "إشارة الطلب",
+      "competitionPressureScore": "ضغط المنافسة",
+      "supportReadinessScore": "قابلية المواكبة",
+      "legalReadinessScore": "جاهزية إدارية أولية",
+      "sourceConfidenceScore": "قوة المصادر",
+      "opportunityDecision": "قرار أولي",
+      "approximate": "تقريبي",
+      "marketSignal": "إشارة السوق",
+      "legalSupportReadiness": "جاهزية قانونية ودعم"
+    },
+    "fr": {
+      "localFitScore": "Adéquation locale",
+      "demandSignalScore": "Signal de demande",
+      "competitionPressureScore": "Pression concurrentielle",
+      "supportReadinessScore": "Appui possible",
+      "legalReadinessScore": "Préparation administrative",
+      "sourceConfidenceScore": "Solidité des sources",
+      "opportunityDecision": "Décision initiale",
+      "approximate": "Approximatif",
+      "marketSignal": "Signal marché",
+      "legalSupportReadiness": "Préparation légale & appui"
+    },
+    "en": {
+      "localFitScore": "Local fit",
+      "demandSignalScore": "Demand signal",
+      "competitionPressureScore": "Competition pressure",
+      "supportReadinessScore": "Support readiness",
+      "legalReadinessScore": "Initial formality readiness",
+      "sourceConfidenceScore": "Source strength",
+      "opportunityDecision": "Initial decision",
+      "approximate": "Approximate",
+      "marketSignal": "Market signal",
+      "legalSupportReadiness": "Legal & support readiness"
+    }
+  },
+  "implementationRules": {
+    "rendererOwnsDesign": "The React renderer decides exact chart layout and animation; this file only defines chart-ready data contracts.",
+    "noDecorativeNumbers": "If Namaa cannot compute or source a value, show a text insight instead of a fake chart.",
+    "sourceBeforeChart": "Any chart representing official numbers or institutional claims must expose readable source name and review date near the chart.",
+    "reducedMotion": "Charts must respect prefers-reduced-motion and animate once only.",
+    "rtlSafe": "Arabic chart labels must remain RTL-safe and concise."
+  },
+  "uiRenderingReady": true,
+  "visualImplementation": {
+    "renderer": "React SVG/CSS microcharts",
+    "library": "No heavy chart library required for this pass",
+    "animation": "one-time stroke/width animation with prefers-reduced-motion support",
+    "performance": "CSS/SVG lightweight charts only"
+  }
+}

@@ -1,0 +1,273 @@
+{
+  "version": "1.0.0",
+  "upgrade": "02I-8",
+  "title": "Stage 01 Morocco Data Depth — client-facing factual layer",
+  "purpose": "Add a small, high-value Morocco-only factual layer to Stage 01 so the dashboard shows useful market-readiness facts without becoming a marketing strategy.",
+  "lastReviewed": "2026-05-20",
+  "principles": [
+    "Use few high-value facts, not long generic text.",
+    "Every numeric or institutional claim must have a readable source and review date.",
+    "Show exact figures only when stored from a reviewed source; otherwise show qualitative/tier signals.",
+    "Do not estimate competitor counts as official numbers. Mark field density as an approximate signal.",
+    "Keep Stage 01 as Moroccan pre-feasibility, not marketing execution."
+  ],
+  "clientSections": {
+    "contextFacts": {
+      "maxFacts": 4,
+      "allowed": [
+        "national_population",
+        "city_region_context",
+        "regional_hub_distance",
+        "city_role"
+      ],
+      "sourceRequiredFor": [
+        "national_population",
+        "population",
+        "official_region"
+      ]
+    },
+    "marketFacts": {
+      "maxFacts": 4,
+      "allowed": [
+        "enterprise_creation_dynamic",
+        "business_activity_signal",
+        "digital_context_signal",
+        "local_or_national_scope"
+      ],
+      "sourceRequiredFor": [
+        "enterprise_creation_dynamic",
+        "digital_context_signal"
+      ]
+    },
+    "readinessFacts": {
+      "maxFacts": 3,
+      "allowed": [
+        "legal_form_first_direction",
+        "name_brand_check",
+        "support_verification_path"
+      ],
+      "sourceRequiredFor": [
+        "legal_form_first_direction",
+        "name_brand_check",
+        "support_verification_path"
+      ]
+    }
+  },
+  "officialFacts": [
+    {
+      "id": "morocco_population_rgph_2024",
+      "family": "population_demographics",
+      "value": "36,828,330",
+      "unit": {
+        "ar": "نسمة",
+        "fr": "habitants",
+        "en": "people"
+      },
+      "label": {
+        "ar": "السكان القانونيون للمغرب",
+        "fr": "Population légale du Maroc",
+        "en": "Morocco legal population"
+      },
+      "shortLabel": {
+        "ar": "36.8M نسمة",
+        "fr": "36,8M habitants",
+        "en": "36.8M people"
+      },
+      "note": {
+        "ar": "نتائج RGPH 2024؛ يستعمل كمؤشر وطني وليس كرقم مدينة.",
+        "fr": "Résultat RGPH 2024 ; indicateur national, pas un chiffre ville.",
+        "en": "RGPH 2024 result; national indicator, not a city figure."
+      },
+      "sourceIds": [
+        "hcp_morocco_statistics"
+      ],
+      "reviewed": "2026-05-20"
+    },
+    {
+      "id": "morocco_company_creation_2024",
+      "family": "company_creation_dynamics",
+      "value": "95,235",
+      "unit": {
+        "ar": "مقاولة محدثة",
+        "fr": "entreprises créées",
+        "en": "new companies"
+      },
+      "label": {
+        "ar": "مقاولات محدثة سنة 2024",
+        "fr": "Entreprises créées en 2024",
+        "en": "Companies created in 2024"
+      },
+      "shortLabel": {
+        "ar": "95,235 مقاولة",
+        "fr": "95 235 entreprises",
+        "en": "95,235 companies"
+      },
+      "note": {
+        "ar": "مؤشر وطني على دينامية المقاولات؛ لا يمثل عدد المنافسين في مدينة واحدة.",
+        "fr": "Signal national de dynamique entrepreneuriale ; pas un nombre de concurrents local.",
+        "en": "National business activity signal; not a local competitor count."
+      },
+      "sourceIds": [
+        "ompic_creation_company_brand"
+      ],
+      "reviewed": "2026-05-20"
+    }
+  ],
+  "fieldDensityPolicy": {
+    "clientLabel": {
+      "ar": "كثافة المجال",
+      "fr": "Densité du domaine",
+      "en": "Field density"
+    },
+    "levels": {
+      "high_competition": {
+        "ar": "مرتفعة وتحتاج تميزاً",
+        "fr": "Élevée, différenciation requise",
+        "en": "High; differentiation required"
+      },
+      "medium_validate": {
+        "ar": "متوسطة وتحتاج اختباراً",
+        "fr": "Moyenne, validation requise",
+        "en": "Medium; validation required"
+      },
+      "low_signal": {
+        "ar": "إشارة محدودة تحتاج تحققاً",
+        "fr": "Signal limité à vérifier",
+        "en": "Limited signal; verify first"
+      }
+    },
+    "exactCompetitorCountRule": "Do not display exact competitor counts unless a reviewed official or documented local-count method exists. Google Maps/directories may only be used as approximate density indicators after manual review.",
+    "clientWording": {
+      "ar": "مؤشر تقريبي لكثافة المجال، وليس عدداً رسمياً للمنافسين.",
+      "fr": "Indicateur approximatif de densité, pas un nombre officiel de concurrents.",
+      "en": "Approximate density indicator, not an official competitor count."
+    },
+    "sourceIds": [
+      "ompic_creation_company_brand",
+      "regional_cri_context"
+    ]
+  },
+  "legalStartDirections": {
+    "agency_service": {
+      "label": {
+        "ar": "اتجاه قانوني أولي",
+        "fr": "Orientation juridique initiale",
+        "en": "Initial legal direction"
+      },
+      "text": {
+        "ar": "يمكن البدء كخدمة صغيرة/مقاول ذاتي عند الاختبار، لكن وكالة بعقود B2B أو فريق تحتاج غالباً هيكلة أقوى مثل شركة. التحقق النهائي ضروري.",
+        "fr": "Un test peut commencer en petite activité/auto-entrepreneur, mais une agence avec contrats B2B ou équipe demande souvent une structure plus solide. Vérification finale requise.",
+        "en": "A small test may start as a light/self-employed activity, but an agency with B2B contracts or a team often needs a stronger company structure. Final verification required."
+      },
+      "sourceIds": [
+        "ompic_creation_company_brand",
+        "cri_invest_platform"
+      ]
+    },
+    "restaurant_food": {
+      "label": {
+        "ar": "ترخيص ونظافة",
+        "fr": "Autorisation & hygiène",
+        "en": "Authorization & hygiene"
+      },
+      "text": {
+        "ar": "مشاريع الأكل تحتاج تحققاً مبكراً من المسار الإداري، المحل، وشروط السلامة والنظافة قبل الاستثمار.",
+        "fr": "Les projets food doivent vérifier tôt les démarches, le local, l’hygiène et la sécurité avant investissement.",
+        "en": "Food projects should verify administrative steps, premises, hygiene and safety before investment."
+      },
+      "sourceIds": [
+        "cri_invest_platform"
+      ]
+    },
+    "medical_beauty": {
+      "label": {
+        "ar": "حساسية الترخيص والثقة",
+        "fr": "Autorisation & confiance",
+        "en": "Authorization & trust"
+      },
+      "text": {
+        "ar": "مشاريع التجميل/الصحة تحتاج فرزاً واضحاً بين خدمة تجميلية وخدمة طبية، مع تحقق قانوني قبل الإطلاق.",
+        "fr": "Beauté/santé doit distinguer clairement prestation esthétique et médicale, avec vérification juridique avant lancement.",
+        "en": "Beauty/health projects must distinguish aesthetic from medical services, with legal verification before launch."
+      },
+      "sourceIds": [
+        "cri_invest_platform",
+        "ompic_creation_company_brand"
+      ]
+    },
+    "default": {
+      "label": {
+        "ar": "تحقق إداري أولي",
+        "fr": "Vérification administrative",
+        "en": "Initial administrative check"
+      },
+      "text": {
+        "ar": "قبل الانطلاق، تحقق من الاسم، الشكل القانوني، وأي ترخيص أو إجراء مرتبط بالنشاط داخل المغرب.",
+        "fr": "Avant lancement, vérifier le nom, la forme juridique et toute autorisation liée à l’activité au Maroc.",
+        "en": "Before launch, verify the name, legal form, and any authorization linked to the activity in Morocco."
+      },
+      "sourceIds": [
+        "cri_invest_platform",
+        "ompic_creation_company_brand"
+      ]
+    }
+  },
+  "categoryMarketSignals": {
+    "agency_service": {
+      "fieldDensityLevelByRegion": {
+        "casablanca_settat": "high_competition",
+        "rabat_sale_kenitra": "high_competition",
+        "default": "medium_validate"
+      },
+      "studyFocus": {
+        "ar": "لا يكفي أن تكون وكالة خدمات عامة؛ القيمة في تموقع واضح، إثبات الثقة، وربط الخدمة بنتائج قابلة للقياس.",
+        "fr": "Une agence généraliste ne suffit pas ; la valeur vient du positionnement, de la preuve et de résultats mesurables.",
+        "en": "A generic agency is not enough; value comes from positioning, proof, and measurable outcomes."
+      },
+      "bestPreFeasibilityChecks": [
+        "offer_clarity",
+        "local_b2b_segments",
+        "proof_assets",
+        "legal_name_check"
+      ]
+    },
+    "cleaning_service": {
+      "fieldDensityLevelByRegion": {
+        "default": "medium_validate"
+      },
+      "bestPreFeasibilityChecks": [
+        "local_trust",
+        "service_area",
+        "price_clarity",
+        "whatsapp_path"
+      ]
+    },
+    "restaurant_food": {
+      "fieldDensityLevelByRegion": {
+        "default": "high_competition"
+      },
+      "bestPreFeasibilityChecks": [
+        "location",
+        "food_authorization",
+        "price_range",
+        "differentiation"
+      ]
+    },
+    "ecommerce": {
+      "fieldDensityLevelByRegion": {
+        "default": "medium_validate"
+      },
+      "bestPreFeasibilityChecks": [
+        "national_scope",
+        "delivery",
+        "trust",
+        "product_margin"
+      ]
+    }
+  },
+  "sourceDisplay": {
+    "dateRule": "Show client source dates as reviewed YYYY-MM-DD or source year when available.",
+    "compactFooterMaxSources": 4,
+    "inlineSourceMax": 1
+  }
+}

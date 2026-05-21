@@ -1,0 +1,959 @@
+{
+  "version": "1.5.0",
+  "lastUpgrade": "03E Stage 02 Brand Identity QA with Real Projects",
+  "name": {
+    "ar": "الهوية البصرية",
+    "fr": "Identité de marque",
+    "en": "Brand Identity"
+  },
+  "purpose": "Create a Morocco-aware, trust-focused brand direction that can work as offline fallback and Gemini context for Stage 02.",
+  "stageRole": {
+    "ar": "تحويل فكرة المشروع إلى اتجاه هوية واضح: شخصية العلامة، النبرة، الألوان، الخطوط، الشعار، وطريقة الظهور الأولى.",
+    "fr": "Transformer l’idée en direction de marque claire : personnalité, ton, couleurs, typographie, logo et premières applications.",
+    "en": "Turn the idea into a clear brand direction: personality, tone, colors, typography, logo and first applications."
+  },
+  "outputPrinciples": [
+    "Client-facing only: no internal prompts, source IDs, or renderer instructions in the dashboard.",
+    "Do not generate fake logos as facts; provide direction and mockup guidance unless an image model creates assets.",
+    "Brand direction must adapt to category, trust level, city/market context, and selected language.",
+    "For Arabic projects, naming and tone must respect Arabic readability and Moroccan context.",
+    "Keep the first brand output concise: direction, palette, typography, tone, logo concept, mockup plan, and warnings."
+  ],
+  "dashboardBlueprint": {
+    "sections": [
+      {
+        "id": "brand_snapshot",
+        "title": {
+          "ar": "خلاصة الهوية",
+          "fr": "Synthèse de marque",
+          "en": "Brand snapshot"
+        },
+        "role": "Show the selected brand direction in one executive card."
+      },
+      {
+        "id": "personality",
+        "title": {
+          "ar": "شخصية العلامة",
+          "fr": "Personnalité de marque",
+          "en": "Brand personality"
+        },
+        "role": "Define how the brand should feel to customers."
+      },
+      {
+        "id": "visual_system",
+        "title": {
+          "ar": "النظام البصري",
+          "fr": "Système visuel",
+          "en": "Visual system"
+        },
+        "role": "Recommend palette, typography and visual style."
+      },
+      {
+        "id": "logo_direction",
+        "title": {
+          "ar": "اتجاه الشعار",
+          "fr": "Direction logo",
+          "en": "Logo direction"
+        },
+        "role": "Give a safe logo concept direction, not a final logo claim."
+      },
+      {
+        "id": "voice_message",
+        "title": {
+          "ar": "النبرة والرسالة",
+          "fr": "Ton & message",
+          "en": "Tone & message"
+        },
+        "role": "Clarify how the brand speaks and what first message it should own."
+      },
+      {
+        "id": "mockup_plan",
+        "title": {
+          "ar": "تطبيقات أولية",
+          "fr": "Applications initiales",
+          "en": "First applications"
+        },
+        "role": "Suggest the first realistic mockups/assets to create."
+      },
+      {
+        "id": "brand_risks",
+        "title": {
+          "ar": "ما يجب تجنبه",
+          "fr": "À éviter",
+          "en": "What to avoid"
+        },
+        "role": "Prevent generic or low-trust identity choices."
+      }
+    ]
+  },
+  "brandArchetypes": {
+    "trusted_expert": {
+      "label": {
+        "ar": "خبير موثوق",
+        "fr": "Expert fiable",
+        "en": "Trusted expert"
+      },
+      "bestFor": [
+        "medical_beauty",
+        "education_training",
+        "agency_service",
+        "real_estate"
+      ],
+      "signals": {
+        "ar": [
+          "وضوح",
+          "احترافية",
+          "ثقة قبل الزخرفة"
+        ],
+        "fr": [
+          "clarté",
+          "professionnalisme",
+          "confiance avant décoration"
+        ],
+        "en": [
+          "clarity",
+          "professionalism",
+          "trust before decoration"
+        ]
+      }
+    },
+    "premium_calm": {
+      "label": {
+        "ar": "راقي وهادئ",
+        "fr": "Premium calme",
+        "en": "Premium calm"
+      },
+      "bestFor": [
+        "medical_beauty",
+        "real_estate",
+        "restaurant_food"
+      ],
+      "signals": {
+        "ar": [
+          "ألوان قليلة",
+          "مساحات مريحة",
+          "صور واقعية"
+        ],
+        "fr": [
+          "peu de couleurs",
+          "espaces calmes",
+          "images réalistes"
+        ],
+        "en": [
+          "limited colors",
+          "calm spacing",
+          "realistic imagery"
+        ]
+      }
+    },
+    "local_human": {
+      "label": {
+        "ar": "قريب ومحلي",
+        "fr": "Local et humain",
+        "en": "Local and human"
+      },
+      "bestFor": [
+        "cleaning_service",
+        "restaurant_food",
+        "agriculture",
+        "education_training"
+      ],
+      "signals": {
+        "ar": [
+          "قرب",
+          "بساطة",
+          "سهولة التواصل"
+        ],
+        "fr": [
+          "proximité",
+          "simplicité",
+          "contact facile"
+        ],
+        "en": [
+          "proximity",
+          "simplicity",
+          "easy contact"
+        ]
+      }
+    },
+    "growth_system": {
+      "label": {
+        "ar": "نظام نمو",
+        "fr": "Système de croissance",
+        "en": "Growth system"
+      },
+      "bestFor": [
+        "agency_service",
+        "ecommerce",
+        "industry_innovation"
+      ],
+      "signals": {
+        "ar": [
+          "بيانات",
+          "استراتيجية",
+          "نتائج قابلة للقياس"
+        ],
+        "fr": [
+          "données",
+          "stratégie",
+          "résultats mesurables"
+        ],
+        "en": [
+          "data",
+          "strategy",
+          "measurable growth"
+        ]
+      }
+    }
+  },
+  "categoryProfiles": {
+    "agency_service": {
+      "brandDirection": {
+        "ar": "وكالة نمو استراتيجية لا تبيع خدمات عامة فقط، بل تعرض وضوحاً ونتائج قابلة للقياس.",
+        "fr": "Une agence de croissance stratégique, pas seulement un vendeur de services génériques.",
+        "en": "A strategic growth agency, not just a generic service provider."
+      },
+      "recommendedArchetypes": [
+        "growth_system",
+        "trusted_expert"
+      ],
+      "paletteRoles": [
+        "dark_navy",
+        "warm_gold",
+        "electric_cyan",
+        "soft_white"
+      ],
+      "typography": {
+        "ar": "Cairo / Tajawal مع وزن واضح للعناوين",
+        "fr": "Inter / Manrope avec titres nets",
+        "en": "Inter / Manrope with strong headings"
+      },
+      "logoIdeas": {
+        "ar": [
+          "رمز بسيط يوحي بالنمو أو النظام",
+          "Wordmark واضح مع لمسة تقنية",
+          "تجنب أيقونات الإعلانات المستهلكة"
+        ],
+        "fr": [
+          "symbole simple lié à la croissance ou au système",
+          "wordmark clair avec touche tech",
+          "éviter les icônes publicitaires génériques"
+        ],
+        "en": [
+          "simple growth/system symbol",
+          "clear wordmark with a tech touch",
+          "avoid overused ads icons"
+        ]
+      },
+      "mockups": [
+        "LinkedIn banner",
+        "case study cover",
+        "audit report cover",
+        "website hero visual",
+        "proposal template"
+      ],
+      "applicationSurfaces": [
+        "website hero / audit offer",
+        "LinkedIn founder post",
+        "strategy deck cover",
+        "case-study card",
+        "proposal header"
+      ],
+      "logoConstruction": {
+        "shapeLanguage": {
+          "ar": "هندسة بسيطة، توازن واضح، وقابلية قراءة على الهاتف.",
+          "fr": "géométrie simple, équilibre clair et lisibilité mobile.",
+          "en": "simple geometry, clear balance, and mobile readability."
+        },
+        "validation": {
+          "ar": "اختبر الشعار في حجم صغير، على خلفية داكنة وفاتحة، وداخل منشور اجتماعي قبل اعتماده.",
+          "fr": "tester le logo en petite taille, sur fond sombre/clair et dans un post social avant validation.",
+          "en": "test the logo at small size, on dark/light backgrounds, and inside a social post before approval."
+        }
+      }
+    },
+    "medical_beauty": {
+      "brandDirection": {
+        "ar": "هوية طبية/جمالية نظيفة تُظهر الثقة، النظافة، والنتيجة الطبيعية بدون مبالغة.",
+        "fr": "Identité médicale/beauty propre, centrée confiance, hygiène et résultat naturel.",
+        "en": "Clean medical/beauty identity focused on trust, hygiene and natural results."
+      },
+      "recommendedArchetypes": [
+        "trusted_expert",
+        "premium_calm"
+      ],
+      "paletteRoles": [
+        "clinical_white",
+        "soft_teal",
+        "warm_beige",
+        "deep_charcoal"
+      ],
+      "typography": {
+        "ar": "Cairo / Noto Kufi Arabic للثقة والوضوح",
+        "fr": "Manrope / Lora accent",
+        "en": "Manrope / Lora accent"
+      },
+      "logoIdeas": {
+        "ar": [
+          "رمز بسيط مرتبط بالعناية وليس مبالغة تجميلية",
+          "اعتماد أشكال دائرية ناعمة",
+          "تجنب الوردي الصارخ والوجوه المولدة غير الواقعية"
+        ],
+        "fr": [
+          "symbole soin sobre",
+          "formes douces et circulaires",
+          "éviter rose agressif et visages IA irréalistes"
+        ],
+        "en": [
+          "subtle care symbol",
+          "soft circular forms",
+          "avoid aggressive pink and unrealistic AI faces"
+        ]
+      },
+      "mockups": [
+        "clinic sign",
+        "appointment card",
+        "Instagram carousel cover",
+        "treatment menu",
+        "WhatsApp booking visual"
+      ],
+      "applicationSurfaces": [
+        "clinic reception sign",
+        "appointment card",
+        "Instagram care post",
+        "service brochure",
+        "WhatsApp booking visual"
+      ],
+      "logoConstruction": {
+        "shapeLanguage": {
+          "ar": "هندسة بسيطة، توازن واضح، وقابلية قراءة على الهاتف.",
+          "fr": "géométrie simple, équilibre clair et lisibilité mobile.",
+          "en": "simple geometry, clear balance, and mobile readability."
+        },
+        "validation": {
+          "ar": "اختبر الشعار في حجم صغير، على خلفية داكنة وفاتحة، وداخل منشور اجتماعي قبل اعتماده.",
+          "fr": "tester le logo en petite taille, sur fond sombre/clair et dans un post social avant validation.",
+          "en": "test the logo at small size, on dark/light backgrounds, and inside a social post before approval."
+        }
+      }
+    },
+    "cleaning_service": {
+      "brandDirection": {
+        "ar": "هوية خدمة منزلية موثوقة وسهلة، تركز على النظافة، الأمان، والوضوح في السعر والحجز.",
+        "fr": "Identité de service à domicile fiable, simple, axée propreté, sécurité, prix et réservation.",
+        "en": "Reliable home-service identity focused on cleanliness, safety, clear pricing and booking."
+      },
+      "recommendedArchetypes": [
+        "local_human",
+        "trusted_expert"
+      ],
+      "paletteRoles": [
+        "fresh_blue",
+        "clean_white",
+        "mint_green",
+        "trust_gray"
+      ],
+      "typography": {
+        "ar": "Cairo مع أزرار واضحة",
+        "fr": "Inter / Nunito",
+        "en": "Inter / Nunito"
+      },
+      "logoIdeas": {
+        "ar": [
+          "رمز نظافة بسيط بدون تعقيد",
+          "Wordmark قابل للقراءة على الهاتف",
+          "تجنب صور عامة من stock"
+        ],
+        "fr": [
+          "symbole propreté simple",
+          "wordmark lisible mobile",
+          "éviter photos stock génériques"
+        ],
+        "en": [
+          "simple cleaning symbol",
+          "mobile-readable wordmark",
+          "avoid generic stock visuals"
+        ]
+      },
+      "mockups": [
+        "service badge",
+        "booking card",
+        "before/after template",
+        "staff uniform badge",
+        "WhatsApp quote visual"
+      ],
+      "applicationSurfaces": [
+        "mobile booking card",
+        "service van sticker",
+        "client review post",
+        "price offer card",
+        "WhatsApp confirmation"
+      ],
+      "logoConstruction": {
+        "shapeLanguage": {
+          "ar": "هندسة بسيطة، توازن واضح، وقابلية قراءة على الهاتف.",
+          "fr": "géométrie simple, équilibre clair et lisibilité mobile.",
+          "en": "simple geometry, clear balance, and mobile readability."
+        },
+        "validation": {
+          "ar": "اختبر الشعار في حجم صغير، على خلفية داكنة وفاتحة، وداخل منشور اجتماعي قبل اعتماده.",
+          "fr": "tester le logo en petite taille, sur fond sombre/clair et dans un post social avant validation.",
+          "en": "test the logo at small size, on dark/light backgrounds, and inside a social post before approval."
+        }
+      }
+    },
+    "restaurant_food": {
+      "brandDirection": {
+        "ar": "هوية شهية وقريبة من الناس، تركّز على نوع المطبخ والتجربة وليس على صور طعام عشوائية.",
+        "fr": "Identité appétissante et proche, centrée cuisine et expérience, pas photos aléatoires.",
+        "en": "Appetizing human identity focused on cuisine and experience, not random food pictures."
+      },
+      "recommendedArchetypes": [
+        "local_human",
+        "premium_calm"
+      ],
+      "paletteRoles": [
+        "warm_red",
+        "spice_orange",
+        "cream",
+        "dark_brown"
+      ],
+      "typography": {
+        "ar": "Cairo / Reem Kufi حسب الطابع",
+        "fr": "Poppins / Playfair accent",
+        "en": "Poppins / Playfair accent"
+      },
+      "logoIdeas": {
+        "ar": [
+          "رمز مرتبط بالمطبخ أو المكون الرئيسي",
+          "هوية قابلة للطباعة على menu وpackaging",
+          "تجنب تعقيد الشعار"
+        ],
+        "fr": [
+          "symbole lié à la cuisine ou ingrédient clé",
+          "adapté menu/packaging",
+          "éviter logo complexe"
+        ],
+        "en": [
+          "symbol tied to cuisine/key ingredient",
+          "works on menu/packaging",
+          "avoid complex logos"
+        ]
+      },
+      "mockups": [
+        "menu cover",
+        "packaging sticker",
+        "Instagram menu post",
+        "storefront sign",
+        "delivery bag"
+      ],
+      "applicationSurfaces": [
+        "menu cover",
+        "delivery sticker",
+        "Instagram dish post",
+        "storefront sign",
+        "loyalty card"
+      ],
+      "logoConstruction": {
+        "shapeLanguage": {
+          "ar": "هندسة بسيطة، توازن واضح، وقابلية قراءة على الهاتف.",
+          "fr": "géométrie simple, équilibre clair et lisibilité mobile.",
+          "en": "simple geometry, clear balance, and mobile readability."
+        },
+        "validation": {
+          "ar": "اختبر الشعار في حجم صغير، على خلفية داكنة وفاتحة، وداخل منشور اجتماعي قبل اعتماده.",
+          "fr": "tester le logo en petite taille, sur fond sombre/clair et dans un post social avant validation.",
+          "en": "test the logo at small size, on dark/light backgrounds, and inside a social post before approval."
+        }
+      }
+    },
+    "ecommerce": {
+      "brandDirection": {
+        "ar": "هوية واضحة للبيع والثقة، تركز على سهولة الشراء، الضمان، وسرعة التواصل.",
+        "fr": "Identité e-commerce claire, centrée confiance, achat simple, garantie et contact rapide.",
+        "en": "Clear e-commerce identity focused on trust, easy purchase, guarantee and fast contact."
+      },
+      "recommendedArchetypes": [
+        "growth_system",
+        "local_human"
+      ],
+      "paletteRoles": [
+        "conversion_blue",
+        "signal_green",
+        "clean_white",
+        "dark_text"
+      ],
+      "typography": {
+        "ar": "Cairo / IBM Plex Sans Arabic",
+        "fr": "Inter / DM Sans",
+        "en": "Inter / DM Sans"
+      },
+      "logoIdeas": {
+        "ar": [
+          "Wordmark بسيط يصلح للتطبيق والتغليف",
+          "رمز ثقة أو حركة شراء بدون كليشيهات",
+          "تجنب تفاصيل كثيرة في الشعار"
+        ],
+        "fr": [
+          "wordmark simple pour app/packaging",
+          "symbole confiance/achat sans cliché",
+          "éviter détails excessifs"
+        ],
+        "en": [
+          "simple wordmark for app/packaging",
+          "trust/purchase symbol without cliché",
+          "avoid too much detail"
+        ]
+      },
+      "mockups": [
+        "product card",
+        "packaging label",
+        "Instagram shop post",
+        "website header",
+        "order confirmation visual"
+      ],
+      "applicationSurfaces": [
+        "product packaging",
+        "mobile product card",
+        "trust badge row",
+        "delivery insert",
+        "social proof post"
+      ],
+      "logoConstruction": {
+        "shapeLanguage": {
+          "ar": "هندسة بسيطة، توازن واضح، وقابلية قراءة على الهاتف.",
+          "fr": "géométrie simple, équilibre clair et lisibilité mobile.",
+          "en": "simple geometry, clear balance, and mobile readability."
+        },
+        "validation": {
+          "ar": "اختبر الشعار في حجم صغير، على خلفية داكنة وفاتحة، وداخل منشور اجتماعي قبل اعتماده.",
+          "fr": "tester le logo en petite taille, sur fond sombre/clair et dans un post social avant validation.",
+          "en": "test the logo at small size, on dark/light backgrounds, and inside a social post before approval."
+        }
+      }
+    },
+    "real_estate": {
+      "brandDirection": {
+        "ar": "هوية عقارية قوية وهادئة، تركز على الثقة، الموقع، وجودة القرار الاستثماري.",
+        "fr": "Identité immobilière solide, calme, centrée confiance, emplacement et décision d’investissement.",
+        "en": "Solid calm real-estate identity focused on trust, location and investment decision quality."
+      },
+      "recommendedArchetypes": [
+        "trusted_expert",
+        "premium_calm"
+      ],
+      "paletteRoles": [
+        "deep_navy",
+        "sand_gold",
+        "stone_gray",
+        "white"
+      ],
+      "typography": {
+        "ar": "Cairo / Noto Kufi Arabic",
+        "fr": "Manrope / Playfair accent",
+        "en": "Manrope / Playfair accent"
+      },
+      "logoIdeas": {
+        "ar": [
+          "رمز هندسي بسيط مرتبط بالمكان أو البناء",
+          "هوية تصلح للوحات ومطبوعات وموقع",
+          "تجنب أيقونة منزل عامة"
+        ],
+        "fr": [
+          "symbole géométrique lié lieu/construction",
+          "adapté panneaux/imprimés/site",
+          "éviter icône maison générique"
+        ],
+        "en": [
+          "simple geometric place/building symbol",
+          "works on signage/print/site",
+          "avoid generic house icon"
+        ]
+      },
+      "mockups": [
+        "project brochure cover",
+        "billboard sign",
+        "sales office card",
+        "website hero",
+        "property sheet"
+      ],
+      "applicationSurfaces": [
+        "property brochure",
+        "project signboard",
+        "investment sheet",
+        "website hero",
+        "WhatsApp lead card"
+      ],
+      "logoConstruction": {
+        "shapeLanguage": {
+          "ar": "هندسة بسيطة، توازن واضح، وقابلية قراءة على الهاتف.",
+          "fr": "géométrie simple, équilibre clair et lisibilité mobile.",
+          "en": "simple geometry, clear balance, and mobile readability."
+        },
+        "validation": {
+          "ar": "اختبر الشعار في حجم صغير، على خلفية داكنة وفاتحة، وداخل منشور اجتماعي قبل اعتماده.",
+          "fr": "tester le logo en petite taille, sur fond sombre/clair et dans un post social avant validation.",
+          "en": "test the logo at small size, on dark/light backgrounds, and inside a social post before approval."
+        }
+      }
+    },
+    "education_training": {
+      "brandDirection": {
+        "ar": "هوية تعليمية واضحة ومطمئنة، تبرز التحسن، المنهجية، والنتيجة العملية.",
+        "fr": "Identité éducative claire et rassurante, centrée progression, méthode et résultat pratique.",
+        "en": "Clear reassuring education identity focused on progress, method and practical outcomes."
+      },
+      "recommendedArchetypes": [
+        "trusted_expert",
+        "local_human"
+      ],
+      "paletteRoles": [
+        "knowledge_blue",
+        "warm_yellow",
+        "white",
+        "ink_gray"
+      ],
+      "typography": {
+        "ar": "Cairo / Tajawal",
+        "fr": "Inter / Nunito",
+        "en": "Inter / Nunito"
+      },
+      "logoIdeas": {
+        "ar": [
+          "رمز تعلم/تقدم بدون كليشيه القبعة",
+          "Wordmark بسيط ومناسب للمنصات",
+          "تجنب ألوان طفولية إذا كان الجمهور مهني"
+        ],
+        "fr": [
+          "symbole progrès/apprentissage sans cliché",
+          "wordmark simple pour plateformes",
+          "éviter couleurs enfantines pour public pro"
+        ],
+        "en": [
+          "progress/learning symbol without cliché",
+          "simple wordmark for platforms",
+          "avoid childish colors for professional audience"
+        ]
+      },
+      "mockups": [
+        "course cover",
+        "certificate template",
+        "social proof post",
+        "landing hero",
+        "student onboarding card"
+      ],
+      "applicationSurfaces": [
+        "course cover",
+        "certificate template",
+        "landing hero",
+        "student testimonial post",
+        "program sheet"
+      ],
+      "logoConstruction": {
+        "shapeLanguage": {
+          "ar": "هندسة بسيطة، توازن واضح، وقابلية قراءة على الهاتف.",
+          "fr": "géométrie simple, équilibre clair et lisibilité mobile.",
+          "en": "simple geometry, clear balance, and mobile readability."
+        },
+        "validation": {
+          "ar": "اختبر الشعار في حجم صغير، على خلفية داكنة وفاتحة، وداخل منشور اجتماعي قبل اعتماده.",
+          "fr": "tester le logo en petite taille, sur fond sombre/clair et dans un post social avant validation.",
+          "en": "test the logo at small size, on dark/light backgrounds, and inside a social post before approval."
+        }
+      }
+    }
+  },
+  "paletteLibrary": {
+    "dark_navy": {
+      "hex": "#07111f",
+      "role": {
+        "ar": "خلفية فاخرة/تقنية",
+        "fr": "fond premium/tech",
+        "en": "premium/tech background"
+      }
+    },
+    "warm_gold": {
+      "hex": "#d6a84f",
+      "role": {
+        "ar": "تمييز وثقة",
+        "fr": "accent confiance",
+        "en": "trust accent"
+      }
+    },
+    "electric_cyan": {
+      "hex": "#39d9d6",
+      "role": {
+        "ar": "لمسة ذكاء/تقنية",
+        "fr": "accent IA/tech",
+        "en": "AI/tech accent"
+      }
+    },
+    "clinical_white": {
+      "hex": "#f7fbfb",
+      "role": {
+        "ar": "نظافة وطب",
+        "fr": "hygiène médicale",
+        "en": "medical cleanliness"
+      }
+    },
+    "soft_teal": {
+      "hex": "#68c7bd",
+      "role": {
+        "ar": "عناية وطمأنينة",
+        "fr": "soin et calme",
+        "en": "care and calm"
+      }
+    },
+    "fresh_blue": {
+      "hex": "#2f80ed",
+      "role": {
+        "ar": "ثقة وخدمة",
+        "fr": "confiance service",
+        "en": "service trust"
+      }
+    },
+    "mint_green": {
+      "hex": "#5bd6a2",
+      "role": {
+        "ar": "نظافة وانتعاش",
+        "fr": "propreté fraîche",
+        "en": "fresh cleanliness"
+      }
+    },
+    "deep_navy": {
+      "hex": "#081526",
+      "role": {
+        "ar": "ثقة عالية",
+        "fr": "confiance forte",
+        "en": "high trust"
+      }
+    },
+    "sand_gold": {
+      "hex": "#c7a15a",
+      "role": {
+        "ar": "قيمة واستثمار",
+        "fr": "valeur investissement",
+        "en": "investment value"
+      }
+    }
+  },
+  "fallback": {
+    "summary": {
+      "ar": "الهوية يجب أن تجعل المشروع واضحاً وموثوقاً قبل أي زخرفة بصرية.",
+      "fr": "L’identité doit rendre le projet clair et fiable avant la décoration visuelle.",
+      "en": "The identity should make the project clear and trustworthy before visual decoration."
+    },
+    "cards": [
+      {
+        "id": "brand_direction",
+        "title": {
+          "ar": "اتجاه الهوية",
+          "fr": "Direction de marque",
+          "en": "Brand direction"
+        },
+        "status": {
+          "ar": "ثقة ووضوح",
+          "fr": "Confiance & clarté",
+          "en": "Trust & clarity"
+        },
+        "insight": {
+          "ar": "ابدأ بهوية بسيطة، سهلة القراءة، وقادرة على الظهور بثقة في الهاتف والموقع والسوشيال.",
+          "fr": "Commencer par une identité simple, lisible et fiable sur mobile, site et réseaux sociaux.",
+          "en": "Start with a simple, readable identity that feels trustworthy on mobile, website and social."
+        },
+        "points": {
+          "ar": [
+            "اسم واضح",
+            "ألوان قليلة",
+            "شعار قابل للتطبيق"
+          ],
+          "fr": [
+            "nom clair",
+            "peu de couleurs",
+            "logo applicable"
+          ],
+          "en": [
+            "clear name",
+            "few colors",
+            "usable logo"
+          ]
+        }
+      }
+    ],
+    "final": {
+      "status": {
+        "ar": "اتجاه أولي جاهز",
+        "fr": "Direction initiale prête",
+        "en": "Initial direction ready"
+      },
+      "reason": {
+        "ar": "الثقة والوضوح هما أساس الهوية قبل الجماليات.",
+        "fr": "La confiance et la clarté passent avant l’esthétique.",
+        "en": "Trust and clarity come before aesthetics."
+      },
+      "nextStep": {
+        "ar": "اختيار archetype ثم بناء logo direction و mockups أولية.",
+        "fr": "Choisir l’archétype puis créer direction logo et premiers mockups.",
+        "en": "Choose the archetype, then create logo direction and first mockups."
+      }
+    }
+  },
+  "agentRules": {
+    "mustDo": [
+      "Choose one primary archetype and one supporting archetype.",
+      "Recommend palette roles with reason, not only colors.",
+      "Give logo direction and mockup plan separately.",
+      "Adapt tone and typography to AR/FR/EN language."
+    ],
+    "avoid": [
+      "Do not overload with ten colors.",
+      "Do not mention final logo if no asset was generated.",
+      "Do not use generic words such as modern/professional without explaining the direction.",
+      "Do not copy luxury style for categories that need local trust and simplicity."
+    ],
+    "dashboardReadyFields": [
+      "brandSnapshot",
+      "personality",
+      "visualSystem",
+      "logoDirection",
+      "voiceMessage",
+      "mockupPlan",
+      "brandRisks"
+    ]
+  },
+  "contextKeys": [
+    "logo directions",
+    "colors",
+    "typography",
+    "tone",
+    "mockups",
+    "trust signals",
+    "category-specific identity",
+    "Morocco market fit"
+  ],
+  "dashboardRenderer": {
+    "id": "stage02_brand_dashboard_v03b",
+    "description": "Client-facing Stage 02 renderer that maps brand knowledge profiles into a concise executive brand dashboard.",
+    "sections": [
+      "hero_brand_direction",
+      "personality",
+      "visual_system",
+      "logo_direction",
+      "mockup_plan",
+      "brand_risks",
+      "client_note"
+    ],
+    "rules": [
+      "Show brand direction, not final generated assets.",
+      "Avoid internal data labels and fake logo claims.",
+      "Use category-specific brand profiles from brand.json.",
+      "Respect AR/FR/EN language and Arabic RTL layout."
+    ]
+  },
+  "premiumVisualSystem": {
+    "upgrade": "03C",
+    "purpose": "Turn Stage 02 into a client-facing brand system dashboard, not only text cards.",
+    "layout": [
+      "brand decision band",
+      "brand signal strip",
+      "strategy vs visual system grid",
+      "logo direction triptych",
+      "mockup/application lab",
+      "avoidance footer"
+    ],
+    "clientFacingRules": [
+      "Do not claim final logo generation.",
+      "Show logo directions as strategic concepts.",
+      "Keep palette roles and typography useful for implementation.",
+      "Arabic identity must preserve RTL readability and Moroccan trust context."
+    ]
+  },
+  "premiumMockupSystem": {
+    "upgrade": "03D",
+    "purpose": "Turn Stage 02 brand direction into client-facing logo direction previews and realistic CSS-based application mockups without claiming final generated logo assets.",
+    "rules": [
+      "Show three logo directions: wordmark, symbol, and combination logo.",
+      "Use project name, category tone, palette roles, and language to create realistic preview layouts.",
+      "Application mockups must look like preview surfaces, not plain text cards.",
+      "Do not claim the logo is final; label the output as a brand direction and first mockup direction.",
+      "Keep visuals lightweight using CSS/SVG/HTML only; no heavy image generation in dashboard runtime."
+    ],
+    "sections": [
+      {
+        "id": "logo_direction_studio",
+        "role": "Compare wordmark, symbol, and combination logo directions in one visual lab."
+      },
+      {
+        "id": "application_mockup_studio",
+        "role": "Show how the identity could appear on realistic first surfaces such as website hero, mobile/social post, business card, storefront/signage, and document cover."
+      },
+      {
+        "id": "brand_usage_note",
+        "role": "Explain what should be validated before final logo/image generation."
+      }
+    ]
+  },
+  "stage02QaSystem": {
+    "upgrade": "03E",
+    "purpose": "Validate that Stage 02 produces client-facing, multilingual, category-specific brand direction outputs before moving to later stages.",
+    "requiredOutputChecks": [
+      "brand decision band",
+      "brand signal strip",
+      "strategy and visual-system areas",
+      "three logo directions",
+      "realistic application/mockup studio",
+      "client note that this is direction, not final logo",
+      "no internal system words"
+    ],
+    "realProjectCases": [
+      {
+        "id": "ar_casablanca_agency",
+        "lang": "ar",
+        "category": "agency_service",
+        "project": "وكالة تسويق رقمية في الدار البيضاء"
+      },
+      {
+        "id": "ar_oujda_beauty",
+        "lang": "ar",
+        "category": "medical_beauty",
+        "project": "عيادة تجميل في وجدة"
+      },
+      {
+        "id": "fr_agadir_cleaning",
+        "lang": "fr",
+        "category": "cleaning_service",
+        "project": "Service de nettoyage à Agadir"
+      },
+      {
+        "id": "fr_fes_restaurant",
+        "lang": "fr",
+        "category": "restaurant_food",
+        "project": "Restaurant à Fès"
+      },
+      {
+        "id": "en_morocco_ecommerce",
+        "lang": "en",
+        "category": "ecommerce",
+        "project": "Morocco-wide e-commerce brand"
+      },
+      {
+        "id": "en_rabat_training",
+        "lang": "en",
+        "category": "education_training",
+        "project": "Training center in Rabat"
+      },
+      {
+        "id": "ar_tanger_real_estate",
+        "lang": "ar",
+        "category": "real_estate",
+        "project": "مشروع عقاري في طنجة"
+      }
+    ],
+    "clientSafetyRules": [
+      "Do not claim that final logo files are generated in Stage 02.",
+      "Do not expose prompt, JSON, renderer, fallback, registry, or source IDs to the client.",
+      "Keep Stage 02 focused on brand direction; detailed creative production belongs to the Creative Studio stage.",
+      "Arabic output must remain RTL-readable and avoid untranslated English UI labels."
+    ]
+  }
+}

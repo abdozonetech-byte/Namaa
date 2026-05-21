@@ -1,0 +1,623 @@
+{
+  "version": "1.0.0",
+  "registryId": "stage_01_national_regional_source_map",
+  "title": "Stage 01 Source Mapping — National vs Regional Morocco Intelligence",
+  "purpose": "Help Namaa decide which sources to use for national support context, regional/local investment path, city signals, category signals, and fresh-check warnings.",
+  "lastReviewed": "2026-05-20",
+  "sourcePolicy": {
+    "importantClaimRule": "Support, funding, eligibility, legal, official statistics, investment incentives, and active program claims must map to one or more source IDs.",
+    "displayRule": "Client-facing cards show short source names and cautious wording; detailed amounts/deadlines stay behind live verification.",
+    "fallbackRule": "If Gemini is unavailable, use this map to choose safe source-backed hints and never invent program specifics.",
+    "regionalRule": "When a region/city is selected, include the matching regional CRI as the first regional verification path, then use national sources as broader context."
+  },
+  "nationalSourceGroups": {
+    "entrepreneurship_and_support": {
+      "sourceIds": [
+        "forsa_program_faq",
+        "anapec_entrepreneuriat_autoentrepreneur",
+        "maroc_pme_pacte_tpme",
+        "cri_invest_platform"
+      ],
+      "useWhen": [
+        "idea_holder",
+        "auto_entrepreneur",
+        "first_business",
+        "small_service",
+        "early_stage_company"
+      ],
+      "clientMessage": {
+        "ar": "تحقق من برامج المواكبة الوطنية حسب مرحلة المشروع والوضع القانوني.",
+        "fr": "Vérifier les dispositifs nationaux selon la maturité et le statut du projet.",
+        "en": "Check national support mechanisms based on maturity and legal status."
+      }
+    },
+    "financing_and_guarantees": {
+      "sourceIds": [
+        "tamwilcom_financing_guarantees",
+        "maroc_pme_pacte_tpme",
+        "amdie_investment_charter"
+      ],
+      "useWhen": [
+        "financing",
+        "growth",
+        "investment",
+        "startup",
+        "sme",
+        "scale_up"
+      ],
+      "clientMessage": {
+        "ar": "التمويل والضمانات تحتاج تحققاً مباشراً من المؤسسة المعنية قبل عرض أي رقم.",
+        "fr": "Le financement et les garanties nécessitent une vérification directe avant tout chiffre.",
+        "en": "Financing and guarantees require direct verification before showing any figure."
+      }
+    },
+    "legal_identity_and_brand": {
+      "sourceIds": [
+        "ompic_creation_company_brand",
+        "cri_invest_platform"
+      ],
+      "useWhen": [
+        "company_creation",
+        "brand_name",
+        "trademark",
+        "commercial_registry"
+      ],
+      "clientMessage": {
+        "ar": "قبل إطلاق الاسم أو الهوية، يجب التحقق من المسار القانوني وحماية الاسم.",
+        "fr": "Avant le lancement, vérifier le parcours légal et la protection du nom.",
+        "en": "Before launch, verify the legal path and name protection."
+      }
+    },
+    "statistics_and_market_context": {
+      "sourceIds": [
+        "hcp_morocco_statistics",
+        "datareportal_morocco_digital"
+      ],
+      "useWhen": [
+        "market_signal",
+        "population",
+        "digital_behavior",
+        "regional_context"
+      ],
+      "clientMessage": {
+        "ar": "استعمل الإحصائيات كإشارة سياقية لا كضمان للطلب.",
+        "fr": "Utiliser les statistiques comme signal de contexte, pas comme garantie de demande.",
+        "en": "Use statistics as context signals, not demand guarantees."
+      }
+    },
+    "industry_innovation": {
+      "sourceIds": [
+        "mcinet_fsi_innovation",
+        "amdie_investment_charter",
+        "tamwilcom_financing_guarantees"
+      ],
+      "useWhen": [
+        "industry",
+        "innovation",
+        "manufacturing",
+        "startup",
+        "technology"
+      ],
+      "clientMessage": {
+        "ar": "المشاريع الابتكارية أو الصناعية تحتاج تحققاً من البرامج القطاعية والاستثمارية الحالية.",
+        "fr": "Les projets innovants ou industriels doivent vérifier les dispositifs sectoriels et d’investissement actuels.",
+        "en": "Innovation or industrial projects should verify current sector and investment mechanisms."
+      }
+    },
+    "agriculture_and_local_products": {
+      "sourceIds": [
+        "ada_chabab_agri",
+        "cri_invest_platform",
+        "hcp_morocco_statistics"
+      ],
+      "useWhen": [
+        "agriculture",
+        "agri_business",
+        "local_products",
+        "cooperative"
+      ],
+      "clientMessage": {
+        "ar": "المشاريع الفلاحية والمنتجات المحلية تحتاج ربطاً بين الجهة، السلسلة الإنتاجية، وبرامج المواكبة.",
+        "fr": "Les projets agricoles et produits du terroir doivent relier région, chaîne de valeur et accompagnement.",
+        "en": "Agriculture/local product projects should connect region, value chain, and support path."
+      }
+    }
+  },
+  "regionalSourceLayer": {
+    "description": "One regional CRI reference is attached to each of the 12 regions. It guides local verification but does not replace national eligibility checks.",
+    "regions": {
+      "casablanca_settat": {
+        "regionName": {
+          "ar": "الدار البيضاء-سطات",
+          "fr": "Casablanca-Settat",
+          "en": "Casablanca-Settat"
+        },
+        "primaryRegionalSourceId": "region_cri_casablanca_settat",
+        "regionalSourceName": {
+          "ar": "CRI الدار البيضاء-سطات / CasaInvest",
+          "fr": "CRI Casablanca-Settat / CasaInvest",
+          "en": "Casablanca-Settat RIC / CasaInvest"
+        },
+        "nationalSourceIds": [
+          "maroc_pme_pacte_tpme",
+          "cri_invest_platform",
+          "tamwilcom_financing_guarantees",
+          "forsa_program_faq",
+          "anapec_entrepreneuriat_autoentrepreneur",
+          "ompic_creation_company_brand",
+          "hcp_morocco_statistics",
+          "datareportal_morocco_digital",
+          "amdie_investment_charter"
+        ],
+        "useFor": [
+          "regional_path",
+          "local_opportunity_signal",
+          "support_direction",
+          "city_fit"
+        ],
+        "freshCheckRequired": true
+      },
+      "rabat_sale_kenitra": {
+        "regionName": {
+          "ar": "الرباط-سلا-القنيطرة",
+          "fr": "Rabat-Salé-Kénitra",
+          "en": "Rabat-Salé-Kénitra"
+        },
+        "primaryRegionalSourceId": "region_cri_rabat_sale_kenitra",
+        "regionalSourceName": {
+          "ar": "CRI الرباط-سلا-القنيطرة",
+          "fr": "CRI Rabat-Salé-Kénitra",
+          "en": "Rabat-Salé-Kénitra RIC"
+        },
+        "nationalSourceIds": [
+          "maroc_pme_pacte_tpme",
+          "cri_invest_platform",
+          "tamwilcom_financing_guarantees",
+          "forsa_program_faq",
+          "anapec_entrepreneuriat_autoentrepreneur",
+          "ompic_creation_company_brand",
+          "hcp_morocco_statistics",
+          "datareportal_morocco_digital",
+          "amdie_investment_charter"
+        ],
+        "useFor": [
+          "regional_path",
+          "local_opportunity_signal",
+          "support_direction",
+          "city_fit"
+        ],
+        "freshCheckRequired": true
+      },
+      "marrakech_safi": {
+        "regionName": {
+          "ar": "مراكش-آسفي",
+          "fr": "Marrakech-Safi",
+          "en": "Marrakech-Safi"
+        },
+        "primaryRegionalSourceId": "region_cri_marrakech_safi",
+        "regionalSourceName": {
+          "ar": "CRI مراكش-آسفي",
+          "fr": "CRI Marrakech-Safi",
+          "en": "Marrakech-Safi RIC"
+        },
+        "nationalSourceIds": [
+          "maroc_pme_pacte_tpme",
+          "cri_invest_platform",
+          "tamwilcom_financing_guarantees",
+          "forsa_program_faq",
+          "anapec_entrepreneuriat_autoentrepreneur",
+          "ompic_creation_company_brand",
+          "hcp_morocco_statistics",
+          "datareportal_morocco_digital",
+          "amdie_investment_charter"
+        ],
+        "useFor": [
+          "regional_path",
+          "local_opportunity_signal",
+          "support_direction",
+          "city_fit"
+        ],
+        "freshCheckRequired": true
+      },
+      "fes_meknes": {
+        "regionName": {
+          "ar": "فاس-مكناس",
+          "fr": "Fès-Meknès",
+          "en": "Fès-Meknès"
+        },
+        "primaryRegionalSourceId": "region_cri_fes_meknes",
+        "regionalSourceName": {
+          "ar": "CRI فاس-مكناس",
+          "fr": "CRI Fès-Meknès",
+          "en": "Fès-Meknès RIC"
+        },
+        "nationalSourceIds": [
+          "maroc_pme_pacte_tpme",
+          "cri_invest_platform",
+          "tamwilcom_financing_guarantees",
+          "forsa_program_faq",
+          "anapec_entrepreneuriat_autoentrepreneur",
+          "ompic_creation_company_brand",
+          "hcp_morocco_statistics",
+          "datareportal_morocco_digital",
+          "amdie_investment_charter"
+        ],
+        "useFor": [
+          "regional_path",
+          "local_opportunity_signal",
+          "support_direction",
+          "city_fit"
+        ],
+        "freshCheckRequired": true
+      },
+      "souss_massa": {
+        "regionName": {
+          "ar": "سوس-ماسة",
+          "fr": "Souss-Massa",
+          "en": "Souss-Massa"
+        },
+        "primaryRegionalSourceId": "region_cri_souss_massa",
+        "regionalSourceName": {
+          "ar": "CRI سوس-ماسة / Agadir Invest",
+          "fr": "CRI Souss-Massa / Agadir Invest",
+          "en": "Souss-Massa RIC / Agadir Invest"
+        },
+        "nationalSourceIds": [
+          "maroc_pme_pacte_tpme",
+          "cri_invest_platform",
+          "tamwilcom_financing_guarantees",
+          "forsa_program_faq",
+          "anapec_entrepreneuriat_autoentrepreneur",
+          "ompic_creation_company_brand",
+          "hcp_morocco_statistics",
+          "datareportal_morocco_digital",
+          "amdie_investment_charter"
+        ],
+        "useFor": [
+          "regional_path",
+          "local_opportunity_signal",
+          "support_direction",
+          "city_fit"
+        ],
+        "freshCheckRequired": true
+      },
+      "oriental": {
+        "regionName": {
+          "ar": "الشرق",
+          "fr": "L’Oriental",
+          "en": "Oriental"
+        },
+        "primaryRegionalSourceId": "region_cri_oriental",
+        "regionalSourceName": {
+          "ar": "CRI الشرق / Oriental Invest",
+          "fr": "CRI Oriental / Oriental Invest",
+          "en": "Oriental RIC / Oriental Invest"
+        },
+        "nationalSourceIds": [
+          "maroc_pme_pacte_tpme",
+          "cri_invest_platform",
+          "tamwilcom_financing_guarantees",
+          "forsa_program_faq",
+          "anapec_entrepreneuriat_autoentrepreneur",
+          "ompic_creation_company_brand",
+          "hcp_morocco_statistics",
+          "datareportal_morocco_digital",
+          "amdie_investment_charter"
+        ],
+        "useFor": [
+          "regional_path",
+          "local_opportunity_signal",
+          "support_direction",
+          "city_fit"
+        ],
+        "freshCheckRequired": true
+      },
+      "tanger_tetouan_al_hoceima": {
+        "regionName": {
+          "ar": "طنجة-تطوان-الحسيمة",
+          "fr": "Tanger-Tétouan-Al Hoceïma",
+          "en": "Tangier-Tetouan-Al Hoceima"
+        },
+        "primaryRegionalSourceId": "region_cri_tanger_tetouan_al_hoceima",
+        "regionalSourceName": {
+          "ar": "CRI طنجة-تطوان-الحسيمة",
+          "fr": "CRI Tanger-Tétouan-Al Hoceïma",
+          "en": "Tangier-Tetouan-Al Hoceima RIC"
+        },
+        "nationalSourceIds": [
+          "maroc_pme_pacte_tpme",
+          "cri_invest_platform",
+          "tamwilcom_financing_guarantees",
+          "forsa_program_faq",
+          "anapec_entrepreneuriat_autoentrepreneur",
+          "ompic_creation_company_brand",
+          "hcp_morocco_statistics",
+          "datareportal_morocco_digital",
+          "amdie_investment_charter"
+        ],
+        "useFor": [
+          "regional_path",
+          "local_opportunity_signal",
+          "support_direction",
+          "city_fit"
+        ],
+        "freshCheckRequired": true
+      },
+      "beni_mellal_khenifra": {
+        "regionName": {
+          "ar": "بني ملال-خنيفرة",
+          "fr": "Béni Mellal-Khénifra",
+          "en": "Beni Mellal-Khenifra"
+        },
+        "primaryRegionalSourceId": "region_cri_beni_mellal_khenifra",
+        "regionalSourceName": {
+          "ar": "CRI بني ملال-خنيفرة",
+          "fr": "CRI Béni Mellal-Khénifra",
+          "en": "Béni Mellal-Khénifra RIC"
+        },
+        "nationalSourceIds": [
+          "maroc_pme_pacte_tpme",
+          "cri_invest_platform",
+          "tamwilcom_financing_guarantees",
+          "forsa_program_faq",
+          "anapec_entrepreneuriat_autoentrepreneur",
+          "ompic_creation_company_brand",
+          "hcp_morocco_statistics",
+          "datareportal_morocco_digital",
+          "amdie_investment_charter"
+        ],
+        "useFor": [
+          "regional_path",
+          "local_opportunity_signal",
+          "support_direction",
+          "city_fit"
+        ],
+        "freshCheckRequired": true
+      },
+      "draa_tafilalet": {
+        "regionName": {
+          "ar": "درعة-تافيلالت",
+          "fr": "Drâa-Tafilalet",
+          "en": "Draa-Tafilalet"
+        },
+        "primaryRegionalSourceId": "region_cri_draa_tafilalet",
+        "regionalSourceName": {
+          "ar": "CRI درعة-تافيلالت",
+          "fr": "CRI Drâa-Tafilalet",
+          "en": "Drâa-Tafilalet RIC"
+        },
+        "nationalSourceIds": [
+          "maroc_pme_pacte_tpme",
+          "cri_invest_platform",
+          "tamwilcom_financing_guarantees",
+          "forsa_program_faq",
+          "anapec_entrepreneuriat_autoentrepreneur",
+          "ompic_creation_company_brand",
+          "hcp_morocco_statistics",
+          "datareportal_morocco_digital",
+          "amdie_investment_charter"
+        ],
+        "useFor": [
+          "regional_path",
+          "local_opportunity_signal",
+          "support_direction",
+          "city_fit"
+        ],
+        "freshCheckRequired": true
+      },
+      "guelmim_oued_noun": {
+        "regionName": {
+          "ar": "كلميم-واد نون",
+          "fr": "Guelmim-Oued Noun",
+          "en": "Guelmim-Oued Noun"
+        },
+        "primaryRegionalSourceId": "region_cri_guelmim_oued_noun",
+        "regionalSourceName": {
+          "ar": "CRI كلميم-واد نون",
+          "fr": "CRI Guelmim-Oued Noun",
+          "en": "Guelmim-Oued Noun RIC"
+        },
+        "nationalSourceIds": [
+          "maroc_pme_pacte_tpme",
+          "cri_invest_platform",
+          "tamwilcom_financing_guarantees",
+          "forsa_program_faq",
+          "anapec_entrepreneuriat_autoentrepreneur",
+          "ompic_creation_company_brand",
+          "hcp_morocco_statistics",
+          "datareportal_morocco_digital",
+          "amdie_investment_charter"
+        ],
+        "useFor": [
+          "regional_path",
+          "local_opportunity_signal",
+          "support_direction",
+          "city_fit"
+        ],
+        "freshCheckRequired": true
+      },
+      "laayoune_sakia_el_hamra": {
+        "regionName": {
+          "ar": "العيون-الساقية الحمراء",
+          "fr": "Laâyoune-Sakia El Hamra",
+          "en": "Laayoune-Sakia El Hamra"
+        },
+        "primaryRegionalSourceId": "region_cri_laayoune_sakia_el_hamra",
+        "regionalSourceName": {
+          "ar": "CRI العيون-الساقية الحمراء",
+          "fr": "CRI Laâyoune-Sakia El Hamra",
+          "en": "Laâyoune-Sakia El Hamra RIC"
+        },
+        "nationalSourceIds": [
+          "maroc_pme_pacte_tpme",
+          "cri_invest_platform",
+          "tamwilcom_financing_guarantees",
+          "forsa_program_faq",
+          "anapec_entrepreneuriat_autoentrepreneur",
+          "ompic_creation_company_brand",
+          "hcp_morocco_statistics",
+          "datareportal_morocco_digital",
+          "amdie_investment_charter"
+        ],
+        "useFor": [
+          "regional_path",
+          "local_opportunity_signal",
+          "support_direction",
+          "city_fit"
+        ],
+        "freshCheckRequired": true
+      },
+      "dakhla_oued_ed_dahab": {
+        "regionName": {
+          "ar": "الداخلة-وادي الذهب",
+          "fr": "Dakhla-Oued Ed-Dahab",
+          "en": "Dakhla-Oued Ed-Dahab"
+        },
+        "primaryRegionalSourceId": "region_cri_dakhla_oued_ed_dahab",
+        "regionalSourceName": {
+          "ar": "CRI الداخلة-وادي الذهب",
+          "fr": "CRI Dakhla-Oued Ed-Dahab",
+          "en": "Dakhla-Oued Ed-Dahab RIC"
+        },
+        "nationalSourceIds": [
+          "maroc_pme_pacte_tpme",
+          "cri_invest_platform",
+          "tamwilcom_financing_guarantees",
+          "forsa_program_faq",
+          "anapec_entrepreneuriat_autoentrepreneur",
+          "ompic_creation_company_brand",
+          "hcp_morocco_statistics",
+          "datareportal_morocco_digital",
+          "amdie_investment_charter"
+        ],
+        "useFor": [
+          "regional_path",
+          "local_opportunity_signal",
+          "support_direction",
+          "city_fit"
+        ],
+        "freshCheckRequired": true
+      }
+    }
+  },
+  "categorySourceMatrix": {
+    "medical_beauty": {
+      "national": [
+        "ompic_creation_company_brand",
+        "hcp_morocco_statistics",
+        "datareportal_morocco_digital"
+      ],
+      "regional": "selected_region_cri",
+      "notes": "Use market/trust and local competition signals. Any medical authorization details require live verification outside this KB."
+    },
+    "cleaning_service": {
+      "national": [
+        "anapec_entrepreneuriat_autoentrepreneur",
+        "ompic_creation_company_brand",
+        "datareportal_morocco_digital"
+      ],
+      "regional": "selected_region_cri",
+      "notes": "Good for local service validation, WhatsApp/lead generation, trust proof, and regional city fit."
+    },
+    "real_estate": {
+      "national": [
+        "cri_invest_platform",
+        "amdie_investment_charter",
+        "hcp_morocco_statistics"
+      ],
+      "regional": "selected_region_cri",
+      "notes": "Use regional investment and city demand signals; avoid project/legal claims without fresh verification."
+    },
+    "restaurant_food": {
+      "national": [
+        "ompic_creation_company_brand",
+        "anapec_entrepreneuriat_autoentrepreneur",
+        "hcp_morocco_statistics"
+      ],
+      "regional": "selected_region_cri",
+      "notes": "Use tourism/local flow signals and start with small demand validation."
+    },
+    "ecommerce": {
+      "national": [
+        "datareportal_morocco_digital",
+        "ompic_creation_company_brand",
+        "hcp_morocco_statistics"
+      ],
+      "regional": "selected_region_cri",
+      "notes": "Treat as online/national when city demand is limited; use local products when relevant."
+    },
+    "agency_service": {
+      "national": [
+        "datareportal_morocco_digital",
+        "ompic_creation_company_brand",
+        "anapec_entrepreneuriat_autoentrepreneur"
+      ],
+      "regional": "selected_region_cri",
+      "notes": "Regional fit depends on client concentration; B2B agencies may target national market."
+    },
+    "education_training": {
+      "national": [
+        "anapec_entrepreneuriat_autoentrepreneur",
+        "hcp_morocco_statistics",
+        "ompic_creation_company_brand"
+      ],
+      "regional": "selected_region_cri",
+      "notes": "Use city student/professional hub signals; exact authorization rules need live verification."
+    },
+    "agriculture": {
+      "national": [
+        "ada_chabab_agri",
+        "hcp_morocco_statistics",
+        "cri_invest_platform"
+      ],
+      "regional": "selected_region_cri",
+      "notes": "Strongly region-dependent; tie to value chain and local production profile."
+    },
+    "industry_innovation": {
+      "national": [
+        "mcinet_fsi_innovation",
+        "tamwilcom_financing_guarantees",
+        "amdie_investment_charter",
+        "maroc_pme_pacte_tpme"
+      ],
+      "regional": "selected_region_cri",
+      "notes": "Requires regional land/industrial-zone and support verification."
+    }
+  },
+  "stage01CardSourceRules": {
+    "local_fit": [
+      "selected_region_cri",
+      "hcp_morocco_statistics"
+    ],
+    "regional_opportunity": [
+      "selected_region_cri",
+      "cri_invest_platform",
+      "micepp_cri_regions_map"
+    ],
+    "support_direction": [
+      "selected_region_cri",
+      "maroc_pme_pacte_tpme",
+      "tamwilcom_financing_guarantees",
+      "anapec_entrepreneuriat_autoentrepreneur",
+      "forsa_program_faq"
+    ],
+    "legal_name_readiness": [
+      "ompic_creation_company_brand",
+      "cri_invest_platform"
+    ],
+    "digital_readiness": [
+      "datareportal_morocco_digital"
+    ],
+    "risk_control": [
+      "hcp_morocco_statistics",
+      "selected_region_cri"
+    ]
+  },
+  "agentInstructions": [
+    "Always separate: national support ≠ regional support ≠ city signal.",
+    "Use the selected region CRI as a next verification path, not as proof of eligibility.",
+    "For small local service projects, prioritize city/region fit, trust, WhatsApp/landing path, and simple validation.",
+    "For digital/e-commerce/SaaS projects in smaller cities, avoid trapping the project in one city; suggest national/online targeting when appropriate.",
+    "When data is missing, return a cautious 'needs validation' signal instead of guessing."
+  ]
+}

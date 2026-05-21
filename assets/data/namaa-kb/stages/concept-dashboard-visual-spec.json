@@ -1,0 +1,289 @@
+{
+  "version": "02J-1",
+  "name": "Stage 01 Final Dashboard Visual Specification",
+  "purpose": "Lock the final visual direction for Stage 01 before implementation: an executive Morocco market-study dashboard, not a long stacked report.",
+  "northStar": {
+    "ar": "من أول 10 ثوانٍ، يجب أن يفهم العميل: هل الفكرة واعدة؟ لماذا؟ ما الدليل؟ وما أول خطوة تحقق؟",
+    "fr": "En 10 secondes, le client doit comprendre : l’idée est-elle prometteuse ? pourquoi ? avec quelles preuves ? quelle première validation ?",
+    "en": "Within 10 seconds, the client should understand: is the idea promising, why, what evidence supports it, and what should be validated first?"
+  },
+  "visualReference": {
+    "status": "locked_direction_not_pixel_perfect_image",
+    "description": "Use the approved dark executive dashboard mockup as the target organization: header decision band, metric strip, market evidence grid, decision/recommendation panel, compact sources footer.",
+    "constraints": [
+      "Do not reproduce the mockup as a static image; implement it as responsive React UI.",
+      "The target is structural fidelity and premium organization, not exact pixel-perfect image cloning in one pass.",
+      "Arabic is the primary validation language and must be RTL-first."
+    ]
+  },
+  "pageModel": {
+    "desktop": {
+      "maxContentWidth": "wide but centered; avoid narrow long columns",
+      "grid": "12-column executive grid with two primary zones: Evidence and Decision",
+      "rows": [
+        {
+          "id": "top_decision_band",
+          "name": {
+            "ar": "شريط القرار العلوي",
+            "fr": "Bande décisionnelle",
+            "en": "Top decision band"
+          },
+          "role": "First-glance answer. Shows project identity, location, scope, initial decision, and one compact score.",
+          "layout": "full-width compact card",
+          "mustContain": [
+            "project name",
+            "field/category",
+            "city/region",
+            "scope local/regional/national/online",
+            "initial decision",
+            "fit score donut/gauge"
+          ],
+          "mustNotContain": [
+            "long paragraphs",
+            "source card grid",
+            "internal labels"
+          ]
+        },
+        {
+          "id": "metric_strip",
+          "name": {
+            "ar": "مؤشرات سريعة",
+            "fr": "Indicateurs rapides",
+            "en": "Quick metrics"
+          },
+          "role": "Small evidence-driven indicators below the decision band.",
+          "layout": "4 compact metric cards in one row when possible",
+          "mustContain": [
+            "market attractiveness",
+            "competition pressure",
+            "legal/support readiness",
+            "source confidence"
+          ],
+          "chartTypes": [
+            "donut_gauge",
+            "mini_bar",
+            "pressure_meter",
+            "confidence_meter"
+          ]
+        },
+        {
+          "id": "main_grid",
+          "name": {
+            "ar": "شبكة الدراسة الرئيسية",
+            "fr": "Grille principale",
+            "en": "Main study grid"
+          },
+          "role": "Organize all detailed information into two columns instead of a long report.",
+          "layout": "left: market evidence; right: decision and validation",
+          "columns": [
+            {
+              "id": "market_evidence",
+              "width": "7/12 desktop",
+              "sections": [
+                "local_regional_context",
+                "market_signal",
+                "field_density_competition"
+              ],
+              "rule": "This side explains the evidence and signals behind the decision. It can use charts when data supports them."
+            },
+            {
+              "id": "decision_readiness",
+              "width": "5/12 desktop",
+              "sections": [
+                "legal_support_readiness",
+                "initial_opportunity_decision",
+                "first_validation_actions"
+              ],
+              "rule": "This side explains what the founder should do next and what must be checked first."
+            }
+          ]
+        },
+        {
+          "id": "compact_sources_footer",
+          "name": {
+            "ar": "مصادر مختصرة",
+            "fr": "Sources compactes",
+            "en": "Compact sources"
+          },
+          "role": "Show only sources actually used by visible claims, in a small footer block.",
+          "layout": "one compact row/grid, not a large section",
+          "mustContain": [
+            "source name",
+            "claim role",
+            "review date/freshness"
+          ],
+          "mustNotContain": [
+            "source IDs",
+            "raw filenames",
+            "big repeated descriptions"
+          ]
+        }
+      ]
+    },
+    "tablet": {
+      "grid": "two-column as long as readable; collapse only when space is not enough",
+      "priority": "decision band and metric strip remain above detailed cards"
+    },
+    "mobile": {
+      "grid": "single-column, but keep same information order",
+      "rule": "Charts become compact horizontal components; sources stay collapsed/compact."
+    }
+  },
+  "sectionContracts": {
+    "summary_scope": {
+      "clientQuestion": {
+        "ar": "ما هو المشروع وأين سيبدأ؟",
+        "fr": "Quel est le projet et où démarre-t-il ?",
+        "en": "What is the project and where does it start?"
+      },
+      "displayRole": "identity and scope only",
+      "maxTextLines": 3,
+      "sourcePolicy": "no source needed unless adding external facts"
+    },
+    "city_region_context": {
+      "clientQuestion": {
+        "ar": "ما سياق المدينة والجهة؟",
+        "fr": "Quel est le contexte ville/région ?",
+        "en": "What is the city/region context?"
+      },
+      "displayRole": "city role, regional hub distance, administrative region, high-value population/tier facts when available",
+      "maxTextLines": 5,
+      "sourcePolicy": "mandatory for population/demographic/statistical facts"
+    },
+    "market_signal": {
+      "clientQuestion": {
+        "ar": "هل السوق يعطي إشارة إيجابية؟",
+        "fr": "Le marché donne-t-il un signal positif ?",
+        "en": "Does the market show a positive signal?"
+      },
+      "displayRole": "market attractiveness and relevant Moroccan business signal",
+      "chart": "signal_bars_or_metric_strip",
+      "sourcePolicy": "mandatory for national digital, company creation, or official market facts"
+    },
+    "field_density_competition": {
+      "clientQuestion": {
+        "ar": "هل المجال مزدحم أو قابل للدخول؟",
+        "fr": "Le domaine est-il dense ou accessible ?",
+        "en": "Is the field crowded or accessible?"
+      },
+      "displayRole": "competition pressure and field-density estimate policy",
+      "chart": "pressure_meter",
+      "sourcePolicy": "mandatory for exact numbers; estimate labels required for non-official counts"
+    },
+    "legal_support_readiness": {
+      "clientQuestion": {
+        "ar": "ما أول تحقق قانوني أو مواكبة؟",
+        "fr": "Quelle première vérification légale ou d’accompagnement ?",
+        "en": "What legal/support check is needed first?"
+      },
+      "displayRole": "legal form direction, name/brand check, current support direction",
+      "chart": "checklist_meter",
+      "sourcePolicy": "mandatory for legal/institutional/support claims"
+    },
+    "initial_decision_validation": {
+      "clientQuestion": {
+        "ar": "ما القرار الأولي وما الذي يجب اختباره؟",
+        "fr": "Quelle décision initiale et quoi valider ?",
+        "en": "What is the initial decision and what must be validated?"
+      },
+      "displayRole": "one clear decision plus validation priorities",
+      "chart": "donut_gauge",
+      "sourcePolicy": "sources optional unless factual claims are included"
+    },
+    "sources_used": {
+      "clientQuestion": {
+        "ar": "ما المصادر التي دعمت المعلومات المهمة؟",
+        "fr": "Quelles sources soutiennent les informations importantes ?",
+        "en": "Which sources support the important information?"
+      },
+      "displayRole": "compact trust footer",
+      "sourcePolicy": "only sources used by visible claims; no decorative sources"
+    }
+  },
+  "cardSystem": {
+    "componentNamesToBuildNext": [
+      "Stage01DecisionBand",
+      "Stage01MetricStrip",
+      "Stage01EvidenceCard",
+      "Stage01DecisionCard",
+      "Stage01ActionList",
+      "Stage01CompactSources"
+    ],
+    "sharedCardRules": [
+      "Every card must have one purpose and one main message.",
+      "A card may show one microchart OR one short insight paragraph, not both as large elements.",
+      "Bullets are limited to 2-3 items.",
+      "No skeleton lines in final client-facing Stage 01.",
+      "No internal terms: fallback, KB, registry, source id, raw data, manifest.",
+      "Do not fill space with text; reduce the section instead."
+    ],
+    "densityRules": {
+      "desktop": "Prefer compact cards with consistent heights inside each row.",
+      "arabic": "Use larger line-height, shorter lines, and stronger title contrast; avoid narrow Arabic paragraphs.",
+      "charts": "Charts are small decision aids; no oversized chart blocks."
+    }
+  },
+  "sourceDisplayRules": {
+    "inlineSourceWhen": [
+      "population/demographic fact",
+      "official institutional context",
+      "legal/formality/support direction",
+      "company creation or economic indicator",
+      "national digital indicator",
+      "competition/density estimate"
+    ],
+    "doNotInlineSourceFor": [
+      "generic advisory text",
+      "user-entered project name/category/location",
+      "positioning idea without a factual claim",
+      "first action suggestion unless tied to a legal/support claim"
+    ],
+    "finalFooter": "Compact list only; show source name, role, trust label, review date/freshness."
+  },
+  "animationPerformanceRules": {
+    "allowed": [
+      "one-time card reveal",
+      "microchart value animation",
+      "subtle hover lift",
+      "reduced glow"
+    ],
+    "forbidden": [
+      "continuous heavy animations",
+      "3D chart effects",
+      "layout-shifting animations",
+      "large canvas/WebGL for Stage 01"
+    ],
+    "performanceTarget": "Stage 01 must remain lightweight; prefer CSS/SVG microcharts over heavy libraries unless a real need appears."
+  },
+  "implementationRoadmap": [
+    {
+      "upgrade": "02J-2",
+      "name": "Stage 01 Card Component System",
+      "goal": "Create reusable React components matching this visual spec without changing data logic."
+    },
+    {
+      "upgrade": "02J-3",
+      "name": "Executive Layout Implementation",
+      "goal": "Replace current stacked Stage 01 layout with decision band + metric strip + two-column grid + compact sources."
+    },
+    {
+      "upgrade": "02J-4",
+      "name": "Arabic RTL Visual Polish",
+      "goal": "Polish spacing, Arabic typography, chart labels, line breaks, and responsive behavior."
+    },
+    {
+      "upgrade": "02J-5",
+      "name": "Real Projects Dashboard QA",
+      "goal": "Validate the new layout with real project examples in AR/FR/EN and fix any visual/data mismatch."
+    }
+  ],
+  "acceptanceCriteria": [
+    "The first screen shows a clear initial decision, project scope, location, and fit score.",
+    "No long vertical stack of equal-looking cards on desktop.",
+    "Sources are compact and only attached to claims that need evidence.",
+    "Charts help decisions and do not dominate the page.",
+    "Arabic Stage 01 is readable, RTL-safe, and visually balanced.",
+    "Stage 01 content remains Morocco-only and does not duplicate Stage 04 marketing strategy.",
+    "No internal system words are visible to the client."
+  ]
+}

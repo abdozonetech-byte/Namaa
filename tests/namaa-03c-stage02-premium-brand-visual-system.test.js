@@ -1,0 +1,14 @@
+import { readFileSync } from 'node:fs';
+import assert from 'node:assert/strict';
+const brand = JSON.parse(readFileSync(new URL('../assets/data/namaa-kb/stages/brand.json', import.meta.url), 'utf8'));
+const manifest = JSON.parse(readFileSync(new URL('../assets/data/namaa-kb/manifest.json', import.meta.url), 'utf8'));
+const component = readFileSync(new URL('../dashboard-react/src/components/Stage02BrandDashboard.jsx', import.meta.url), 'utf8');
+const output = readFileSync(new URL('../dashboard-react/src/data/brandOutput.js', import.meta.url), 'utf8');
+const css = readFileSync(new URL('../dashboard-react/src/styles/dashboard-stage02-brand-v03b.css', import.meta.url), 'utf8');
+assert.equal(brand.version, '1.3.0');
+assert.equal(manifest.version, '3.5.0');
+assert.ok(brand.premiumVisualSystem);
+['BrandSignalStrip','LogoDirectionCard','MockupLab','nd-brand-two-column','nd-brand-applications-panel'].forEach((needle)=>assert.ok(component.includes(needle), needle));
+['brandSignals','directions','usage','clientNote'].forEach((needle)=>assert.ok(output.includes(needle), needle));
+['nd-brand-signal-strip','nd-brand-logo-triptych','nd-brand-application-lab'].forEach((needle)=>assert.ok(css.includes(needle), needle));
+console.log('03C Stage 02 premium brand visual system QA passed');

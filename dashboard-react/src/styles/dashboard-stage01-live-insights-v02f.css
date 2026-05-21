@@ -1,0 +1,62 @@
+/* Upgrade 02F — Stage 01 data-to-dashboard mapping + live insight cards */
+.nd-stage-concept .nd-stage-hero {
+  background:
+    radial-gradient(circle at 12% 8%, rgba(244,216,115,.16), transparent 30%),
+    radial-gradient(circle at 86% 14%, rgba(111,233,255,.12), transparent 34%),
+    linear-gradient(135deg, rgba(18, 23, 31, .96), rgba(8, 14, 18, .94));
+}
+.nd-stage-concept .nd-slot-grid-concept {
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  align-items: stretch;
+}
+.nd-stage-concept .nd-size-hero { grid-column: span 7; min-height: 350px; }
+.nd-stage-concept .nd-size-compact { grid-column: span 5; min-height: 350px; }
+.nd-stage-concept .nd-size-wide { grid-column: 1 / -1; min-height: 310px; }
+.nd-stage-concept .nd-slot-card {
+  padding: clamp(22px, 2.1vw, 34px);
+  border: 1px solid rgba(244,216,115,.16);
+  background:
+    linear-gradient(180deg, rgba(255,255,255,.035), transparent 38%),
+    radial-gradient(circle at 12% 0%, rgba(244,216,115,.14), transparent 34%),
+    radial-gradient(circle at 92% 12%, rgba(111,233,255,.10), transparent 30%),
+    linear-gradient(145deg, rgba(20,25,35,.96), rgba(9,14,20,.98));
+}
+.nd-stage-concept .nd-slot-card p,
+.nd-stage-concept .nd-slot-card li,
+.nd-stage-concept .nd-slot-card small { color: rgba(247,242,223,.76); }
+.nd-concept-live { margin-top: 18px; gap: 18px; }
+.nd-live-eyebrow { display:flex; align-items:center; justify-content:space-between; gap:12px; color:rgba(247,242,223,.58); font-weight:900; letter-spacing:.08em; text-transform:uppercase; font-size:.72rem; }
+.nd-live-eyebrow i { font-style:normal; color:#11140c; background:linear-gradient(135deg,#f4d873,#aaffc4); border-radius:999px; padding:7px 10px; letter-spacing:0; }
+.nd-concept-core strong { font-size: clamp(1.08rem, 1.35vw, 1.48rem); line-height: 1.75; color:#fff7d4; max-width: 100%; }
+.nd-real-tags { display:flex; gap:9px; flex-wrap:wrap; }
+.nd-real-tags span { padding:8px 11px; border-radius:999px; background:rgba(111,233,255,.075); border:1px solid rgba(111,233,255,.14); color:#a7f6ff; font-size:.78rem; font-weight:850; }
+.nd-live-card-signal { grid-template-columns: 130px 1fr; align-items:start; }
+.nd-score-orb { width:120px; height:120px; border-radius:34px; }
+.nd-score-orb b { font-size:clamp(.9rem, 1vw, 1.05rem); line-height:1.35; }
+.nd-signal-copy { display:grid; gap:14px; }
+.nd-signal-copy p, .nd-positioning { margin:0; font-size:1rem; line-height:1.85; }
+.nd-positioning b { color:#f4d873; }
+.nd-concept-list { list-style:none; margin:0; padding:0; display:grid; gap:10px; }
+.nd-concept-list li { position:relative; padding:12px 14px; border-radius:17px; background:rgba(255,255,255,.035); border:1px solid rgba(255,255,255,.075); line-height:1.62; }
+.nd-concept-list li::before { content:""; display:inline-block; width:7px; height:7px; border-radius:999px; margin-inline-end:9px; background:#68eaff; box-shadow:0 0 20px rgba(104,234,255,.45); vertical-align:middle; }
+.nd-note-columns { display:grid; grid-template-columns: 1fr 1fr; gap:16px; }
+.nd-note-columns section { display:grid; gap:12px; }
+.nd-note-columns b, .nd-source-box b { color:#f4d873; letter-spacing:.06em; text-transform:uppercase; font-size:.76rem; }
+.nd-source-box { display:grid; gap:8px; padding:16px; border-radius:20px; border:1px solid rgba(244,216,115,.14); background:rgba(244,216,115,.045); }
+.nd-source-box p { margin:0; line-height:1.8; }
+.nd-app[data-lang="ar"] .nd-stage-concept .nd-slot-head,
+.nd-app[data-lang="ar"] .nd-live-eyebrow { flex-direction:row-reverse; }
+.nd-app[data-lang="ar"] .nd-stage-concept,
+.nd-app[data-lang="ar"] .nd-concept-live,
+.nd-app[data-lang="ar"] .nd-stage-concept .nd-slot-card { direction:rtl; text-align:right; font-family:"Cairo", "Noto Kufi Arabic", system-ui, sans-serif; }
+.nd-app[data-lang="ar"] .nd-concept-core strong { line-height:1.95; letter-spacing:0; }
+.nd-app[data-lang="ar"] .nd-note-columns b,
+.nd-app[data-lang="ar"] .nd-source-box b,
+.nd-app[data-lang="ar"] .nd-live-eyebrow { letter-spacing:0; }
+@media (max-width: 1180px){
+  .nd-stage-concept .nd-size-hero,
+  .nd-stage-concept .nd-size-compact,
+  .nd-stage-concept .nd-size-wide { grid-column:1 / -1; min-height:auto; }
+  .nd-live-card-signal { grid-template-columns: 1fr; }
+  .nd-note-columns { grid-template-columns:1fr; }
+}

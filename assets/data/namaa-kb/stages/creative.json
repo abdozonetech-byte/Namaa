@@ -1,0 +1,73 @@
+{
+  "name": {
+    "ar": "الاستوديو الإبداعي",
+    "fr": "Studio créatif",
+    "en": "Creative Studio"
+  },
+  "purpose": "Convert strategy into creative directions and content angles.",
+  "fallback": {
+    "summary": {
+      "ar": "الإبداع يجب أن يشرح المشكلة، يبرز الوعد، ويعطي سبباً واضحاً للتواصل.",
+      "fr": "La création doit expliquer le problème, montrer la promesse et donner une raison de contacter.",
+      "en": "Creative output should explain the problem, show the promise, and give a reason to contact."
+    },
+    "cards": [
+      {
+        "title": {
+          "ar": "زاوية المحتوى",
+          "fr": "Angle contenu",
+          "en": "Content angle"
+        },
+        "status": {
+          "ar": "واضح",
+          "fr": "Clair",
+          "en": "Clear"
+        },
+        "insight": {
+          "ar": "ابدأ بمحتوى قصير: المشكلة، النتيجة، الدليل، ثم CTA.",
+          "fr": "Commencer court : problème, résultat, preuve, puis CTA.",
+          "en": "Start short: problem, result, proof, then CTA."
+        },
+        "points": {
+          "ar": [
+            "Hook قوي",
+            "CTA مباشر"
+          ],
+          "fr": [
+            "Hook fort",
+            "CTA direct"
+          ],
+          "en": [
+            "Strong hook",
+            "Direct CTA"
+          ]
+        }
+      }
+    ],
+    "final": {
+      "status": {
+        "ar": "جاهز للتصميم",
+        "fr": "Prêt au design",
+        "en": "Ready for design"
+      },
+      "reason": {
+        "ar": "الرسالة المختصرة تساعد التصميم والفيديو.",
+        "fr": "Le message court aide le design et la vidéo.",
+        "en": "Short messaging supports design and video."
+      },
+      "nextStep": {
+        "ar": "حدد 3 hooks و3 formats.",
+        "fr": "Définir 3 hooks et 3 formats.",
+        "en": "Define 3 hooks and 3 formats."
+      }
+    }
+  },
+  "contextKeys": [
+    "hooks",
+    "ads",
+    "posts",
+    "reels",
+    "carousels",
+    "visual prompts"
+  ]
+}

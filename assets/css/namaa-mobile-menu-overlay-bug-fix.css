@@ -1,0 +1,169 @@
+/* Upgrade 29 — Mobile Menu Overlay Bug Fix
+   Purpose: stop the mobile menu from opening as a blurred page with no visible panel. */
+@media (max-width: 991px){
+  /* Disable previous body pseudo-backdrops that could sit above or conflict with the menu panel. */
+  body.landing-page::after{
+    display:none!important;
+    content:none!important;
+    opacity:0!important;
+    pointer-events:none!important;
+  }
+
+  body.landing-page .site-header.compact-site-header{
+    z-index:10020!important;
+    isolation:isolate!important;
+  }
+
+  body.landing-page .nav-toggle{
+    z-index:10060!important;
+  }
+
+  /* Dedicated controlled backdrop inserted by JS. */
+  .namaa-mobile-menu-backdrop{
+    position:fixed!important;
+    inset:0!important;
+    z-index:10030!important;
+    display:block!important;
+    opacity:0!important;
+    visibility:hidden!important;
+    pointer-events:none!important;
+    background:rgba(0,0,0,.48)!important;
+    backdrop-filter:blur(8px) saturate(112%)!important;
+    -webkit-backdrop-filter:blur(8px) saturate(112%)!important;
+    transition:opacity .2s ease, visibility .2s ease!important;
+  }
+  body.nav-open.landing-page .namaa-mobile-menu-backdrop{
+    opacity:1!important;
+    visibility:visible!important;
+    pointer-events:auto!important;
+  }
+
+  /* Force the actual menu panel above the backdrop in every mobile state. */
+  body.landing-page #navMenu.nav-menu,
+  body.landing-page .nav-menu#navMenu{
+    position:fixed!important;
+    z-index:10050!important;
+    top:calc(72px + env(safe-area-inset-top, 0px))!important;
+    left:max(12px, env(safe-area-inset-left, 0px))!important;
+    right:max(12px, env(safe-area-inset-right, 0px))!important;
+    width:auto!important;
+    max-width:calc(100vw - 24px)!important;
+    max-height:calc(100dvh - 92px - env(safe-area-inset-bottom, 0px))!important;
+    box-sizing:border-box!important;
+    overflow:auto!important;
+    -webkit-overflow-scrolling:touch!important;
+    display:grid!important;
+    grid-template-columns:1fr!important;
+    gap:14px!important;
+    padding:14px!important;
+    border-radius:24px!important;
+    border:1px solid rgba(245,217,138,.22)!important;
+    background:
+      radial-gradient(circle at 12% 0%,rgba(138,245,225,.12),transparent 38%),
+      radial-gradient(circle at 88% 4%,rgba(245,217,138,.13),transparent 38%),
+      linear-gradient(180deg,rgba(12,15,18,.992),rgba(5,7,10,.985))!important;
+    box-shadow:0 26px 90px rgba(0,0,0,.62), inset 0 1px 0 rgba(255,255,255,.07)!important;
+    backdrop-filter:blur(22px) saturate(138%)!important;
+    -webkit-backdrop-filter:blur(22px) saturate(138%)!important;
+    opacity:0!important;
+    visibility:hidden!important;
+    pointer-events:none!important;
+    transform:translateY(-12px) scale(.985)!important;
+    transform-origin:top center!important;
+    transition:opacity .22s ease, visibility .22s ease, transform .26s cubic-bezier(.2,.75,.25,1)!important;
+  }
+
+  body.nav-open.landing-page #navMenu.nav-menu,
+  body.nav-open.landing-page .nav-menu#navMenu{
+    display:grid!important;
+    opacity:1!important;
+    visibility:visible!important;
+    pointer-events:auto!important;
+    transform:translateY(0) scale(1)!important;
+  }
+
+  html[dir="rtl"] body.landing-page #navMenu.nav-menu,
+  html[dir="rtl"] body.landing-page .nav-menu#navMenu{
+    direction:rtl!important;
+    text-align:right!important;
+  }
+
+  html[dir="ltr"] body.landing-page #navMenu.nav-menu,
+  html[dir="ltr"] body.landing-page .nav-menu#navMenu{
+    direction:ltr!important;
+    text-align:left!important;
+  }
+
+  body.nav-open.landing-page{
+    overflow:hidden!important;
+    overscroll-behavior:contain!important;
+  }
+
+  /* Keep menu items readable and touch-friendly even if older CSS conflicts. */
+  body.landing-page #navMenu .nav-links,
+  body.landing-page #navMenu .compact-nav-links{
+    display:grid!important;
+    grid-template-columns:1fr!important;
+    gap:8px!important;
+    width:100%!important;
+    margin:0!important;
+    padding:0!important;
+    list-style:none!important;
+    background:transparent!important;
+    border:0!important;
+  }
+
+  body.landing-page #navMenu .nav-link{
+    min-height:48px!important;
+    display:flex!important;
+    align-items:center!important;
+    justify-content:space-between!important;
+    border-radius:18px!important;
+    padding:0 15px!important;
+    border:1px solid rgba(255,255,255,.085)!important;
+    background:rgba(255,255,255,.045)!important;
+    color:rgba(255,255,255,.9)!important;
+    font-size:14px!important;
+    font-weight:850!important;
+    line-height:1.15!important;
+  }
+
+  body.landing-page #navMenu .nav-actions{
+    display:grid!important;
+    grid-template-columns:1fr!important;
+    gap:10px!important;
+    width:100%!important;
+    margin:0!important;
+  }
+
+  body.landing-page #navMenu .language-current,
+  body.landing-page #navMenu .compact-nav-cta,
+  body.landing-page #navMenu .btn-start-project{
+    width:100%!important;
+    min-height:48px!important;
+  }
+
+  body.landing-page #navMenu .language-menu{
+    z-index:10055!important;
+  }
+}
+
+@media (max-width: 420px){
+  body.landing-page #navMenu.nav-menu,
+  body.landing-page .nav-menu#navMenu{
+    top:calc(66px + env(safe-area-inset-top, 0px))!important;
+    left:max(10px, env(safe-area-inset-left, 0px))!important;
+    right:max(10px, env(safe-area-inset-right, 0px))!important;
+    max-width:calc(100vw - 20px)!important;
+    border-radius:22px!important;
+    padding:12px!important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce){
+  .namaa-mobile-menu-backdrop,
+  body.landing-page #navMenu.nav-menu,
+  body.landing-page .nav-menu#navMenu{
+    transition:none!important;
+  }
+}

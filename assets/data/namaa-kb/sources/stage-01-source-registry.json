@@ -1,0 +1,1535 @@
+{
+  "version": "1.4.0",
+  "registryId": "stage_01_project_concept_sources",
+  "stage": "concept",
+  "title": "Stage 01 Project Concept — Morocco Source Registry",
+  "purpose": "Curated online source map used by Namaa to ground project-concept insights, support opportunities, market context, and eligibility warnings before Gemini enhancement or offline fallback.",
+  "lastReviewed": "2026-05-20",
+  "owner": "Namaa Knowledge Base",
+  "principles": [
+    "Prefer official Moroccan public institutions for support, financing, legal, employment, investment, and policy claims.",
+    "Use source summaries as context, not as legal, tax, financial, or eligibility advice.",
+    "Do not invent eligibility, budgets, dates, application openings, or acceptance chances.",
+    "Dynamic funding and program information requires a fresh live check before exact claims.",
+    "For client-facing Stage 01 cards, cite source names only and keep content concise: signal, relevance, next check."
+  ],
+  "trustLevels": {
+    "official_high": "Official public institution or official program page. Best for important factual claims.",
+    "official_compilation": "Official guide/kit that aggregates programs. Best for discovery, then verify with the program owner.",
+    "market_data": "Recognized market/statistics source. Best for market signals, not individual eligibility.",
+    "secondary_watch": "Useful for monitoring, but not enough alone for important claims."
+  },
+  "refreshPolicy": {
+    "criticalDynamicSources": "monthly or before generating source-backed client reports",
+    "staticInstitutionSources": "quarterly",
+    "marketDataReports": "when a new annual/quarterly release appears",
+    "exactFundingDeadlines": "always verify live before showing exact deadlines, amounts, or eligibility"
+  },
+  "sources": [
+    {
+      "id": "maroc_pme_pacte_tpme",
+      "name": "Maroc PME — PACTE TPME / dispositifs d’accompagnement",
+      "type": "public_support_program",
+      "trustLevel": "official_high",
+      "url": "https://marocpme.gov.ma/",
+      "language": "fr",
+      "country": "Morocco",
+      "bestFor": [
+        "TPME support",
+        "performance",
+        "quality",
+        "scale-up",
+        "industrial competitiveness",
+        "business diagnostics"
+      ],
+      "stage01Use": [
+        "support_opportunity",
+        "growth_readiness",
+        "business_maturity_signal"
+      ],
+      "agentInstruction": "Use when the project appears to be a Moroccan TPE/PME or a company with growth, performance, quality, decarbonation, or scale-up needs. Mention as possible source to verify, not as guaranteed eligibility.",
+      "clientFacingReference": {
+        "ar": "Maroc PME",
+        "fr": "Maroc PME",
+        "en": "Maroc PME"
+      },
+      "sampleInsight": {
+        "ar": "قد يكون المشروع قريباً من برامج مواكبة المقاولات الصغيرة والمتوسطة حسب حجمه ومرحلة نموه.",
+        "fr": "Le projet peut être rapproché des dispositifs TPME selon sa taille et son niveau de maturité.",
+        "en": "The project may align with SME support schemes depending on size and maturity."
+      },
+      "avoid": [
+        "Do not promise acceptance.",
+        "Do not mention exact support amounts unless refreshed live."
+      ],
+      "evidence": {
+        "claimFamilies": [
+          "support_program_currentness"
+        ],
+        "lastReviewed": "2026-05-20",
+        "freshnessLabel": "review_needed",
+        "verificationMode": "official_program_live_check",
+        "clientSourceDate": "reviewed 2026-05-20"
+      },
+      "clientFacingReferenceNote": {
+        "ar": "مرجع داعم للمعلومة، مع ضرورة التحقق الحي عند وجود أرقام أو شروط دقيقة.",
+        "fr": "Source d’appui, avec vérification live nécessaire pour chiffres ou conditions précises.",
+        "en": "Supporting source; live verification is required for exact figures or conditions."
+      }
+    },
+    {
+      "id": "cri_invest_platform",
+      "name": "CRI-Invest — national digital investment platform",
+      "type": "investment_procedures_platform",
+      "trustLevel": "official_high",
+      "url": "https://www.cri-invest.ma/",
+      "language": "fr",
+      "country": "Morocco",
+      "bestFor": [
+        "investment procedures",
+        "incentives",
+        "support mechanisms",
+        "online project submission",
+        "administrative pathway"
+      ],
+      "stage01Use": [
+        "regulatory_path",
+        "local_investment_signal",
+        "next_step"
+      ],
+      "agentInstruction": "Use when the concept needs administrative or investment orientation. Keep the output simple: check procedures, incentives, and local CRI support.",
+      "clientFacingReference": {
+        "ar": "CRI-Invest",
+        "fr": "CRI-Invest",
+        "en": "CRI-Invest"
+      },
+      "sampleInsight": {
+        "ar": "ينبغي التحقق من مسار الاستثمار والإجراءات عبر منصة CRI-Invest حسب المدينة وطبيعة المشروع.",
+        "fr": "Le parcours d’investissement et les incitations doivent être vérifiés via CRI-Invest selon la région et le projet.",
+        "en": "Investment procedures and incentives should be checked through CRI-Invest based on region and project type."
+      },
+      "evidence": {
+        "claimFamilies": [
+          "regional_investment_context",
+          "support_program_currentness",
+          "legal_formality_readiness"
+        ],
+        "lastReviewed": "2026-05-20",
+        "freshnessLabel": "quarterly",
+        "verificationMode": "official_platform",
+        "clientSourceDate": "reviewed 2026-05-20"
+      },
+      "clientFacingReferenceNote": {
+        "ar": "مرجع داعم للمعلومة، مع ضرورة التحقق الحي عند وجود أرقام أو شروط دقيقة.",
+        "fr": "Source d’appui, avec vérification live nécessaire pour chiffres ou conditions précises.",
+        "en": "Supporting source; live verification is required for exact figures or conditions."
+      }
+    },
+    {
+      "id": "casainvest_kit_accompagnement",
+      "name": "CRI Casablanca-Settat / CasaInvest — Kit de l’accompagnement de l’Entreprise",
+      "type": "official_compilation_guide",
+      "trustLevel": "official_compilation",
+      "url": "https://casainvest.ma/fr/actualites/kit-de-laccompagnement-de-lentreprise",
+      "language": "fr",
+      "country": "Morocco",
+      "region": "Casablanca-Settat",
+      "bestFor": [
+        "support program discovery",
+        "financing programs",
+        "institution mapping",
+        "Casablanca-Settat entrepreneurship ecosystem"
+      ],
+      "stage01Use": [
+        "source_discovery",
+        "support_program_shortlist",
+        "city_context_casablanca_settat"
+      ],
+      "agentInstruction": "Use as a discovery map for programs, especially in Casablanca-Settat. For final claims, prefer the owner program source such as Tamwilcom, Maroc PME, ANAPEC, INDH, or CRI.",
+      "clientFacingReference": {
+        "ar": "CasaInvest / CRI Casablanca-Settat",
+        "fr": "CasaInvest / CRI Casablanca-Settat",
+        "en": "CasaInvest / CRI Casablanca-Settat"
+      },
+      "sampleInsight": {
+        "ar": "في جهة الدار البيضاء-سطات، يمكن استعمال دليل CasaInvest لاكتشاف برامج المواكبة والتمويل المناسبة.",
+        "fr": "À Casablanca-Settat, le kit CasaInvest aide à repérer les programmes d’accompagnement et de financement pertinents.",
+        "en": "In Casablanca-Settat, the CasaInvest kit helps identify relevant support and financing programs."
+      },
+      "evidence": {
+        "claimFamilies": [
+          "regional_investment_context"
+        ],
+        "lastReviewed": "2026-05-20",
+        "freshnessLabel": "quarterly",
+        "verificationMode": "regional_official_or_institutional_review",
+        "clientSourceDate": "reviewed 2026-05-20"
+      },
+      "clientFacingReferenceNote": {
+        "ar": "مرجع داعم للمعلومة، مع ضرورة التحقق الحي عند وجود أرقام أو شروط دقيقة.",
+        "fr": "Source d’appui, avec vérification live nécessaire pour chiffres ou conditions précises.",
+        "en": "Supporting source; live verification is required for exact figures or conditions."
+      }
+    },
+    {
+      "id": "tamwilcom_financing_guarantees",
+      "name": "TAMWILCOM — access to financing and guarantees",
+      "type": "financing_guarantee_institution",
+      "trustLevel": "official_high",
+      "url": "https://www.tamwilcom.ma/",
+      "language": "fr",
+      "country": "Morocco",
+      "bestFor": [
+        "financing access",
+        "bank guarantees",
+        "Intelaka-related orientation",
+        "innovation finance",
+        "green investment",
+        "women-led business finance"
+      ],
+      "stage01Use": [
+        "financing_signal",
+        "support_opportunity",
+        "risk_warning"
+      ],
+      "agentInstruction": "Use when the concept includes financing needs. Keep recommendation as verify financing pathway with TAMWILCOM or partner banks, and avoid exact eligibility unless the source is refreshed.",
+      "clientFacingReference": {
+        "ar": "TAMWILCOM",
+        "fr": "TAMWILCOM",
+        "en": "TAMWILCOM"
+      },
+      "sampleInsight": {
+        "ar": "إذا كان المشروع يحتاج تمويلاً، فالمسار البنكي أو الضمانات يجب التحقق منه عبر TAMWILCOM أو الشركاء البنكيين.",
+        "fr": "Si le projet nécessite un financement, le parcours banque/garantie doit être vérifié via TAMWILCOM ou les banques partenaires.",
+        "en": "If the project needs funding, the bank/guarantee path should be checked through TAMWILCOM or partner banks."
+      },
+      "evidence": {
+        "claimFamilies": [
+          "support_program_currentness"
+        ],
+        "lastReviewed": "2026-05-20",
+        "freshnessLabel": "review_needed",
+        "verificationMode": "official_program_live_check",
+        "clientSourceDate": "reviewed 2026-05-20"
+      },
+      "clientFacingReferenceNote": {
+        "ar": "مرجع داعم للمعلومة، مع ضرورة التحقق الحي عند وجود أرقام أو شروط دقيقة.",
+        "fr": "Source d’appui, avec vérification live nécessaire pour chiffres ou conditions précises.",
+        "en": "Supporting source; live verification is required for exact figures or conditions."
+      }
+    },
+    {
+      "id": "forsa_program_faq",
+      "name": "FORSA — entrepreneurship program FAQ",
+      "type": "entrepreneurship_program",
+      "trustLevel": "official_high",
+      "url": "https://www.forsa.ma/faq",
+      "language": "fr",
+      "country": "Morocco",
+      "bestFor": [
+        "idea-stage entrepreneurs",
+        "early projects",
+        "auto-entrepreneurs",
+        "young enterprises",
+        "program eligibility discovery"
+      ],
+      "stage01Use": [
+        "early_stage_support",
+        "idea_validation",
+        "eligibility_warning"
+      ],
+      "agentInstruction": "Use only as a possible early-stage support reference. Because program editions can change, tell the user to verify current opening/status before applying.",
+      "clientFacingReference": {
+        "ar": "FORSA",
+        "fr": "FORSA",
+        "en": "FORSA"
+      },
+      "sampleInsight": {
+        "ar": "إذا كان المشروع في مرحلة الفكرة أو البداية، يمكن التحقق من برامج مثل FORSA عند فتح التسجيلات.",
+        "fr": "Si le projet est au stade idée ou démarrage, des programmes comme FORSA peuvent être vérifiés lorsqu’ils sont ouverts.",
+        "en": "If the project is at idea or launch stage, programs like FORSA can be checked when applications are open."
+      },
+      "requiresFreshCheck": true
+    },
+    {
+      "id": "anapec_entrepreneuriat_autoentrepreneur",
+      "name": "ANAPEC — Entrepreneuriat & Auto-entrepreneur support",
+      "type": "employment_entrepreneurship_support",
+      "trustLevel": "official_high",
+      "url": "https://anapec.ma/home-page-o1/entrepreneuriat-2/",
+      "language": "fr",
+      "country": "Morocco",
+      "bestFor": [
+        "auto-entrepreneur orientation",
+        "entrepreneurship accompaniment",
+        "employment integration",
+        "training and support"
+      ],
+      "stage01Use": [
+        "formalization_signal",
+        "training_support",
+        "employment_link"
+      ],
+      "agentInstruction": "Use when the project holder may need orientation, auto-entrepreneur support, training, or first-step formalization.",
+      "clientFacingReference": {
+        "ar": "ANAPEC",
+        "fr": "ANAPEC",
+        "en": "ANAPEC"
+      },
+      "sampleInsight": {
+        "ar": "قد يحتاج صاحب المشروع إلى توجيه أولي أو مواكبة مرتبطة بوضعية المقاول الذاتي عبر ANAPEC.",
+        "fr": "Le porteur peut avoir besoin d’une orientation ou d’un accompagnement auto-entrepreneur via l’ANAPEC.",
+        "en": "The founder may need first-step orientation or auto-entrepreneur support via ANAPEC."
+      },
+      "evidence": {
+        "claimFamilies": [
+          "support_program_currentness",
+          "legal_formality_readiness"
+        ],
+        "lastReviewed": "2026-05-20",
+        "freshnessLabel": "review_needed",
+        "verificationMode": "official_program_live_check",
+        "clientSourceDate": "reviewed 2026-05-20"
+      },
+      "clientFacingReferenceNote": {
+        "ar": "مرجع داعم للمعلومة، مع ضرورة التحقق الحي عند وجود أرقام أو شروط دقيقة.",
+        "fr": "Source d’appui, avec vérification live nécessaire pour chiffres ou conditions précises.",
+        "en": "Supporting source; live verification is required for exact figures or conditions."
+      }
+    },
+    {
+      "id": "ompic_creation_company_brand",
+      "name": "OMPIC — company creation, trade register and brand protection",
+      "type": "legal_creation_ip_reference",
+      "trustLevel": "official_high",
+      "url": "https://www.ompic.ma/",
+      "language": "fr",
+      "country": "Morocco",
+      "bestFor": [
+        "company creation",
+        "commercial name",
+        "trade register",
+        "brand/trademark checks",
+        "formal identity"
+      ],
+      "stage01Use": [
+        "legal_readiness",
+        "brand_name_warning",
+        "next_step"
+      ],
+      "agentInstruction": "Use when the concept needs legal/formalization readiness, commercial name checks, or brand protection awareness. Do not give legal advice.",
+      "clientFacingReference": {
+        "ar": "OMPIC",
+        "fr": "OMPIC",
+        "en": "OMPIC"
+      },
+      "sampleInsight": {
+        "ar": "قبل إطلاق الاسم أو الهوية، من الأفضل التحقق من المسار القانوني والاسم التجاري عبر OMPIC.",
+        "fr": "Avant de lancer le nom ou l’identité, il est utile de vérifier le parcours légal et le nom commercial via l’OMPIC.",
+        "en": "Before launching the name or identity, it is useful to check the legal path and commercial name through OMPIC."
+      },
+      "evidence": {
+        "claimFamilies": [
+          "business_creation_dynamics",
+          "legal_formality_readiness",
+          "competition_density_estimate"
+        ],
+        "lastReviewed": "2026-05-20",
+        "freshnessLabel": "review_needed",
+        "verificationMode": "official_release_or_live_check",
+        "clientSourceDate": "reviewed 2026-05-20"
+      },
+      "clientFacingReferenceNote": {
+        "ar": "مرجع داعم للمعلومة، مع ضرورة التحقق الحي عند وجود أرقام أو شروط دقيقة.",
+        "fr": "Source d’appui, avec vérification live nécessaire pour chiffres ou conditions précises.",
+        "en": "Supporting source; live verification is required for exact figures or conditions."
+      }
+    },
+    {
+      "id": "hcp_morocco_statistics",
+      "name": "Haut-Commissariat au Plan — official statistics and regional data",
+      "type": "official_statistics",
+      "trustLevel": "official_high",
+      "url": "https://www.hcp.ma/",
+      "language": "fr/ar",
+      "country": "Morocco",
+      "bestFor": [
+        "population",
+        "employment",
+        "regional indicators",
+        "enterprise structure",
+        "macro context"
+      ],
+      "stage01Use": [
+        "market_signal",
+        "city_context",
+        "risk_context"
+      ],
+      "agentInstruction": "Use for Moroccan statistical context. Only show exact numbers when the specific dataset or release has been refreshed and cited internally.",
+      "clientFacingReference": {
+        "ar": "HCP",
+        "fr": "HCP",
+        "en": "HCP"
+      },
+      "sampleInsight": {
+        "ar": "المؤشرات الديموغرافية وسوق الشغل يمكن التحقق منها عبر HCP عند الحاجة لتقييم الطلب المحلي.",
+        "fr": "Les indicateurs démographiques et d’emploi peuvent être vérifiés via le HCP pour évaluer la demande locale.",
+        "en": "Demographic and employment indicators can be checked through HCP to assess local demand."
+      },
+      "evidence": {
+        "claimFamilies": [
+          "population_local_demographics"
+        ],
+        "lastReviewed": "2026-05-20",
+        "freshnessLabel": "annual",
+        "verificationMode": "official_release",
+        "clientSourceDate": "RGPH 2024 / reviewed 2026-05-20"
+      },
+      "clientFacingReferenceNote": {
+        "ar": "مرجع داعم للمعلومة، مع ضرورة التحقق الحي عند وجود أرقام أو شروط دقيقة.",
+        "fr": "Source d’appui, avec vérification live nécessaire pour chiffres ou conditions précises.",
+        "en": "Supporting source; live verification is required for exact figures or conditions."
+      }
+    },
+    {
+      "id": "datareportal_morocco_digital",
+      "name": "DataReportal — Digital Morocco reports",
+      "type": "market_data",
+      "trustLevel": "market_data",
+      "url": "https://datareportal.com/digital-in-morocco",
+      "language": "en",
+      "country": "Morocco",
+      "bestFor": [
+        "internet adoption",
+        "social media adoption",
+        "mobile/digital behavior",
+        "digital opportunity signal"
+      ],
+      "stage01Use": [
+        "digital_market_signal",
+        "channel_relevance",
+        "online_presence_readiness"
+      ],
+      "agentInstruction": "Use for digital opportunity signals. Do not over-quote. Refresh annually and avoid using social-media identity numbers as exact individual counts without context.",
+      "clientFacingReference": {
+        "ar": "DataReportal",
+        "fr": "DataReportal",
+        "en": "DataReportal"
+      },
+      "sampleInsight": {
+        "ar": "ارتفاع استعمال الإنترنت والشبكات الاجتماعية في المغرب يجعل الحضور الرقمي ومسار التواصل مهمين لمعظم المشاريع.",
+        "fr": "L’usage élevé d’internet et des réseaux sociaux au Maroc rend la présence digitale et le parcours de contact importants pour beaucoup de projets.",
+        "en": "High internet and social media use in Morocco makes digital presence and contact paths important for many projects."
+      },
+      "evidence": {
+        "claimFamilies": [
+          "digital_market_signal"
+        ],
+        "lastReviewed": "2026-05-20",
+        "freshnessLabel": "annual",
+        "verificationMode": "annual_report",
+        "clientSourceDate": "reviewed 2026-05-20"
+      },
+      "clientFacingReferenceNote": {
+        "ar": "مرجع داعم للمعلومة، مع ضرورة التحقق الحي عند وجود أرقام أو شروط دقيقة.",
+        "fr": "Source d’appui, avec vérification live nécessaire pour chiffres ou conditions précises.",
+        "en": "Supporting source; live verification is required for exact figures or conditions."
+      }
+    },
+    {
+      "id": "mcinet_fsi_innovation",
+      "name": "Ministère de l’Industrie et du Commerce — Fonds de Soutien à l’Innovation",
+      "type": "innovation_industry_support",
+      "trustLevel": "official_high",
+      "url": "https://www.mcinet.gov.ma/fr/content/programmes-dappui-et-daccompagnement/fonds-de-soutien-linnovation",
+      "language": "fr",
+      "country": "Morocco",
+      "bestFor": [
+        "industrial innovation",
+        "R&D",
+        "pilot industrialization",
+        "gaming industry support",
+        "innovative startups"
+      ],
+      "stage01Use": [
+        "innovation_support_signal",
+        "tech_project_opportunity",
+        "sector_specific_warning"
+      ],
+      "agentInstruction": "Use when project category is innovation, industrial, R&D, product development, gaming, or tech with industrialization potential. Always verify active call dates.",
+      "clientFacingReference": {
+        "ar": "Ministère de l’Industrie et du Commerce",
+        "fr": "Ministère de l’Industrie et du Commerce",
+        "en": "Moroccan Ministry of Industry and Commerce"
+      },
+      "sampleInsight": {
+        "ar": "المشاريع الابتكارية أو الصناعية قد تحتاج التحقق من برامج دعم الابتكار حسب آجال طلبات المشاريع.",
+        "fr": "Les projets innovants ou industriels peuvent nécessiter une vérification des appels liés au soutien à l’innovation.",
+        "en": "Innovation or industrial projects may need a check of active innovation-support calls."
+      },
+      "requiresFreshCheck": true,
+      "evidence": {
+        "claimFamilies": [
+          "support_program_currentness"
+        ],
+        "lastReviewed": "2026-05-20",
+        "freshnessLabel": "review_needed",
+        "verificationMode": "official_program_live_check",
+        "clientSourceDate": "reviewed 2026-05-20"
+      },
+      "clientFacingReferenceNote": {
+        "ar": "مرجع داعم للمعلومة، مع ضرورة التحقق الحي عند وجود أرقام أو شروط دقيقة.",
+        "fr": "Source d’appui, avec vérification live nécessaire pour chiffres ou conditions précises.",
+        "en": "Supporting source; live verification is required for exact figures or conditions."
+      }
+    },
+    {
+      "id": "ada_chabab_agri",
+      "name": "Agence du Développement Agricole — Chabab Agri / youth agricultural entrepreneurship",
+      "type": "sector_specific_agriculture_support",
+      "trustLevel": "official_high",
+      "url": "https://chababagri.ada.gov.ma/fr/consistance-du-programme-de-lentrepreneuriat-des-jeunes",
+      "language": "fr/ar",
+      "country": "Morocco",
+      "bestFor": [
+        "agriculture",
+        "rural entrepreneurship",
+        "agri-services",
+        "para-agricultural services",
+        "agri-digital projects"
+      ],
+      "stage01Use": [
+        "sector_support_signal",
+        "rural_context",
+        "agri_project_path"
+      ],
+      "agentInstruction": "Use only for agriculture, agri-service, para-agricultural, rural, or agri-digital projects. Verify live if the page is inaccessible or updated.",
+      "clientFacingReference": {
+        "ar": "ADA / Chabab Agri",
+        "fr": "ADA / Chabab Agri",
+        "en": "ADA / Chabab Agri"
+      },
+      "sampleInsight": {
+        "ar": "إذا كان المشروع فلاحي أو شبه فلاحي أو رقمي مرتبط بالفلاحة، يمكن التحقق من برامج Chabab Agri.",
+        "fr": "Si le projet est agricole, para-agricole ou agri-digital, Chabab Agri peut être une piste à vérifier.",
+        "en": "If the project is agricultural, para-agricultural, or agri-digital, Chabab Agri may be a relevant source to verify."
+      },
+      "requiresFreshCheck": true
+    },
+    {
+      "id": "amdie_investment_charter",
+      "name": "AMDIE — Charte de l’Investissement",
+      "type": "investment_policy_reference",
+      "trustLevel": "official_high",
+      "url": "https://amdie.gov.ma/charte-de-linvestissement/",
+      "language": "fr/en/ar",
+      "country": "Morocco",
+      "bestFor": [
+        "investment charter",
+        "investment promotion",
+        "sector incentives",
+        "strategic projects",
+        "export/international orientation"
+      ],
+      "stage01Use": [
+        "investment_opportunity",
+        "policy_context",
+        "scale_signal"
+      ],
+      "agentInstruction": "Use when the idea may become an investment project or needs incentive/policy orientation. Keep it at opportunity-signal level unless verified live.",
+      "clientFacingReference": {
+        "ar": "AMDIE / Charte de l’Investissement",
+        "fr": "AMDIE / Charte de l’Investissement",
+        "en": "AMDIE / Investment Charter"
+      },
+      "sampleInsight": {
+        "ar": "إذا كان المشروع استثمارياً أو قابلاً للتوسع، يمكن التحقق من ملاءمته مع ميثاق الاستثمار.",
+        "fr": "Si le projet est un investissement ou peut passer à l’échelle, il peut être rapproché de la Charte de l’Investissement.",
+        "en": "If the project is investment-oriented or scalable, it can be checked against the Investment Charter."
+      },
+      "evidence": {
+        "claimFamilies": [
+          "regional_investment_context",
+          "support_program_currentness"
+        ],
+        "lastReviewed": "2026-05-20",
+        "freshnessLabel": "review_needed",
+        "verificationMode": "official_program_live_check",
+        "clientSourceDate": "reviewed 2026-05-20"
+      },
+      "clientFacingReferenceNote": {
+        "ar": "مرجع داعم للمعلومة، مع ضرورة التحقق الحي عند وجود أرقام أو شروط دقيقة.",
+        "fr": "Source d’appui, avec vérification live nécessaire pour chiffres ou conditions précises.",
+        "en": "Supporting source; live verification is required for exact figures or conditions."
+      }
+    },
+    {
+      "id": "micepp_cri_regions_map",
+      "name": "Ministry of Investment — Regional Investment Centers map",
+      "type": "official_regional_investment_centers_map",
+      "trustLevel": "official_high",
+      "url": "https://micepp.gov.ma/en/carte-interactive",
+      "language": "fr/en",
+      "country": "Morocco",
+      "bestFor": [
+        "regional CRI identification",
+        "regional investment orientation",
+        "regional support routing",
+        "region-to-CRI mapping"
+      ],
+      "stage01Use": [
+        "regional_support_direction",
+        "local_investment_signal",
+        "next_verification_step"
+      ],
+      "agentInstruction": "Use to route a project to the relevant Regional Investment Center. Do not claim eligibility; say the regional CRI path should be checked.",
+      "clientFacingReference": {
+        "ar": "المراكز الجهوية للاستثمار",
+        "fr": "Centres Régionaux d’Investissement",
+        "en": "Regional Investment Centers"
+      },
+      "sampleInsight": {
+        "ar": "يمكن توجيه المشروع نحو المركز الجهوي للاستثمار المناسب حسب الجهة المختارة.",
+        "fr": "Le projet peut être orienté vers le CRI de la région sélectionnée.",
+        "en": "The project can be routed to the relevant Regional Investment Center based on the selected region."
+      },
+      "requiresFreshCheck": false,
+      "evidence": {
+        "claimFamilies": [
+          "regional_investment_context"
+        ],
+        "lastReviewed": "2026-05-20",
+        "freshnessLabel": "quarterly",
+        "verificationMode": "official_mapping",
+        "clientSourceDate": "reviewed 2026-05-20"
+      },
+      "clientFacingReferenceNote": {
+        "ar": "مرجع داعم للمعلومة، مع ضرورة التحقق الحي عند وجود أرقام أو شروط دقيقة.",
+        "fr": "Source d’appui, avec vérification live nécessaire pour chiffres ou conditions précises.",
+        "en": "Supporting source; live verification is required for exact figures or conditions."
+      }
+    },
+    {
+      "id": "region_cri_casablanca_settat",
+      "name": "CRI Casablanca-Settat / CasaInvest",
+      "type": "regional_investment_center",
+      "trustLevel": "official_high",
+      "url": "https://casainvest.ma/",
+      "language": "fr",
+      "country": "Morocco",
+      "regionId": "casablanca_settat",
+      "bestFor": [
+        "regional investment path",
+        "local procedures",
+        "regional opportunities",
+        "entrepreneur support orientation",
+        "territorial investment context"
+      ],
+      "stage01Use": [
+        "regional_support_direction",
+        "local_investment_path",
+        "city_region_context",
+        "next_step"
+      ],
+      "agentInstruction": "Use as the regional verification path for projects located in this region. Mention only as a reference/checkpoint unless program details are freshly verified.",
+      "clientFacingReference": {
+        "ar": "CRI الدار البيضاء-سطات / CasaInvest",
+        "fr": "CRI Casablanca-Settat / CasaInvest",
+        "en": "Casablanca-Settat RIC / CasaInvest"
+      },
+      "sampleInsight": {
+        "ar": "يمكن التحقق من المسار الجهوي للمشروع عبر المركز الجهوي للاستثمار الخاص بالجهة.",
+        "fr": "Le parcours régional du projet peut être vérifié auprès du CRI de la région.",
+        "en": "The project’s regional path can be verified through the region’s Regional Investment Center."
+      },
+      "requiresFreshCheck": true,
+      "avoid": [
+        "Do not invent regional funding details.",
+        "Do not promise approval or eligibility.",
+        "Do not show deadlines or amounts without a live check."
+      ],
+      "evidence": {
+        "claimFamilies": [
+          "regional_investment_context"
+        ],
+        "lastReviewed": "2026-05-20",
+        "freshnessLabel": "quarterly",
+        "verificationMode": "regional_official_or_institutional_review",
+        "clientSourceDate": "reviewed 2026-05-20"
+      },
+      "clientFacingReferenceNote": {
+        "ar": "مرجع داعم للمعلومة، مع ضرورة التحقق الحي عند وجود أرقام أو شروط دقيقة.",
+        "fr": "Source d’appui, avec vérification live nécessaire pour chiffres ou conditions précises.",
+        "en": "Supporting source; live verification is required for exact figures or conditions."
+      }
+    },
+    {
+      "id": "region_cri_rabat_sale_kenitra",
+      "name": "CRI Rabat-Salé-Kénitra / Rabat Invest",
+      "type": "regional_investment_center",
+      "trustLevel": "official_high",
+      "url": "https://www.rabatinvest.ma/",
+      "language": "fr",
+      "country": "Morocco",
+      "regionId": "rabat_sale_kenitra",
+      "bestFor": [
+        "regional investment path",
+        "local procedures",
+        "regional opportunities",
+        "entrepreneur support orientation",
+        "territorial investment context"
+      ],
+      "stage01Use": [
+        "regional_support_direction",
+        "local_investment_path",
+        "city_region_context",
+        "next_step"
+      ],
+      "agentInstruction": "Use as the regional verification path for projects located in this region. Mention only as a reference/checkpoint unless program details are freshly verified.",
+      "clientFacingReference": {
+        "ar": "CRI الرباط-سلا-القنيطرة",
+        "fr": "CRI Rabat-Salé-Kénitra",
+        "en": "Rabat-Salé-Kénitra RIC"
+      },
+      "sampleInsight": {
+        "ar": "يمكن التحقق من المسار الجهوي للمشروع عبر المركز الجهوي للاستثمار الخاص بالجهة.",
+        "fr": "Le parcours régional du projet peut être vérifié auprès du CRI de la région.",
+        "en": "The project’s regional path can be verified through the region’s Regional Investment Center."
+      },
+      "requiresFreshCheck": true,
+      "avoid": [
+        "Do not invent regional funding details.",
+        "Do not promise approval or eligibility.",
+        "Do not show deadlines or amounts without a live check."
+      ],
+      "evidence": {
+        "claimFamilies": [
+          "regional_investment_context"
+        ],
+        "lastReviewed": "2026-05-20",
+        "freshnessLabel": "quarterly",
+        "verificationMode": "regional_official_or_institutional_review",
+        "clientSourceDate": "reviewed 2026-05-20"
+      },
+      "clientFacingReferenceNote": {
+        "ar": "مرجع داعم للمعلومة، مع ضرورة التحقق الحي عند وجود أرقام أو شروط دقيقة.",
+        "fr": "Source d’appui, avec vérification live nécessaire pour chiffres ou conditions précises.",
+        "en": "Supporting source; live verification is required for exact figures or conditions."
+      }
+    },
+    {
+      "id": "region_cri_marrakech_safi",
+      "name": "CRI Marrakech-Safi",
+      "type": "regional_investment_center",
+      "trustLevel": "official_high",
+      "url": "https://www.cri-invest.ma/map/my-cri/7",
+      "language": "fr",
+      "country": "Morocco",
+      "regionId": "marrakech_safi",
+      "bestFor": [
+        "regional investment path",
+        "local procedures",
+        "regional opportunities",
+        "entrepreneur support orientation",
+        "territorial investment context"
+      ],
+      "stage01Use": [
+        "regional_support_direction",
+        "local_investment_path",
+        "city_region_context",
+        "next_step"
+      ],
+      "agentInstruction": "Use as the regional verification path for projects located in this region. Mention only as a reference/checkpoint unless program details are freshly verified.",
+      "clientFacingReference": {
+        "ar": "CRI مراكش-آسفي",
+        "fr": "CRI Marrakech-Safi",
+        "en": "Marrakech-Safi RIC"
+      },
+      "sampleInsight": {
+        "ar": "يمكن التحقق من المسار الجهوي للمشروع عبر المركز الجهوي للاستثمار الخاص بالجهة.",
+        "fr": "Le parcours régional du projet peut être vérifié auprès du CRI de la région.",
+        "en": "The project’s regional path can be verified through the region’s Regional Investment Center."
+      },
+      "requiresFreshCheck": true,
+      "avoid": [
+        "Do not invent regional funding details.",
+        "Do not promise approval or eligibility.",
+        "Do not show deadlines or amounts without a live check."
+      ],
+      "evidence": {
+        "claimFamilies": [
+          "regional_investment_context"
+        ],
+        "lastReviewed": "2026-05-20",
+        "freshnessLabel": "quarterly",
+        "verificationMode": "regional_official_or_institutional_review",
+        "clientSourceDate": "reviewed 2026-05-20"
+      },
+      "clientFacingReferenceNote": {
+        "ar": "مرجع داعم للمعلومة، مع ضرورة التحقق الحي عند وجود أرقام أو شروط دقيقة.",
+        "fr": "Source d’appui, avec vérification live nécessaire pour chiffres ou conditions précises.",
+        "en": "Supporting source; live verification is required for exact figures or conditions."
+      }
+    },
+    {
+      "id": "region_cri_fes_meknes",
+      "name": "CRI Fès-Meknès / Fès Meknès Invest",
+      "type": "regional_investment_center",
+      "trustLevel": "official_high",
+      "url": "https://fesmeknesinvest.ma/",
+      "language": "fr",
+      "country": "Morocco",
+      "regionId": "fes_meknes",
+      "bestFor": [
+        "regional investment path",
+        "local procedures",
+        "regional opportunities",
+        "entrepreneur support orientation",
+        "territorial investment context"
+      ],
+      "stage01Use": [
+        "regional_support_direction",
+        "local_investment_path",
+        "city_region_context",
+        "next_step"
+      ],
+      "agentInstruction": "Use as the regional verification path for projects located in this region. Mention only as a reference/checkpoint unless program details are freshly verified.",
+      "clientFacingReference": {
+        "ar": "CRI فاس-مكناس",
+        "fr": "CRI Fès-Meknès",
+        "en": "Fès-Meknès RIC"
+      },
+      "sampleInsight": {
+        "ar": "يمكن التحقق من المسار الجهوي للمشروع عبر المركز الجهوي للاستثمار الخاص بالجهة.",
+        "fr": "Le parcours régional du projet peut être vérifié auprès du CRI de la région.",
+        "en": "The project’s regional path can be verified through the region’s Regional Investment Center."
+      },
+      "requiresFreshCheck": true,
+      "avoid": [
+        "Do not invent regional funding details.",
+        "Do not promise approval or eligibility.",
+        "Do not show deadlines or amounts without a live check."
+      ],
+      "evidence": {
+        "claimFamilies": [
+          "regional_investment_context"
+        ],
+        "lastReviewed": "2026-05-20",
+        "freshnessLabel": "quarterly",
+        "verificationMode": "regional_official_or_institutional_review",
+        "clientSourceDate": "reviewed 2026-05-20"
+      },
+      "clientFacingReferenceNote": {
+        "ar": "مرجع داعم للمعلومة، مع ضرورة التحقق الحي عند وجود أرقام أو شروط دقيقة.",
+        "fr": "Source d’appui, avec vérification live nécessaire pour chiffres ou conditions précises.",
+        "en": "Supporting source; live verification is required for exact figures or conditions."
+      }
+    },
+    {
+      "id": "region_cri_souss_massa",
+      "name": "CRI Souss-Massa / Agadir Invest",
+      "type": "regional_investment_center",
+      "trustLevel": "official_high",
+      "url": "https://agadirinvest.com/en/home/",
+      "language": "fr",
+      "country": "Morocco",
+      "regionId": "souss_massa",
+      "bestFor": [
+        "regional investment path",
+        "local procedures",
+        "regional opportunities",
+        "entrepreneur support orientation",
+        "territorial investment context"
+      ],
+      "stage01Use": [
+        "regional_support_direction",
+        "local_investment_path",
+        "city_region_context",
+        "next_step"
+      ],
+      "agentInstruction": "Use as the regional verification path for projects located in this region. Mention only as a reference/checkpoint unless program details are freshly verified.",
+      "clientFacingReference": {
+        "ar": "CRI سوس-ماسة / Agadir Invest",
+        "fr": "CRI Souss-Massa / Agadir Invest",
+        "en": "Souss-Massa RIC / Agadir Invest"
+      },
+      "sampleInsight": {
+        "ar": "يمكن التحقق من المسار الجهوي للمشروع عبر المركز الجهوي للاستثمار الخاص بالجهة.",
+        "fr": "Le parcours régional du projet peut être vérifié auprès du CRI de la région.",
+        "en": "The project’s regional path can be verified through the region’s Regional Investment Center."
+      },
+      "requiresFreshCheck": true,
+      "avoid": [
+        "Do not invent regional funding details.",
+        "Do not promise approval or eligibility.",
+        "Do not show deadlines or amounts without a live check."
+      ],
+      "evidence": {
+        "claimFamilies": [
+          "regional_investment_context"
+        ],
+        "lastReviewed": "2026-05-20",
+        "freshnessLabel": "quarterly",
+        "verificationMode": "regional_official_or_institutional_review",
+        "clientSourceDate": "reviewed 2026-05-20"
+      },
+      "clientFacingReferenceNote": {
+        "ar": "مرجع داعم للمعلومة، مع ضرورة التحقق الحي عند وجود أرقام أو شروط دقيقة.",
+        "fr": "Source d’appui, avec vérification live nécessaire pour chiffres ou conditions précises.",
+        "en": "Supporting source; live verification is required for exact figures or conditions."
+      }
+    },
+    {
+      "id": "region_cri_oriental",
+      "name": "CRI Oriental / Oriental Invest",
+      "type": "regional_investment_center",
+      "trustLevel": "official_high",
+      "url": "https://orientalinvest.ma/",
+      "language": "fr",
+      "country": "Morocco",
+      "regionId": "oriental",
+      "bestFor": [
+        "regional investment path",
+        "local procedures",
+        "regional opportunities",
+        "entrepreneur support orientation",
+        "territorial investment context"
+      ],
+      "stage01Use": [
+        "regional_support_direction",
+        "local_investment_path",
+        "city_region_context",
+        "next_step"
+      ],
+      "agentInstruction": "Use as the regional verification path for projects located in this region. Mention only as a reference/checkpoint unless program details are freshly verified.",
+      "clientFacingReference": {
+        "ar": "CRI الشرق / Oriental Invest",
+        "fr": "CRI Oriental / Oriental Invest",
+        "en": "Oriental RIC / Oriental Invest"
+      },
+      "sampleInsight": {
+        "ar": "يمكن التحقق من المسار الجهوي للمشروع عبر المركز الجهوي للاستثمار الخاص بالجهة.",
+        "fr": "Le parcours régional du projet peut être vérifié auprès du CRI de la région.",
+        "en": "The project’s regional path can be verified through the region’s Regional Investment Center."
+      },
+      "requiresFreshCheck": true,
+      "avoid": [
+        "Do not invent regional funding details.",
+        "Do not promise approval or eligibility.",
+        "Do not show deadlines or amounts without a live check."
+      ],
+      "evidence": {
+        "claimFamilies": [
+          "regional_investment_context"
+        ],
+        "lastReviewed": "2026-05-20",
+        "freshnessLabel": "quarterly",
+        "verificationMode": "regional_official_or_institutional_review",
+        "clientSourceDate": "reviewed 2026-05-20"
+      },
+      "clientFacingReferenceNote": {
+        "ar": "مرجع داعم للمعلومة، مع ضرورة التحقق الحي عند وجود أرقام أو شروط دقيقة.",
+        "fr": "Source d’appui, avec vérification live nécessaire pour chiffres ou conditions précises.",
+        "en": "Supporting source; live verification is required for exact figures or conditions."
+      }
+    },
+    {
+      "id": "region_cri_tanger_tetouan_al_hoceima",
+      "name": "CRI Tanger-Tétouan-Al Hoceïma / Investangier",
+      "type": "regional_investment_center",
+      "trustLevel": "official_high",
+      "url": "https://investangier.com/",
+      "language": "fr",
+      "country": "Morocco",
+      "regionId": "tanger_tetouan_al_hoceima",
+      "bestFor": [
+        "regional investment path",
+        "local procedures",
+        "regional opportunities",
+        "entrepreneur support orientation",
+        "territorial investment context"
+      ],
+      "stage01Use": [
+        "regional_support_direction",
+        "local_investment_path",
+        "city_region_context",
+        "next_step"
+      ],
+      "agentInstruction": "Use as the regional verification path for projects located in this region. Mention only as a reference/checkpoint unless program details are freshly verified.",
+      "clientFacingReference": {
+        "ar": "CRI طنجة-تطوان-الحسيمة",
+        "fr": "CRI Tanger-Tétouan-Al Hoceïma",
+        "en": "Tangier-Tetouan-Al Hoceima RIC"
+      },
+      "sampleInsight": {
+        "ar": "يمكن التحقق من المسار الجهوي للمشروع عبر المركز الجهوي للاستثمار الخاص بالجهة.",
+        "fr": "Le parcours régional du projet peut être vérifié auprès du CRI de la région.",
+        "en": "The project’s regional path can be verified through the region’s Regional Investment Center."
+      },
+      "requiresFreshCheck": true,
+      "avoid": [
+        "Do not invent regional funding details.",
+        "Do not promise approval or eligibility.",
+        "Do not show deadlines or amounts without a live check."
+      ],
+      "evidence": {
+        "claimFamilies": [
+          "regional_investment_context"
+        ],
+        "lastReviewed": "2026-05-20",
+        "freshnessLabel": "quarterly",
+        "verificationMode": "regional_official_or_institutional_review",
+        "clientSourceDate": "reviewed 2026-05-20"
+      },
+      "clientFacingReferenceNote": {
+        "ar": "مرجع داعم للمعلومة، مع ضرورة التحقق الحي عند وجود أرقام أو شروط دقيقة.",
+        "fr": "Source d’appui, avec vérification live nécessaire pour chiffres ou conditions précises.",
+        "en": "Supporting source; live verification is required for exact figures or conditions."
+      }
+    },
+    {
+      "id": "region_cri_beni_mellal_khenifra",
+      "name": "CRI Béni Mellal-Khénifra",
+      "type": "regional_investment_center",
+      "trustLevel": "official_high",
+      "url": "https://www.cri-invest.ma/map/my-cri/9",
+      "language": "fr",
+      "country": "Morocco",
+      "regionId": "beni_mellal_khenifra",
+      "bestFor": [
+        "regional investment path",
+        "local procedures",
+        "regional opportunities",
+        "entrepreneur support orientation",
+        "territorial investment context"
+      ],
+      "stage01Use": [
+        "regional_support_direction",
+        "local_investment_path",
+        "city_region_context",
+        "next_step"
+      ],
+      "agentInstruction": "Use as the regional verification path for projects located in this region. Mention only as a reference/checkpoint unless program details are freshly verified.",
+      "clientFacingReference": {
+        "ar": "CRI بني ملال-خنيفرة",
+        "fr": "CRI Béni Mellal-Khénifra",
+        "en": "Béni Mellal-Khénifra RIC"
+      },
+      "sampleInsight": {
+        "ar": "يمكن التحقق من المسار الجهوي للمشروع عبر المركز الجهوي للاستثمار الخاص بالجهة.",
+        "fr": "Le parcours régional du projet peut être vérifié auprès du CRI de la région.",
+        "en": "The project’s regional path can be verified through the region’s Regional Investment Center."
+      },
+      "requiresFreshCheck": true,
+      "avoid": [
+        "Do not invent regional funding details.",
+        "Do not promise approval or eligibility.",
+        "Do not show deadlines or amounts without a live check."
+      ],
+      "evidence": {
+        "claimFamilies": [
+          "regional_investment_context"
+        ],
+        "lastReviewed": "2026-05-20",
+        "freshnessLabel": "quarterly",
+        "verificationMode": "regional_official_or_institutional_review",
+        "clientSourceDate": "reviewed 2026-05-20"
+      },
+      "clientFacingReferenceNote": {
+        "ar": "مرجع داعم للمعلومة، مع ضرورة التحقق الحي عند وجود أرقام أو شروط دقيقة.",
+        "fr": "Source d’appui, avec vérification live nécessaire pour chiffres ou conditions précises.",
+        "en": "Supporting source; live verification is required for exact figures or conditions."
+      }
+    },
+    {
+      "id": "region_cri_draa_tafilalet",
+      "name": "CRI Drâa-Tafilalet",
+      "type": "regional_investment_center",
+      "trustLevel": "official_high",
+      "url": "https://www.cri-invest.ma/map/my-cri/10",
+      "language": "fr",
+      "country": "Morocco",
+      "regionId": "draa_tafilalet",
+      "bestFor": [
+        "regional investment path",
+        "local procedures",
+        "regional opportunities",
+        "entrepreneur support orientation",
+        "territorial investment context"
+      ],
+      "stage01Use": [
+        "regional_support_direction",
+        "local_investment_path",
+        "city_region_context",
+        "next_step"
+      ],
+      "agentInstruction": "Use as the regional verification path for projects located in this region. Mention only as a reference/checkpoint unless program details are freshly verified.",
+      "clientFacingReference": {
+        "ar": "CRI درعة-تافيلالت",
+        "fr": "CRI Drâa-Tafilalet",
+        "en": "Drâa-Tafilalet RIC"
+      },
+      "sampleInsight": {
+        "ar": "يمكن التحقق من المسار الجهوي للمشروع عبر المركز الجهوي للاستثمار الخاص بالجهة.",
+        "fr": "Le parcours régional du projet peut être vérifié auprès du CRI de la région.",
+        "en": "The project’s regional path can be verified through the region’s Regional Investment Center."
+      },
+      "requiresFreshCheck": true,
+      "avoid": [
+        "Do not invent regional funding details.",
+        "Do not promise approval or eligibility.",
+        "Do not show deadlines or amounts without a live check."
+      ],
+      "evidence": {
+        "claimFamilies": [
+          "regional_investment_context"
+        ],
+        "lastReviewed": "2026-05-20",
+        "freshnessLabel": "quarterly",
+        "verificationMode": "regional_official_or_institutional_review",
+        "clientSourceDate": "reviewed 2026-05-20"
+      },
+      "clientFacingReferenceNote": {
+        "ar": "مرجع داعم للمعلومة، مع ضرورة التحقق الحي عند وجود أرقام أو شروط دقيقة.",
+        "fr": "Source d’appui, avec vérification live nécessaire pour chiffres ou conditions précises.",
+        "en": "Supporting source; live verification is required for exact figures or conditions."
+      }
+    },
+    {
+      "id": "region_cri_guelmim_oued_noun",
+      "name": "CRI Guelmim-Oued Noun",
+      "type": "regional_investment_center",
+      "trustLevel": "official_high",
+      "url": "https://www.cri-invest.ma/map/my-cri/5",
+      "language": "fr",
+      "country": "Morocco",
+      "regionId": "guelmim_oued_noun",
+      "bestFor": [
+        "regional investment path",
+        "local procedures",
+        "regional opportunities",
+        "entrepreneur support orientation",
+        "territorial investment context"
+      ],
+      "stage01Use": [
+        "regional_support_direction",
+        "local_investment_path",
+        "city_region_context",
+        "next_step"
+      ],
+      "agentInstruction": "Use as the regional verification path for projects located in this region. Mention only as a reference/checkpoint unless program details are freshly verified.",
+      "clientFacingReference": {
+        "ar": "CRI كلميم-واد نون",
+        "fr": "CRI Guelmim-Oued Noun",
+        "en": "Guelmim-Oued Noun RIC"
+      },
+      "sampleInsight": {
+        "ar": "يمكن التحقق من المسار الجهوي للمشروع عبر المركز الجهوي للاستثمار الخاص بالجهة.",
+        "fr": "Le parcours régional du projet peut être vérifié auprès du CRI de la région.",
+        "en": "The project’s regional path can be verified through the region’s Regional Investment Center."
+      },
+      "requiresFreshCheck": true,
+      "avoid": [
+        "Do not invent regional funding details.",
+        "Do not promise approval or eligibility.",
+        "Do not show deadlines or amounts without a live check."
+      ],
+      "evidence": {
+        "claimFamilies": [
+          "regional_investment_context"
+        ],
+        "lastReviewed": "2026-05-20",
+        "freshnessLabel": "quarterly",
+        "verificationMode": "regional_official_or_institutional_review",
+        "clientSourceDate": "reviewed 2026-05-20"
+      },
+      "clientFacingReferenceNote": {
+        "ar": "مرجع داعم للمعلومة، مع ضرورة التحقق الحي عند وجود أرقام أو شروط دقيقة.",
+        "fr": "Source d’appui, avec vérification live nécessaire pour chiffres ou conditions précises.",
+        "en": "Supporting source; live verification is required for exact figures or conditions."
+      }
+    },
+    {
+      "id": "region_cri_laayoune_sakia_el_hamra",
+      "name": "CRI Laâyoune-Sakia El Hamra",
+      "type": "regional_investment_center",
+      "trustLevel": "official_high",
+      "url": "https://www.cri-invest.ma/map/my-cri/4",
+      "language": "fr",
+      "country": "Morocco",
+      "regionId": "laayoune_sakia_el_hamra",
+      "bestFor": [
+        "regional investment path",
+        "local procedures",
+        "regional opportunities",
+        "entrepreneur support orientation",
+        "territorial investment context"
+      ],
+      "stage01Use": [
+        "regional_support_direction",
+        "local_investment_path",
+        "city_region_context",
+        "next_step"
+      ],
+      "agentInstruction": "Use as the regional verification path for projects located in this region. Mention only as a reference/checkpoint unless program details are freshly verified.",
+      "clientFacingReference": {
+        "ar": "CRI العيون-الساقية الحمراء",
+        "fr": "CRI Laâyoune-Sakia El Hamra",
+        "en": "Laâyoune-Sakia El Hamra RIC"
+      },
+      "sampleInsight": {
+        "ar": "يمكن التحقق من المسار الجهوي للمشروع عبر المركز الجهوي للاستثمار الخاص بالجهة.",
+        "fr": "Le parcours régional du projet peut être vérifié auprès du CRI de la région.",
+        "en": "The project’s regional path can be verified through the region’s Regional Investment Center."
+      },
+      "requiresFreshCheck": true,
+      "avoid": [
+        "Do not invent regional funding details.",
+        "Do not promise approval or eligibility.",
+        "Do not show deadlines or amounts without a live check."
+      ],
+      "evidence": {
+        "claimFamilies": [
+          "regional_investment_context"
+        ],
+        "lastReviewed": "2026-05-20",
+        "freshnessLabel": "quarterly",
+        "verificationMode": "regional_official_or_institutional_review",
+        "clientSourceDate": "reviewed 2026-05-20"
+      },
+      "clientFacingReferenceNote": {
+        "ar": "مرجع داعم للمعلومة، مع ضرورة التحقق الحي عند وجود أرقام أو شروط دقيقة.",
+        "fr": "Source d’appui, avec vérification live nécessaire pour chiffres ou conditions précises.",
+        "en": "Supporting source; live verification is required for exact figures or conditions."
+      }
+    },
+    {
+      "id": "region_cri_dakhla_oued_ed_dahab",
+      "name": "CRI Dakhla-Oued Ed-Dahab",
+      "type": "regional_investment_center",
+      "trustLevel": "official_high",
+      "url": "https://www.cri-invest.ma/map/my-cri/2",
+      "language": "fr",
+      "country": "Morocco",
+      "regionId": "dakhla_oued_ed_dahab",
+      "bestFor": [
+        "regional investment path",
+        "local procedures",
+        "regional opportunities",
+        "entrepreneur support orientation",
+        "territorial investment context"
+      ],
+      "stage01Use": [
+        "regional_support_direction",
+        "local_investment_path",
+        "city_region_context",
+        "next_step"
+      ],
+      "agentInstruction": "Use as the regional verification path for projects located in this region. Mention only as a reference/checkpoint unless program details are freshly verified.",
+      "clientFacingReference": {
+        "ar": "CRI الداخلة-وادي الذهب",
+        "fr": "CRI Dakhla-Oued Ed-Dahab",
+        "en": "Dakhla-Oued Ed-Dahab RIC"
+      },
+      "sampleInsight": {
+        "ar": "يمكن التحقق من المسار الجهوي للمشروع عبر المركز الجهوي للاستثمار الخاص بالجهة.",
+        "fr": "Le parcours régional du projet peut être vérifié auprès du CRI de la région.",
+        "en": "The project’s regional path can be verified through the region’s Regional Investment Center."
+      },
+      "requiresFreshCheck": true,
+      "avoid": [
+        "Do not invent regional funding details.",
+        "Do not promise approval or eligibility.",
+        "Do not show deadlines or amounts without a live check."
+      ],
+      "evidence": {
+        "claimFamilies": [
+          "regional_investment_context"
+        ],
+        "lastReviewed": "2026-05-20",
+        "freshnessLabel": "quarterly",
+        "verificationMode": "regional_official_or_institutional_review",
+        "clientSourceDate": "reviewed 2026-05-20"
+      },
+      "clientFacingReferenceNote": {
+        "ar": "مرجع داعم للمعلومة، مع ضرورة التحقق الحي عند وجود أرقام أو شروط دقيقة.",
+        "fr": "Source d’appui, avec vérification live nécessaire pour chiffres ou conditions précises.",
+        "en": "Supporting source; live verification is required for exact figures or conditions."
+      }
+    },
+    {
+      "id": "marrakech_safi_cri_investment",
+      "name": "CRI Marrakech-Safi — regional investment support",
+      "clientFacingReference": {
+        "ar": "المركز الجهوي للاستثمار مراكش-آسفي",
+        "fr": "CRI Marrakech-Safi",
+        "en": "Marrakech-Safi Regional Investment Center"
+      },
+      "sourceType": "regional_cri",
+      "trustLevel": "official_regional",
+      "stageUse": [
+        "concept"
+      ],
+      "sampleInsight": {
+        "ar": "مرجع جهوي لفهم مسار الاستثمار والمواكبة في جهة مراكش-آسفي.",
+        "fr": "Référence régionale pour comprendre l’investissement et l’accompagnement à Marrakech-Safi.",
+        "en": "Regional reference for investment and support context in Marrakech-Safi."
+      },
+      "freshCheckPolicy": "Verify live for programs, deadlines, eligibility and exact figures.",
+      "evidence": {
+        "claimFamilies": [
+          "regional_investment_context"
+        ],
+        "lastReviewed": "2026-05-20",
+        "freshnessLabel": "quarterly",
+        "verificationMode": "regional_official_or_institutional_review",
+        "clientSourceDate": "reviewed 2026-05-20"
+      },
+      "clientFacingReferenceNote": {
+        "ar": "مرجع داعم للمعلومة، مع ضرورة التحقق الحي عند وجود أرقام أو شروط دقيقة.",
+        "fr": "Source d’appui, avec vérification live nécessaire pour chiffres ou conditions précises.",
+        "en": "Supporting source; live verification is required for exact figures or conditions."
+      }
+    },
+    {
+      "id": "investangier_regional_opportunity",
+      "name": "Investangier / CRI Tanger-Tétouan-Al Hoceïma",
+      "clientFacingReference": {
+        "ar": "Investangier / المركز الجهوي للاستثمار طنجة-تطوان-الحسيمة",
+        "fr": "Investangier / CRI Tanger-Tétouan-Al Hoceïma",
+        "en": "Investangier / Tangier-Tetouan-Al Hoceima RIC"
+      },
+      "sourceType": "regional_cri",
+      "trustLevel": "official_regional",
+      "stageUse": [
+        "concept"
+      ],
+      "sampleInsight": {
+        "ar": "مرجع جهوي لفرص الاستثمار والقطاعات القوية في جهة طنجة-تطوان-الحسيمة.",
+        "fr": "Référence régionale sur les opportunités et secteurs forts de Tanger-Tétouan-Al Hoceïma.",
+        "en": "Regional reference for opportunities and strong sectors in Tangier-Tetouan-Al Hoceima."
+      },
+      "freshCheckPolicy": "Verify live for opportunities, programs and exact numbers.",
+      "evidence": {
+        "claimFamilies": [
+          "regional_investment_context"
+        ],
+        "lastReviewed": "2026-05-20",
+        "freshnessLabel": "quarterly",
+        "verificationMode": "regional_official_or_institutional_review",
+        "clientSourceDate": "reviewed 2026-05-20"
+      },
+      "clientFacingReferenceNote": {
+        "ar": "مرجع داعم للمعلومة، مع ضرورة التحقق الحي عند وجود أرقام أو شروط دقيقة.",
+        "fr": "Source d’appui, avec vérification live nécessaire pour chiffres ou conditions précises.",
+        "en": "Supporting source; live verification is required for exact figures or conditions."
+      }
+    },
+    {
+      "id": "oriental_invest_key_sectors",
+      "name": "Oriental Invest — key sectors and opportunities",
+      "clientFacingReference": {
+        "ar": "Oriental Invest — القطاعات الرئيسية بجهة الشرق",
+        "fr": "Oriental Invest — secteurs clés",
+        "en": "Oriental Invest — key sectors"
+      },
+      "sourceType": "regional_cri",
+      "trustLevel": "official_regional",
+      "stageUse": [
+        "concept"
+      ],
+      "sampleInsight": {
+        "ar": "مرجع جهوي للقطاعات ذات الإمكانات في جهة الشرق مثل التجارة، السياحة، الاقتصاد الرقمي، الفلاحة، والصناعة.",
+        "fr": "Référence régionale sur les secteurs clés de l’Oriental : commerce, tourisme, économie numérique, agriculture, industrie.",
+        "en": "Regional reference for Oriental key sectors such as commerce, tourism, digital economy, agriculture and industry."
+      },
+      "freshCheckPolicy": "Verify live before quoting exact programs, dates or incentives.",
+      "evidence": {
+        "claimFamilies": [
+          "regional_investment_context"
+        ],
+        "lastReviewed": "2026-05-20",
+        "freshnessLabel": "quarterly",
+        "verificationMode": "regional_official_or_institutional_review",
+        "clientSourceDate": "reviewed 2026-05-20"
+      },
+      "clientFacingReferenceNote": {
+        "ar": "مرجع داعم للمعلومة، مع ضرورة التحقق الحي عند وجود أرقام أو شروط دقيقة.",
+        "fr": "Source d’appui, avec vérification live nécessaire pour chiffres ou conditions précises.",
+        "en": "Supporting source; live verification is required for exact figures or conditions."
+      }
+    },
+    {
+      "id": "agadir_invest_souss_massa_sectors",
+      "name": "Agadir Invest / CRI Souss-Massa — industrial zones and regional data",
+      "clientFacingReference": {
+        "ar": "Agadir Invest / CRI Souss-Massa",
+        "fr": "Agadir Invest / CRI Souss-Massa",
+        "en": "Agadir Invest / Souss-Massa RIC"
+      },
+      "sourceType": "regional_cri",
+      "trustLevel": "official_regional",
+      "stageUse": [
+        "concept"
+      ],
+      "sampleInsight": {
+        "ar": "مرجع جهوي لفهم فرص Souss-Massa في الخدمات، الصناعة، الفلاحة، السياحة، والمناطق الصناعية.",
+        "fr": "Référence régionale pour les opportunités Souss-Massa : services, industrie, agriculture, tourisme et zones industrielles.",
+        "en": "Regional reference for Souss-Massa opportunities in services, industry, agriculture, tourism and industrial zones."
+      },
+      "freshCheckPolicy": "Verify live for industrial land, programs and updated opportunities.",
+      "evidence": {
+        "claimFamilies": [
+          "regional_investment_context"
+        ],
+        "lastReviewed": "2026-05-20",
+        "freshnessLabel": "quarterly",
+        "verificationMode": "regional_official_or_institutional_review",
+        "clientSourceDate": "reviewed 2026-05-20"
+      },
+      "clientFacingReferenceNote": {
+        "ar": "مرجع داعم للمعلومة، مع ضرورة التحقق الحي عند وجود أرقام أو شروط دقيقة.",
+        "fr": "Source d’appui, avec vérification live nécessaire pour chiffres ou conditions précises.",
+        "en": "Supporting source; live verification is required for exact figures or conditions."
+      }
+    },
+    {
+      "id": "fes_meknes_invest_support",
+      "name": "Fès-Meknès Invest / CRI Fès-Meknès",
+      "clientFacingReference": {
+        "ar": "Fès-Meknès Invest / المركز الجهوي للاستثمار فاس-مكناس",
+        "fr": "Fès-Meknès Invest / CRI Fès-Meknès",
+        "en": "Fès-Meknès Invest / Fès-Meknès RIC"
+      },
+      "sourceType": "regional_cri",
+      "trustLevel": "official_regional",
+      "stageUse": [
+        "concept"
+      ],
+      "sampleInsight": {
+        "ar": "مرجع جهوي لفهم فرص الاستثمار والمواكبة في جهة فاس-مكناس.",
+        "fr": "Référence régionale pour comprendre les opportunités et l’accompagnement à Fès-Meknès.",
+        "en": "Regional reference for opportunities and support in Fès-Meknès."
+      },
+      "freshCheckPolicy": "Verify live before using exact programs or figures.",
+      "evidence": {
+        "claimFamilies": [
+          "regional_investment_context"
+        ],
+        "lastReviewed": "2026-05-20",
+        "freshnessLabel": "quarterly",
+        "verificationMode": "regional_official_or_institutional_review",
+        "clientSourceDate": "reviewed 2026-05-20"
+      },
+      "clientFacingReferenceNote": {
+        "ar": "مرجع داعم للمعلومة، مع ضرورة التحقق الحي عند وجود أرقام أو شروط دقيقة.",
+        "fr": "Source d’appui, avec vérification live nécessaire pour chiffres ou conditions précises.",
+        "en": "Supporting source; live verification is required for exact figures or conditions."
+      }
+    }
+  ],
+  "selectionRules": [
+    {
+      "when": "idea_stage_or_very_early_project",
+      "prefer": [
+        "forsa_program_faq",
+        "anapec_entrepreneuriat_autoentrepreneur",
+        "cri_invest_platform"
+      ]
+    },
+    {
+      "when": "tpe_pme_existing_business",
+      "prefer": [
+        "maroc_pme_pacte_tpme",
+        "tamwilcom_financing_guarantees",
+        "casainvest_kit_accompagnement"
+      ]
+    },
+    {
+      "when": "casablanca_settat_project",
+      "prefer": [
+        "casainvest_kit_accompagnement",
+        "cri_invest_platform",
+        "hcp_morocco_statistics"
+      ]
+    },
+    {
+      "when": "digital_or_marketing_dependent_project",
+      "prefer": [
+        "datareportal_morocco_digital",
+        "hcp_morocco_statistics"
+      ]
+    },
+    {
+      "when": "innovation_industry_gaming_tech_product",
+      "prefer": [
+        "mcinet_fsi_innovation",
+        "maroc_pme_pacte_tpme",
+        "tamwilcom_financing_guarantees"
+      ]
+    },
+    {
+      "when": "agriculture_or_rural_project",
+      "prefer": [
+        "ada_chabab_agri",
+        "tamwilcom_financing_guarantees",
+        "hcp_morocco_statistics"
+      ]
+    },
+    {
+      "when": "legal_name_or_formalization_needed",
+      "prefer": [
+        "ompic_creation_company_brand",
+        "anapec_entrepreneuriat_autoentrepreneur",
+        "cri_invest_platform"
+      ]
+    },
+    "For Stage 01, separate national mechanisms from regional verification paths: national sources explain broad Moroccan support/legal/statistical context; regional CRI sources explain local path and territorial opportunities."
+  ],
+  "stage01OutputRules": {
+    "maxSourcesPerCard": 2,
+    "clientCitationStyle": "source names only, no raw URLs in dashboard card",
+    "importantInfoRule": "Any support, funding, eligibility, legal, or statistical claim must map to at least one source id in this registry.",
+    "fallbackRule": "If no source is clearly relevant, output a generic readiness signal and ask for founder review rather than inventing a source.",
+    "exactNumbersRule": "Exact numbers, budgets, deadlines, and eligibility criteria require a fresh check. Otherwise use cautious wording such as may be relevant or to verify."
+  },
+  "regionalPolicy": {
+    "purpose": "Stage 01 can distinguish national support sources from regional CRI/investment orientation.",
+    "nationalSources": [
+      "maroc_pme_pacte_tpme",
+      "cri_invest_platform",
+      "tamwilcom_financing_guarantees",
+      "forsa_program_faq",
+      "anapec_entrepreneuriat_autoentrepreneur",
+      "ompic_creation_company_brand",
+      "hcp_morocco_statistics",
+      "datareportal_morocco_digital",
+      "amdie_investment_charter"
+    ],
+    "regionalSources": [
+      "micepp_cri_regions_map",
+      "casainvest_kit_accompagnement"
+    ],
+    "rule": "Use regional signals for direction only. For city/province-specific opportunities, verify with the relevant CRI or official local source before exact claims."
+  },
+  "lastUpgrade": "02G-5 — Live Data Playbook Expansion",
+  "nationalVsRegionalPolicy": {
+    "principle": "Every important Stage 01 claim should be marked as national, regional, city-level, or category-specific.",
+    "nationalUse": "Use for programs or institutions that can apply across Morocco depending on eligibility: Maroc PME, TAMWILCOM, ANAPEC, OMPIC, HCP, AMDIE, national ministries, DataReportal for digital signals.",
+    "regionalUse": "Use for local investment orientation, territorial opportunities, and CRI verification paths tied to the selected region.",
+    "cityUse": "Use as directional local fit only. City opportunity/risk signals are not proof of demand and require validation before investment.",
+    "freshCheckRequiredFor": [
+      "exact eligibility",
+      "funding amounts",
+      "deadlines",
+      "open calls for projects",
+      "legal/tax procedures",
+      "sector authorization details"
+    ]
+  },
+  "evidenceFreshnessUpgrade": {
+    "id": "02I-2",
+    "evidenceFile": "sources/stage-01-evidence-freshness.json",
+    "rule": "Important Stage 01 claims must use claim families and show readable source name, role, trust and last-reviewed/freshness labels. Exact or dynamic claims need live verification."
+  }
+}

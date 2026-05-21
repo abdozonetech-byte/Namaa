@@ -1,0 +1,243 @@
+{
+  "version": "1.0.0",
+  "upgrade": "02I-2",
+  "title": "Stage 01 Evidence & Freshness Data Upgrade",
+  "purpose": "Define which Stage 01 claims require evidence, how fresh the source must be, and how client-facing source notes should be displayed without exposing internal source IDs.",
+  "lastReviewed": "2026-05-20",
+  "moroccoOnly": true,
+  "claimFamilies": [
+    {
+      "id": "population_local_demographics",
+      "label": {
+        "ar": "السكان والسياق الديموغرافي",
+        "fr": "Population et contexte démographique",
+        "en": "Population and demographic context"
+      },
+      "sourceNeed": "mandatory_when_showing_numbers",
+      "preferredSourceIds": [
+        "hcp_morocco_statistics"
+      ],
+      "freshness": "use latest RGPH/release; review yearly or when HCP releases new local tables",
+      "clientRule": {
+        "ar": "أي رقم سكاني يجب أن يظهر مع HCP وتاريخ المراجعة.",
+        "fr": "Tout chiffre démographique doit afficher HCP et la date de revue.",
+        "en": "Any demographic figure must display HCP and review date."
+      },
+      "chartFit": [
+        "metric_card",
+        "bar",
+        "donut_if_percentage"
+      ]
+    },
+    {
+      "id": "business_creation_dynamics",
+      "label": {
+        "ar": "دينامية إنشاء المقاولات",
+        "fr": "Dynamique de création d’entreprises",
+        "en": "Company creation dynamics"
+      },
+      "sourceNeed": "mandatory_when_claiming_business_activity",
+      "preferredSourceIds": [
+        "ompic_creation_company_brand"
+      ],
+      "freshness": "review when OMPIC releases annual, quarterly, or monthly figures",
+      "clientRule": {
+        "ar": "استعمل OMPIC لدينامية إنشاء المقاولات أو الاسم التجاري، وليس كعدد منافسين مباشر إلا إذا توفر تصنيف دقيق.",
+        "fr": "Utiliser OMPIC pour la dynamique des créations ou noms commerciaux, pas comme nombre direct de concurrents sans classification précise.",
+        "en": "Use OMPIC for creation dynamics or trade names, not as a direct competitor count unless a precise classification exists."
+      },
+      "chartFit": [
+        "trend",
+        "compact_metric"
+      ]
+    },
+    {
+      "id": "regional_investment_context",
+      "label": {
+        "ar": "السياق الجهوي والاستثماري",
+        "fr": "Contexte régional et investissement",
+        "en": "Regional and investment context"
+      },
+      "sourceNeed": "mandatory_for_regional_support_or_procedure_claims",
+      "preferredSourceIds": [
+        "cri_invest_platform",
+        "micepp_cri_regions_map",
+        "region_cri_casablanca_settat",
+        "region_cri_rabat_sale_kenitra",
+        "region_cri_marrakech_safi",
+        "region_cri_fes_meknes",
+        "region_cri_souss_massa",
+        "region_cri_oriental",
+        "region_cri_tanger_tetouan_al_hoceima"
+      ],
+      "freshness": "review quarterly and before mentioning incentives/procedures",
+      "clientRule": {
+        "ar": "أظهر CRI/CRI-Invest فقط لدعم مسار الإجراءات أو السياق الجهوي، وليس كضمان نجاح.",
+        "fr": "Afficher CRI/CRI-Invest pour soutenir les procédures ou le contexte régional, jamais comme garantie de succès.",
+        "en": "Show CRI/CRI-Invest for procedures or regional context, never as success guarantee."
+      },
+      "chartFit": [
+        "support_readiness_gauge",
+        "source_badges"
+      ]
+    },
+    {
+      "id": "support_program_currentness",
+      "label": {
+        "ar": "برامج الدعم والمواكبة الحالية",
+        "fr": "Programmes d’appui et accompagnement actuels",
+        "en": "Current support and accompaniment programs"
+      },
+      "sourceNeed": "mandatory_and_fresh_check_required",
+      "preferredSourceIds": [
+        "maroc_pme_pacte_tpme",
+        "tamwilcom_financing_guarantees",
+        "anapec_entrepreneuriat_autoentrepreneur",
+        "mcinet_fsi_innovation",
+        "ada_chabab_agri",
+        "amdie_investment_charter"
+      ],
+      "freshness": "verify live before exact eligibility, amounts, deadlines or active status",
+      "clientRule": {
+        "ar": "لا تعرض مبلغاً أو أجلاً أو أهلية إلا بعد تحقق مباشر؛ استعمل عبارة توجيه أولي عند عدم التحقق.",
+        "fr": "Ne pas afficher montant, délai ou éligibilité sans vérification directe ; utiliser une orientation initiale sinon.",
+        "en": "Do not show amount, deadline or eligibility without direct verification; otherwise use initial guidance."
+      },
+      "chartFit": [
+        "readiness_meter",
+        "checklist"
+      ]
+    },
+    {
+      "id": "digital_market_signal",
+      "label": {
+        "ar": "المؤشرات الرقمية الوطنية",
+        "fr": "Indicateurs digitaux nationaux",
+        "en": "National digital indicators"
+      },
+      "sourceNeed": "mandatory_when_showing_internet_social_media_numbers",
+      "preferredSourceIds": [
+        "datareportal_morocco_digital"
+      ],
+      "freshness": "review when annual Digital Morocco report updates",
+      "clientRule": {
+        "ar": "استعمل DataReportal فقط للسياق الرقمي الوطني، وليس كدليل مباشر على مدينة محددة.",
+        "fr": "Utiliser DataReportal pour le contexte digital national, pas comme preuve directe d’une ville précise.",
+        "en": "Use DataReportal for national digital context, not as direct proof for a specific city."
+      },
+      "chartFit": [
+        "bar",
+        "donut",
+        "mini_metric"
+      ]
+    },
+    {
+      "id": "competition_density_estimate",
+      "label": {
+        "ar": "كثافة المجال والمنافسة التقديرية",
+        "fr": "Densité du domaine et concurrence estimée",
+        "en": "Field density and estimated competition"
+      },
+      "sourceNeed": "estimate_label_required",
+      "preferredSourceIds": [
+        "ompic_creation_company_brand",
+        "hcp_morocco_statistics"
+      ],
+      "futureSourceTypes": [
+        "verified Google Maps/directory sample",
+        "manual local competitor audit",
+        "official sector dataset when available"
+      ],
+      "freshness": "mark as approximate unless official classification exists",
+      "clientRule": {
+        "ar": "إذا كان الرقم من خرائط/دلائل/بحث يدوي، يعرض كمؤشر تقريبي مع تاريخ الجمع، لا كرقم رسمي.",
+        "fr": "Si le chiffre vient de cartes/annuaires/audit manuel, l’afficher comme indicateur approximatif avec date de collecte, pas comme chiffre officiel.",
+        "en": "If a figure comes from maps/directories/manual audit, show it as an approximate signal with collection date, not an official figure."
+      },
+      "chartFit": [
+        "density_meter",
+        "comparison_bar"
+      ]
+    },
+    {
+      "id": "legal_formality_readiness",
+      "label": {
+        "ar": "الجاهزية القانونية والإدارية الأولى",
+        "fr": "Préparation légale et administrative initiale",
+        "en": "Initial legal and administrative readiness"
+      },
+      "sourceNeed": "mandatory_for_legal_formality_claims",
+      "preferredSourceIds": [
+        "ompic_creation_company_brand",
+        "cri_invest_platform",
+        "anapec_entrepreneuriat_autoentrepreneur"
+      ],
+      "freshness": "verify live before legal/eligibility recommendations",
+      "clientRule": {
+        "ar": "اعرضها كتوجيه أولي فقط، وليس استشارة قانونية نهائية.",
+        "fr": "Afficher comme orientation initiale, pas comme avis juridique définitif.",
+        "en": "Show as initial orientation, not final legal advice."
+      },
+      "chartFit": [
+        "checklist",
+        "readiness_meter"
+      ]
+    }
+  ],
+  "sourceDisplayPolicy": {
+    "showSourceWhen": [
+      "official figure",
+      "legal/formality guidance",
+      "support program",
+      "regional procedure",
+      "digital/statistical indicator",
+      "estimated competitor density"
+    ],
+    "doNotShowSourceWhen": [
+      "pure positioning advice",
+      "copywriting idea",
+      "general UX suggestion",
+      "client-provided project name or language"
+    ],
+    "requiredClientFields": [
+      "readableSourceName",
+      "role",
+      "trustLabel",
+      "lastReviewed",
+      "freshnessLabel"
+    ],
+    "hideClientFields": [
+      "sourceId",
+      "rawFileName",
+      "internalConfidence",
+      "fallbackMode"
+    ]
+  },
+  "freshnessLabels": {
+    "fresh": {
+      "ar": "محدّث",
+      "fr": "Récent",
+      "en": "Fresh"
+    },
+    "review_needed": {
+      "ar": "يحتاج تحققاً قبل القرار",
+      "fr": "À vérifier avant décision",
+      "en": "Verify before decision"
+    },
+    "approximate": {
+      "ar": "تقريبي",
+      "fr": "Approximatif",
+      "en": "Approximate"
+    },
+    "annual": {
+      "ar": "مراجعة سنوية",
+      "fr": "Revue annuelle",
+      "en": "Annual review"
+    },
+    "quarterly": {
+      "ar": "مراجعة دورية",
+      "fr": "Revue périodique",
+      "en": "Periodic review"
+    }
+  }
+}

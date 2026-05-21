@@ -1,0 +1,199 @@
+/* Upgrade 02I-6 — Stage 01 Moroccan Study Dashboard Rebuild
+   Client-facing pre-feasibility layout with compact evidence and useful microcharts. */
+.nd-stage-concept {
+  --study-gold: #f4d873;
+  --study-cyan: #68eaff;
+  --study-cream: #fff7d4;
+  --study-muted: rgba(247,242,223,.62);
+}
+
+.nd-stage-concept .nd-stage-hero {
+  padding: clamp(18px, 2vw, 28px);
+  display: grid;
+  gap: 8px;
+}
+.nd-stage-concept .nd-stage-hero h2 { max-width: 980px; }
+.nd-stage-concept .nd-stage-hero small { max-width: 1040px; }
+
+.nd-stage-concept .nd-slot-grid-concept {
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: clamp(12px, .95vw, 16px);
+}
+.nd-stage-concept .nd-slot-card {
+  border-radius: 24px;
+  padding: clamp(15px, 1.1vw, 19px);
+}
+.nd-stage-concept .nd-slot-id-snapshot { grid-column: span 4; min-height: 348px; }
+.nd-stage-concept .nd-slot-id-context { grid-column: span 8; min-height: 348px; }
+.nd-stage-concept .nd-slot-id-marketSignal { grid-column: span 7; min-height: 360px; }
+.nd-stage-concept .nd-slot-id-competition { grid-column: span 5; min-height: 360px; }
+.nd-stage-concept .nd-slot-id-readiness { grid-column: span 5; min-height: 318px; }
+.nd-stage-concept .nd-slot-id-validation { grid-column: span 7; min-height: 318px; }
+.nd-stage-concept .nd-slot-id-sources { grid-column: 1 / -1; min-height: 0; }
+
+.nd-study-fact-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+.nd-study-fact,
+.nd-study-decision-pill,
+.nd-study-decision-row,
+.nd-stage-concept .nd-ia-metric,
+.nd-stage-concept .nd-concept-list li {
+  border: 1px solid rgba(255,255,255,.075);
+  background: linear-gradient(145deg, rgba(255,255,255,.052), rgba(255,255,255,.022));
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.045);
+}
+.nd-study-fact {
+  min-height: 83px;
+  padding: 12px;
+  border-radius: 17px;
+  display: grid;
+  align-content: start;
+  gap: 5px;
+}
+.nd-study-fact span,
+.nd-study-decision-pill span {
+  color: var(--study-muted);
+  font-size: .72rem;
+  font-weight: 800;
+}
+.nd-study-fact strong {
+  color: var(--study-cream);
+  font-size: .92rem;
+  line-height: 1.42;
+  word-break: break-word;
+}
+.nd-study-fact small {
+  color: rgba(247,242,223,.48);
+  font-size: .68rem;
+  line-height: 1.4;
+}
+.nd-study-decision-pill {
+  margin-top: 10px;
+  padding: 13px;
+  border-radius: 18px;
+  display: grid;
+  gap: 7px;
+  background: linear-gradient(135deg, rgba(244,216,115,.085), rgba(104,234,255,.038));
+}
+.nd-study-decision-pill strong {
+  color: rgba(255,248,219,.88);
+  font-size: .86rem;
+  line-height: 1.72;
+}
+
+.nd-stage-concept .nd-ia-metrics {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 9px;
+}
+.nd-stage-concept .nd-ia-metric { min-height: 104px; border-radius: 18px; }
+.nd-stage-concept .nd-ia-metric strong { font-size: .95rem; }
+
+.nd-study-context > p,
+.nd-study-market > p,
+.nd-study-competition > p,
+.nd-study-readiness > p,
+.nd-study-validation p {
+  margin: 0;
+  color: rgba(255,255,255,.86);
+  line-height: 1.72;
+  font-size: .9rem;
+}
+.nd-study-market .nd-chart-frame,
+.nd-study-competition .nd-chart-frame,
+.nd-study-readiness .nd-chart-frame {
+  margin-bottom: 10px;
+}
+.nd-study-market .nd-signal-bars { gap: 8px; }
+.nd-study-market .nd-signal-row { grid-template-columns: minmax(95px,1fr) minmax(110px,1.15fr) 32px; }
+
+.nd-study-decision-row {
+  display: grid;
+  grid-template-columns: 170px minmax(0, 1fr);
+  gap: 14px;
+  align-items: center;
+  padding: 12px;
+  border-radius: 20px;
+  margin-bottom: 10px;
+}
+.nd-study-validation .nd-chart-frame { padding: 10px; }
+.nd-study-validation .nd-donut-gauge { width: 112px; min-height: 104px; }
+.nd-study-validation .nd-donut-gauge svg { width: 100px; height: 100px; }
+
+.nd-stage-concept .nd-concept-list { gap: 7px; }
+.nd-stage-concept .nd-concept-list li { padding: 10px 12px; border-radius: 15px; font-size: .84rem; }
+.nd-stage-concept .nd-concept-list.is-numbered { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.nd-stage-concept .nd-concept-list.is-numbered li { min-height: 66px; }
+
+.nd-stage-concept .nd-evidence-strip.is-compact {
+  margin-top: auto;
+  padding-top: 10px;
+  border-top: 1px solid rgba(255,255,255,.07);
+}
+.nd-stage-concept .nd-evidence-strip.is-compact .nd-evidence-chip {
+  grid-template-columns: auto minmax(0,1fr) auto;
+  min-height: 32px;
+  background: rgba(8,16,22,.64);
+}
+
+.nd-study-sources { gap: 10px; }
+.nd-stage-concept .nd-slot-id-sources .nd-ia-source-grid {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+}
+.nd-stage-concept .nd-slot-id-sources .nd-ia-source {
+  min-height: 128px;
+  padding: 12px;
+  border-radius: 18px;
+}
+.nd-stage-concept .nd-slot-id-sources .nd-ia-source small { -webkit-line-clamp: 2; }
+.nd-stage-concept .nd-source-rule {
+  margin-top: 4px;
+  padding: 10px 12px;
+  border-radius: 16px;
+  font-size: .74rem;
+  line-height: 1.55;
+}
+.nd-source-confidence-mini { max-width: 420px; }
+
+.nd-app[data-lang="ar"] .nd-study-fact,
+.nd-app[data-lang="ar"] .nd-study-decision-pill,
+.nd-app[data-lang="ar"] .nd-study-context,
+.nd-app[data-lang="ar"] .nd-study-market,
+.nd-app[data-lang="ar"] .nd-study-competition,
+.nd-app[data-lang="ar"] .nd-study-readiness,
+.nd-app[data-lang="ar"] .nd-study-validation { text-align: right; }
+
+@media (max-width: 1420px) {
+  .nd-stage-concept .nd-slot-id-snapshot,
+  .nd-stage-concept .nd-slot-id-context,
+  .nd-stage-concept .nd-slot-id-marketSignal,
+  .nd-stage-concept .nd-slot-id-competition,
+  .nd-stage-concept .nd-slot-id-readiness,
+  .nd-stage-concept .nd-slot-id-validation,
+  .nd-stage-concept .nd-slot-id-sources { grid-column: 1 / -1; min-height: auto; }
+}
+@media (max-width: 980px) {
+  .nd-study-fact-grid,
+  .nd-stage-concept .nd-ia-metrics,
+  .nd-stage-concept .nd-concept-list.is-numbered,
+  .nd-stage-concept .nd-slot-id-sources .nd-ia-source-grid { grid-template-columns: 1fr; }
+  .nd-study-decision-row { grid-template-columns: 1fr; }
+  .nd-study-validation .nd-chart-frame { max-width: 230px; }
+  .nd-stage-concept .nd-evidence-strip.is-compact .nd-evidence-chip { grid-template-columns: 1fr; border-radius: 16px; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .nd-study-fact,
+  .nd-study-decision-pill,
+  .nd-stage-concept .nd-chart-frame,
+  .nd-stage-concept .nd-ia-source {
+    animation: ndStudySoftIn .42s cubic-bezier(.22,.9,.24,1) both;
+  }
+  @keyframes ndStudySoftIn {
+    from { opacity: .65; transform: translateY(7px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+}

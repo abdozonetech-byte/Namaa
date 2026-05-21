@@ -1,0 +1,186 @@
+/* Upgrade 42 — Arabic Navbar True Center + RTL Link Order
+   Scope: Arabic desktop landing navbar only.
+   Goal: keep language + CTA on the left, links in the middle, logo on the right,
+   but center the whole navbar pill inside the main header section and order links
+   correctly from right to left: نماء → المخرجات → لماذا نماء؟ → الخطوة التالية → Namaa Marketing.
+   Do not affect: mobile, dashboard, factory, Gemini, PDF, or non-Arabic layouts.
+*/
+
+@media (min-width: 992px){
+  html[dir="rtl"] body.landing-page header#siteHeader.site-header.compact-site-header{
+    display: flex !important;
+    justify-content: center !important;
+    align-items: center !important;
+    width: 100% !important;
+    padding: 14px 0 !important;
+    margin: 0 !important;
+    overflow: visible !important;
+  }
+
+  html[dir="rtl"] body.landing-page header#siteHeader.site-header.compact-site-header > .container{
+    display: flex !important;
+    justify-content: center !important;
+    align-items: center !important;
+    width: 100% !important;
+    max-width: none !important;
+    padding: 0 !important;
+    margin: 0 auto !important;
+  }
+
+  /* One centered premium pill, not a full-width section. */
+  html[dir="rtl"] body.landing-page header#siteHeader .namaa-premium-nav.compact-nav{
+    direction: ltr !important;
+    display: grid !important;
+    grid-template-areas: "actions links brand" !important;
+    grid-template-columns: 356px 704px 170px !important;
+    align-items: center !important;
+    justify-content: center !important;
+    justify-items: stretch !important;
+    gap: 0 46px !important;
+    width: 1420px !important;
+    max-width: calc(100vw - 360px) !important;
+    min-width: 0 !important;
+    height: 76px !important;
+    min-height: 76px !important;
+    max-height: 76px !important;
+    padding: 10px 30px !important;
+    margin: 0 auto !important;
+    box-sizing: border-box !important;
+    border-radius: 999px !important;
+  }
+
+  html[dir="rtl"] body.landing-page header#siteHeader .namaa-premium-nav.compact-nav .nav-actions{
+    grid-area: actions !important;
+    direction: ltr !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: flex-start !important;
+    justify-self: stretch !important;
+    width: 100% !important;
+    height: 54px !important;
+    gap: 14px !important;
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+
+  /* Arabic reading order starts at the right. Source order is preserved. */
+  html[dir="rtl"] body.landing-page header#siteHeader .namaa-premium-nav.compact-nav .nav-links.compact-nav-links{
+    grid-area: links !important;
+    direction: rtl !important;
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    justify-content: center !important;
+    justify-self: center !important;
+    width: 704px !important;
+    max-width: 704px !important;
+    height: 52px !important;
+    gap: 4px !important;
+    padding: 5px !important;
+    margin: 0 !important;
+    box-sizing: border-box !important;
+    white-space: nowrap !important;
+    border-radius: 999px !important;
+  }
+
+  html[dir="rtl"] body.landing-page header#siteHeader .namaa-premium-nav.compact-nav .nav-links.compact-nav-links > li{
+    order: initial !important;
+    flex: 0 0 auto !important;
+    height: 42px !important;
+  }
+
+  html[dir="rtl"] body.landing-page header#siteHeader .namaa-premium-nav.compact-nav .nav-links.compact-nav-links .nav-link{
+    height: 42px !important;
+    min-height: 42px !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    padding: 0 15px !important;
+    line-height: 1 !important;
+    text-align: center !important;
+  }
+
+  html[dir="rtl"] body.landing-page header#siteHeader .namaa-premium-nav.compact-nav .namaa-brand{
+    grid-area: brand !important;
+    direction: rtl !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: flex-end !important;
+    justify-self: stretch !important;
+    width: 100% !important;
+    height: 54px !important;
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+
+  html[dir="rtl"] body.landing-page header#siteHeader .namaa-premium-nav.compact-nav .namaa-logo-img{
+    width: 138px !important;
+    max-width: 138px !important;
+    max-height: 52px !important;
+    object-fit: contain !important;
+    object-position: right center !important;
+  }
+
+  html[dir="rtl"] body.landing-page header#siteHeader .namaa-premium-nav.compact-nav .btn-start-project.compact-nav-cta{
+    min-width: 204px !important;
+    height: 50px !important;
+    min-height: 50px !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    padding: 0 30px !important;
+    text-align: center !important;
+    line-height: 1 !important;
+  }
+
+  html[dir="rtl"] body.landing-page header#siteHeader .namaa-premium-nav.compact-nav .language-current{
+    min-width: 98px !important;
+    height: 48px !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+  }
+}
+
+@media (min-width: 1281px) and (max-width: 1680px){
+  html[dir="rtl"] body.landing-page header#siteHeader .namaa-premium-nav.compact-nav{
+    grid-template-columns: 328px 642px 150px !important;
+    gap: 0 34px !important;
+    width: 1260px !important;
+    max-width: calc(100vw - 160px) !important;
+    padding-inline: 26px !important;
+  }
+
+  html[dir="rtl"] body.landing-page header#siteHeader .namaa-premium-nav.compact-nav .nav-links.compact-nav-links{
+    width: 642px !important;
+    max-width: 642px !important;
+  }
+
+  html[dir="rtl"] body.landing-page header#siteHeader .namaa-premium-nav.compact-nav .nav-links.compact-nav-links .nav-link{
+    padding-inline: 12px !important;
+  }
+
+  html[dir="rtl"] body.landing-page header#siteHeader .namaa-premium-nav.compact-nav .namaa-logo-img{
+    width: 124px !important;
+  }
+}
+
+@media (min-width: 992px) and (max-width: 1280px){
+  html[dir="rtl"] body.landing-page header#siteHeader .namaa-premium-nav.compact-nav{
+    grid-template-columns: minmax(236px, 292px) minmax(430px, 1fr) minmax(112px, 140px) !important;
+    gap: 0 12px !important;
+    width: min(calc(100vw - 32px), 1160px) !important;
+    max-width: calc(100vw - 32px) !important;
+    padding-inline: 16px !important;
+  }
+
+  html[dir="rtl"] body.landing-page header#siteHeader .namaa-premium-nav.compact-nav .nav-links.compact-nav-links{
+    width: 100% !important;
+    max-width: 100% !important;
+  }
+
+  html[dir="rtl"] body.landing-page header#siteHeader .namaa-premium-nav.compact-nav .nav-links.compact-nav-links .nav-link{
+    padding-inline: 10px !important;
+    font-size: 12.5px !important;
+  }
+}

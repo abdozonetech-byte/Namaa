@@ -1,0 +1,137 @@
+/* ==========================================================
+   UPGRADE 4 — Premium Multilingual Font System
+   Latin UI: Manrope body + Plus Jakarta Sans display.
+   Arabic UI: Cairo system for body, labels, buttons, and headings; IBM Plex Sans Arabic as fallback.
+   ========================================================== */
+:root{
+  --font-latin-body: "Manrope", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-latin-display: "Plus Jakarta Sans", "Manrope", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-arabic-body: "Cairo", "IBM Plex Sans Arabic", "Tahoma", system-ui, sans-serif;
+  --font-arabic-display: "Cairo", "IBM Plex Sans Arabic", "Tahoma", system-ui, sans-serif;
+  --font-body: var(--font-latin-body);
+  --font-display: var(--font-latin-display);
+  --type-body-line: 1.72;
+  --type-heading-line: 1.05;
+  --type-ar-body-line: 1.9;
+  --type-ar-heading-line: 1.34;
+}
+html, body{
+  font-family: var(--font-body);
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-feature-settings: "kern" 1, "liga" 1;
+}
+body, p, li, input, button, textarea, select{
+  font-family: var(--font-body);
+  line-height: var(--type-body-line);
+}
+h1,h2,h3,h4,h5,h6,.brand-font,.section-title,.hero-title,.namaa-display,.nav-link,.btn-namaa,.btn-start-project,.btn-ask-namaa{
+  font-family: var(--font-display);
+  letter-spacing: -0.045em;
+  line-height: var(--type-heading-line);
+}
+.nav-link,.btn-namaa,.btn-namaa-dark,.btn-start-project,.btn-ask-namaa,.language-current,.language-option{
+  letter-spacing: -0.015em;
+}
+html[lang="ar"], html[lang="ar"] body,
+html[dir="rtl"], html[dir="rtl"] body,
+body.is-rtl{
+  --font-body: var(--font-arabic-body);
+  --font-display: var(--font-arabic-display);
+  font-family: var(--font-arabic-body);
+  line-height: var(--type-ar-body-line);
+  word-spacing: 0.02em;
+}
+html[lang="ar"] h1, html[lang="ar"] h2, html[lang="ar"] h3, html[lang="ar"] h4, html[lang="ar"] h5, html[lang="ar"] h6,
+html[dir="rtl"] h1, html[dir="rtl"] h2, html[dir="rtl"] h3, html[dir="rtl"] h4, html[dir="rtl"] h5, html[dir="rtl"] h6,
+body.is-rtl h1, body.is-rtl h2, body.is-rtl h3, body.is-rtl h4, body.is-rtl h5, body.is-rtl h6,
+html[lang="ar"] .brand-font, html[lang="ar"] .section-title, html[lang="ar"] .hero-title, html[lang="ar"] .namaa-display,
+html[dir="rtl"] .brand-font, html[dir="rtl"] .section-title, html[dir="rtl"] .hero-title, html[dir="rtl"] .namaa-display,
+body.is-rtl .brand-font, body.is-rtl .section-title, body.is-rtl .hero-title, body.is-rtl .namaa-display{
+  font-family: var(--font-arabic-display);
+  letter-spacing: 0;
+  line-height: var(--type-ar-heading-line);
+  word-spacing: 0.035em;
+}
+html[lang="ar"] p, html[lang="ar"] li, html[lang="ar"] input, html[lang="ar"] textarea, html[lang="ar"] button, html[lang="ar"] select,
+html[dir="rtl"] p, html[dir="rtl"] li, html[dir="rtl"] input, html[dir="rtl"] textarea, html[dir="rtl"] button, html[dir="rtl"] select,
+body.is-rtl p, body.is-rtl li, body.is-rtl input, body.is-rtl textarea, body.is-rtl button, body.is-rtl select{
+  font-family: var(--font-arabic-body);
+  letter-spacing: 0;
+  line-height: var(--type-ar-body-line);
+}
+body.is-rtl .nav-link,
+body.is-rtl .btn-namaa,
+body.is-rtl .btn-namaa-dark,
+body.is-rtl .btn-start-project,
+body.is-rtl .btn-ask-namaa,
+html[dir="rtl"] .nav-link,
+html[dir="rtl"] .btn-namaa,
+html[dir="rtl"] .btn-namaa-dark,
+html[dir="rtl"] .btn-start-project,
+html[dir="rtl"] .btn-ask-namaa{
+  font-family: var(--font-arabic-display);
+  letter-spacing: 0;
+  line-height: 1.45;
+}
+@media (max-width: 768px){
+  :root{
+    --type-body-line: 1.68;
+    --type-heading-line: 1.08;
+    --type-ar-body-line: 1.88;
+    --type-ar-heading-line: 1.38;
+  }
+  h1,h2,.section-title,.hero-title{ letter-spacing: -0.038em; }
+  body.is-rtl h1, body.is-rtl h2, body.is-rtl .section-title, body.is-rtl .hero-title,
+  html[dir="rtl"] h1, html[dir="rtl"] h2, html[dir="rtl"] .section-title, html[dir="rtl"] .hero-title{
+    letter-spacing: 0;
+    line-height: 1.4;
+  }
+}
+
+
+/* ==========================================================
+   UPGRADE 5 — Arabic Cairo Typography System
+   Cairo is the Arabic source of truth across Namaa.
+   ========================================================== */
+html[lang="ar"], html[lang="ar"] body,
+html[dir="rtl"], html[dir="rtl"] body,
+body.is-rtl{
+  --font-body: "Cairo", "IBM Plex Sans Arabic", "Tahoma", system-ui, sans-serif;
+  --font-display: "Cairo", "IBM Plex Sans Arabic", "Tahoma", system-ui, sans-serif;
+  --type-ar-body-line: 1.88;
+  --type-ar-heading-line: 1.28;
+  font-family: var(--font-body) !important;
+  letter-spacing: 0 !important;
+  word-spacing: 0.015em;
+}
+html[dir="rtl"] :where(h1,h2,h3,h4,h5,h6,.hero-title,.section-title,.compact-heading h2,.next-step-card h2,.preview-copy h2,.namaa-display),
+body.is-rtl :where(h1,h2,h3,h4,h5,h6,.hero-title,.section-title,.compact-heading h2,.next-step-card h2,.preview-copy h2,.namaa-display){
+  font-family: var(--font-display) !important;
+  font-weight: 800;
+  line-height: var(--type-ar-heading-line) !important;
+  letter-spacing: 0 !important;
+  text-wrap: balance;
+}
+html[dir="rtl"] :where(p,small,li,input,textarea,select,.nav-link,.language-current,.language-option,.section-eyebrow,.badge,.chip,.project-chip),
+body.is-rtl :where(p,small,li,input,textarea,select,.nav-link,.language-current,.language-option,.section-eyebrow,.badge,.chip,.project-chip){
+  font-family: var(--font-body) !important;
+  letter-spacing: 0 !important;
+  line-height: 1.85;
+}
+html[dir="rtl"] :where(button,a.btn-namaa,.section-main-cta,.section-secondary-cta,.hero-quick-start,.voice-start,.wizard-back,.wizard-next,.wizard-finish),
+body.is-rtl :where(button,a.btn-namaa,.section-main-cta,.section-secondary-cta,.hero-quick-start,.voice-start,.wizard-back,.wizard-next,.wizard-finish){
+  font-family: var(--font-body) !important;
+  font-weight: 700;
+  letter-spacing: 0 !important;
+  line-height: 1.45;
+}
+@media (max-width: 768px){
+  html[dir="rtl"], body.is-rtl{ --type-ar-heading-line: 1.32; --type-ar-body-line: 1.9; }
+  html[dir="rtl"] :where(h1,h2,.hero-title,.section-title,.next-step-card h2),
+  body.is-rtl :where(h1,h2,.hero-title,.section-title,.next-step-card h2){
+    line-height: 1.34 !important;
+    word-spacing: 0.01em;
+  }
+}

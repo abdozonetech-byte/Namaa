@@ -1,0 +1,248 @@
+/* Upgrade 32 — Dashboard Project Console Multilingual Organization
+   Scope: React dashboard project console only. Creates a balanced footer-style info block across FR/AR/EN. */
+
+.nd-project-console-v32 {
+  --console-card-min: 122px;
+  gap: 12px !important;
+  align-self: start;
+}
+
+.nd-console-header-v32 {
+  grid-column: 1 / -1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  min-height: 66px;
+  padding: 14px 15px;
+  border-radius: 24px;
+  border: 1px solid rgba(255,255,255,.095);
+  background:
+    radial-gradient(circle at 88% 10%, rgba(111,233,255,.09), transparent 42%),
+    linear-gradient(145deg, rgba(255,255,255,.052), rgba(255,255,255,.018)),
+    rgba(9,13,20,.82);
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.06), 0 18px 46px rgba(0,0,0,.22);
+  overflow: hidden;
+}
+
+.nd-console-header-v32 small,
+.nd-console-card-v32 small {
+  display: block;
+  color: rgba(247,242,223,.48);
+  text-transform: uppercase;
+  letter-spacing: .13em;
+  font-size: .62rem;
+  line-height: 1.25;
+  font-weight: 900;
+}
+
+.nd-console-header-v32 p {
+  margin: 4px 0 0;
+  color: var(--nd-text);
+  font-size: .98rem;
+  line-height: 1.05;
+  font-weight: 950;
+  letter-spacing: -.025em;
+}
+
+.nd-console-header-v32 span {
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 34px;
+  padding: 8px 12px;
+  border-radius: 999px;
+  color: #071014;
+  background: linear-gradient(135deg, var(--nd-gold), #f7efad 58%, #a5f4d2);
+  font-size: .72rem;
+  font-weight: 950;
+  box-shadow: 0 14px 34px rgba(244,216,115,.14);
+  white-space: nowrap;
+}
+
+.nd-console-grid-v32 {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.nd-console-card-v32 {
+  min-height: var(--console-card-min);
+  padding: 15px;
+  border-radius: 22px;
+  border: 1px solid rgba(255,255,255,.085);
+  background:
+    radial-gradient(circle at 90% 0%, rgba(111,233,255,.065), transparent 44%),
+    linear-gradient(145deg, rgba(255,255,255,.05), rgba(255,255,255,.018)),
+    rgba(10,14,21,.83);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 10px;
+  overflow: hidden;
+  position: relative;
+  isolation: isolate;
+}
+
+.nd-console-card-v32::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: linear-gradient(135deg, rgba(244,216,115,.10), transparent 28%, rgba(111,233,255,.05));
+  opacity: .34;
+  pointer-events: none;
+  z-index: -1;
+}
+
+.nd-console-card-v32.is-wide { grid-column: 1 / -1; min-height: 118px; }
+
+.nd-console-label-row-v32 {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  min-width: 0;
+}
+
+.nd-console-card-v32 strong {
+  display: block;
+  color: var(--nd-text);
+  font-size: clamp(1rem, 1.08vw, 1.22rem);
+  line-height: 1.18;
+  font-weight: 900;
+  letter-spacing: -.025em;
+  overflow-wrap: anywhere;
+}
+
+.nd-console-card-gold strong,
+.nd-console-card-v32:first-child strong { color: var(--nd-gold); }
+.nd-console-card-cyan strong { color: var(--nd-cyan); }
+
+.nd-console-card-v32 p {
+  margin: 0;
+  color: rgba(247,242,223,.64);
+  font-size: .84rem;
+  line-height: 1.45;
+  max-width: 100%;
+}
+
+.nd-console-meter-v32 {
+  height: 8px !important;
+  margin: 2px 0 0 !important;
+  background: rgba(255,255,255,.075) !important;
+}
+
+.nd-console-avatar-v32 {
+  flex: 0 0 auto;
+  width: 36px !important;
+  height: 36px !important;
+  margin: 0 !important;
+}
+
+.nd-console-card-v32.is-founder {
+  display: grid;
+  grid-template-rows: auto auto 1fr;
+  align-content: start;
+}
+
+.nd-console-card-v32.is-founder .nd-console-label-row-v32 {
+  align-items: center;
+}
+
+.nd-console-card-v32.is-founder strong {
+  font-size: .98rem;
+  line-height: 1.3;
+}
+
+.nd-console-card-v32.is-founder p {
+  color: rgba(247,242,223,.52);
+}
+
+.nd-app[dir="rtl"] .nd-project-console-v32,
+.nd-app[dir="rtl"] .nd-console-header-v32,
+.nd-app[dir="rtl"] .nd-console-card-v32 {
+  direction: rtl;
+  text-align: right;
+}
+
+.nd-app[dir="rtl"] .nd-console-header-v32 small,
+.nd-app[dir="rtl"] .nd-console-card-v32 small,
+.nd-app[dir="rtl"] .nd-console-header-v32 p,
+.nd-app[dir="rtl"] .nd-console-card-v32 strong,
+.nd-app[dir="rtl"] .nd-console-card-v32 p,
+.nd-app[dir="rtl"] .nd-console-header-v32 span {
+  font-family: "Cairo", "IBM Plex Sans Arabic", system-ui, sans-serif !important;
+  letter-spacing: 0 !important;
+}
+
+.nd-app[dir="rtl"] .nd-console-header-v32 small,
+.nd-app[dir="rtl"] .nd-console-card-v32 small {
+  font-size: .72rem;
+  line-height: 1.55;
+  color: rgba(247,242,223,.54);
+}
+
+.nd-app[dir="rtl"] .nd-console-header-v32 p {
+  font-size: 1.02rem;
+  line-height: 1.35;
+}
+
+.nd-app[dir="rtl"] .nd-console-header-v32 {
+  flex-direction: row;
+}
+
+.nd-app[dir="rtl"] .nd-console-card-v32 strong {
+  line-height: 1.45;
+  font-weight: 800;
+  overflow-wrap: normal;
+  word-break: normal;
+}
+
+.nd-app[dir="rtl"] .nd-console-card-v32 p {
+  line-height: 1.75;
+  font-size: .88rem;
+}
+
+.nd-app[dir="rtl"] .nd-console-label-row-v32 {
+  justify-content: flex-start;
+}
+
+.nd-app[dir="rtl"] .nd-console-meter-v32 i {
+  margin-inline-start: auto;
+}
+
+@media (max-width: 1180px) {
+  .nd-project-console-v32 { position: static !important; }
+  .nd-console-grid-v32 { grid-template-columns: repeat(3, minmax(0,1fr)); }
+  .nd-console-card-v32.is-wide { grid-column: span 2; }
+  .nd-console-card-v32 { min-height: 112px; }
+}
+
+@media (max-width: 760px) {
+  .nd-project-console-v32 {
+    display: flex !important;
+    gap: 10px !important;
+    overflow-x: auto !important;
+    padding: 2px 0 8px !important;
+    scroll-snap-type: x proximity !important;
+    scrollbar-width: none !important;
+  }
+  .nd-project-console-v32::-webkit-scrollbar { display: none; }
+  .nd-console-header-v32,
+  .nd-console-grid-v32,
+  .nd-console-card-v32,
+  .nd-console-card-v32.is-wide {
+    flex: 0 0 min(312px, 86vw) !important;
+    grid-column: auto !important;
+    scroll-snap-align: start;
+  }
+  .nd-console-grid-v32 {
+    display: flex;
+    gap: 10px;
+  }
+  .nd-console-card-v32 { min-height: 116px; padding: 14px; }
+  .nd-console-header-v32 { min-height: 116px; align-items: flex-start; flex-direction: column; }
+  .nd-console-header-v32 span { min-height: 30px; }
+}

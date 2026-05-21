@@ -1,0 +1,223 @@
+/*
+  Upgrade 21 — Landing Hero Full Composition Fix
+  Goal: remove first-section empty space, restore a full premium hero scene, and keep the navbar/hero stable.
+*/
+:root{
+  --namaa-hero-shell: 1380px;
+}
+
+body.landing-page .site-header.compact-site-header > .container,
+body.landing-page .hero-container,
+body.landing-page .hero .container{
+  width: min(var(--namaa-hero-shell), calc(100% - clamp(34px, 5vw, 88px))) !important;
+  max-width: var(--namaa-hero-shell) !important;
+}
+
+/* Full hero composition: content and avatar use the whole first screen. */
+body.landing-page .hero.compact-hero{
+  min-height: max(720px, calc(100svh - var(--namaa-header-h))) !important;
+  padding-block: clamp(54px, 6.4vw, 92px) clamp(66px, 7vw, 104px) !important;
+  isolation: isolate !important;
+}
+
+body.landing-page .hero-grid.compact-hero-grid{
+  grid-template-columns: minmax(540px, 1.12fr) minmax(420px, .88fr) !important;
+  gap: clamp(32px, 4.2vw, 68px) !important;
+  width: 100% !important;
+  min-height: min(650px, calc(100svh - 150px)) !important;
+  align-items: center !important;
+}
+
+body.landing-page .hero-content{
+  width: 100% !important;
+  max-width: 760px !important;
+}
+
+/* The title should read as a premium two-line idea, not one word per line. */
+body.landing-page .compact-hero-title,
+body.landing-page .hero-title.compact-hero-title{
+  max-width: 770px !important;
+  font-size: clamp(56px, 5.45vw, 86px) !important;
+  line-height: .94 !important;
+  letter-spacing: -.055em !important;
+  text-wrap: balance !important;
+  word-break: normal !important;
+  overflow-wrap: normal !important;
+}
+
+body.landing-page .compact-hero-title > span{
+  display: block !important;
+  max-width: 100% !important;
+}
+
+body.landing-page .compact-hero-title .hero-highlight{
+  display: inline !important;
+  white-space: nowrap !important;
+}
+
+body.landing-page .compact-hero-subtitle{
+  max-width: 620px !important;
+  font-size: clamp(15px, 1vw, 17px) !important;
+  line-height: 1.72 !important;
+}
+
+body.landing-page .hero-idea-form{
+  max-width: 610px !important;
+}
+
+body.landing-page .hero-input-wrap{
+  min-height: 62px !important;
+  border-radius: 999px !important;
+  box-shadow: 0 20px 80px rgba(0,0,0,.32), inset 0 1px 0 rgba(255,255,255,.08) !important;
+}
+
+body.landing-page .hero-visual.compact-hero-visual{
+  min-height: 560px !important;
+  width: 100% !important;
+  align-self: stretch !important;
+}
+
+body.landing-page .compact-avatar-frame{
+  width: min(560px, 100%) !important;
+  min-height: 470px !important;
+  display: grid !important;
+  place-items: center !important;
+}
+
+body.landing-page .compact-avatar-frame .hero-image{
+  width: min(455px, 88%) !important;
+  transform: translateY(10px) !important;
+}
+
+body.landing-page .hero-service-orbit .service-chip{
+  transform: translateZ(0) !important;
+}
+
+body.landing-page .service-chip-1{top: 6% !important;left: 52% !important;}
+body.landing-page .service-chip-2{top: 27% !important;right: -8px !important;}
+body.landing-page .service-chip-3{bottom: 21% !important;right: -10px !important;}
+body.landing-page .service-chip-4{bottom: 18% !important;left: -12px !important;}
+body.landing-page .service-chip-5{top: 33% !important;left: -14px !important;}
+
+/* Make navbar readable enough without becoming heavy. */
+body.landing-page .namaa-premium-nav.compact-nav{
+  grid-template-columns: auto minmax(0, 1fr) auto !important;
+  gap: clamp(16px, 2vw, 28px) !important;
+}
+body.landing-page .compact-nav-links .nav-link{
+  font-size: 12.8px !important;
+  padding-inline: 14px !important;
+}
+body.landing-page .compact-nav-cta{
+  min-width: 162px !important;
+}
+
+/* RTL Arabic hero: strong but not compressed. */
+html[dir="rtl"] body.landing-page .hero-grid.compact-hero-grid,
+body.is-rtl.landing-page .hero-grid.compact-hero-grid{
+  grid-template-columns: minmax(420px, .88fr) minmax(540px, 1.12fr) !important;
+}
+html[dir="rtl"] body.landing-page .compact-hero-title,
+body.is-rtl.landing-page .compact-hero-title{
+  max-width: 760px !important;
+  font-size: clamp(52px, 5.25vw, 82px) !important;
+  line-height: 1.16 !important;
+  letter-spacing: 0 !important;
+  word-spacing: .02em !important;
+}
+html[dir="rtl"] body.landing-page .compact-hero-subtitle,
+body.is-rtl.landing-page .compact-hero-subtitle{
+  max-width: 610px !important;
+  line-height: 1.95 !important;
+}
+
+/* Tablet: stack cleanly instead of leaving empty hero space. */
+@media (max-width: 1120px){
+  body.landing-page .hero-grid.compact-hero-grid,
+  html[dir="rtl"] body.landing-page .hero-grid.compact-hero-grid,
+  body.is-rtl.landing-page .hero-grid.compact-hero-grid{
+    grid-template-columns: minmax(0, 1fr) !important;
+    gap: 34px !important;
+    min-height: auto !important;
+    text-align: center !important;
+  }
+  body.landing-page .hero-content,
+  html[dir="rtl"] body.landing-page .hero-content,
+  body.is-rtl.landing-page .hero-content{
+    max-width: 820px !important;
+    margin-inline: auto !important;
+    text-align: center !important;
+  }
+  body.landing-page .compact-hero-title,
+  html[dir="rtl"] body.landing-page .compact-hero-title,
+  body.is-rtl.landing-page .compact-hero-title{
+    max-width: 790px !important;
+    margin-inline: auto !important;
+    text-align: center !important;
+  }
+  body.landing-page .compact-hero-subtitle,
+  html[dir="rtl"] body.landing-page .compact-hero-subtitle,
+  body.is-rtl.landing-page .compact-hero-subtitle{
+    margin-inline: auto !important;
+    text-align: center !important;
+  }
+  body.landing-page .hero-idea-form{margin-inline:auto !important;}
+  body.landing-page .hero-actions-row{justify-content:center!important;}
+  body.landing-page .hero-visual.compact-hero-visual{min-height:420px!important;}
+  body.landing-page .compact-avatar-frame{min-height:380px!important;}
+  body.landing-page .compact-avatar-frame .hero-image{width:min(360px, 82%)!important;}
+}
+
+/* Mobile: compact full hero, no empty side space, no cropped avatar chips. */
+@media (max-width: 767px){
+  body.landing-page .hero.compact-hero{
+    min-height: auto !important;
+    padding-top: 32px !important;
+    padding-bottom: 50px !important;
+  }
+  body.landing-page .hero-container,
+  body.landing-page .hero .container{
+    width: min(100% - 26px, 520px) !important;
+  }
+  body.landing-page .hero-content{
+    max-width: 100% !important;
+  }
+  body.landing-page .compact-hero-title,
+  html[dir="rtl"] body.landing-page .compact-hero-title,
+  body.is-rtl.landing-page .compact-hero-title{
+    font-size: clamp(42px, 11.5vw, 58px) !important;
+    line-height: 1.02 !important;
+    max-width: 13.6ch !important;
+    letter-spacing: -.045em !important;
+    margin-inline: auto !important;
+  }
+  html[dir="rtl"] body.landing-page .compact-hero-title,
+  body.is-rtl.landing-page .compact-hero-title{
+    line-height: 1.22 !important;
+    letter-spacing: 0 !important;
+    max-width: 12.7ch !important;
+  }
+  body.landing-page .compact-hero-subtitle{
+    font-size: 14.5px !important;
+    max-width: 36ch !important;
+    line-height: 1.75 !important;
+  }
+  body.landing-page .hero-input-wrap{
+    border-radius: 24px !important;
+    grid-template-columns: 1fr !important;
+    padding: 10px !important;
+  }
+  body.landing-page .hero-idea-submit{width:100%!important;}
+  body.landing-page .hero-visual.compact-hero-visual{
+    min-height: 295px !important;
+    margin-top: 4px !important;
+  }
+  body.landing-page .compact-avatar-frame{
+    min-height: 280px !important;
+    width: min(345px, 100%) !important;
+    border-radius: 28px !important;
+  }
+  body.landing-page .compact-avatar-frame .hero-image{width:min(255px,78%)!important;}
+  body.landing-page .hero-service-orbit{display:none!important;}
+  body.landing-page .hero-avatar-anchor{bottom: 18px !important;}
+}

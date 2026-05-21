@@ -1,0 +1,277 @@
+/* Upgrade 24 — Mobile Navbar & Menu Fix
+   Scope: landing mobile navigation only. Keeps desktop navbar untouched. */
+@media (max-width: 991px){
+  html{scroll-padding-top:82px;}
+  body.landing-page .site-header.compact-site-header{
+    position:sticky!important;
+    top:0!important;
+    z-index:1200!important;
+    padding:0!important;
+    background:rgba(5,7,10,.84)!important;
+    border-bottom:1px solid rgba(245,217,138,.10)!important;
+    box-shadow:0 14px 44px rgba(0,0,0,.24)!important;
+    backdrop-filter:blur(18px) saturate(140%)!important;
+    -webkit-backdrop-filter:blur(18px) saturate(140%)!important;
+  }
+  body.landing-page .site-header.compact-site-header::before,
+  body.landing-page .site-header.compact-site-header::after{display:none!important;content:none!important;}
+  body.landing-page .site-header.compact-site-header > .container{
+    width:100%!important;
+    max-width:100%!important;
+    padding-inline:max(16px, env(safe-area-inset-left))!important;
+  }
+  body.landing-page .namaa-premium-nav.compact-nav{
+    min-height:66px!important;
+    width:100%!important;
+    display:grid!important;
+    grid-template-columns:auto 1fr auto!important;
+    align-items:center!important;
+    gap:12px!important;
+    padding:10px 0!important;
+    border:0!important;
+    border-radius:0!important;
+    background:transparent!important;
+    box-shadow:none!important;
+    overflow:visible!important;
+  }
+  html[dir="rtl"] body.landing-page .namaa-premium-nav.compact-nav{grid-template-columns:auto 1fr auto!important;}
+  body.landing-page .namaa-brand,
+  body.landing-page .namaa-premium-nav .namaa-brand{
+    grid-column:1!important;
+    justify-self:start!important;
+    display:flex!important;
+    align-items:center!important;
+    min-width:0!important;
+    max-width:none!important;
+  }
+  html[dir="rtl"] body.landing-page .namaa-brand,
+  html[dir="rtl"] body.landing-page .namaa-premium-nav .namaa-brand{grid-column:3!important;justify-self:end!important;}
+  body.landing-page .namaa-logo-img,
+  body.landing-page .namaa-premium-nav .namaa-logo-img{
+    width:clamp(104px, 30vw, 132px)!important;
+    max-width:132px!important;
+    height:42px!important;
+    object-fit:contain!important;
+    object-position:left center!important;
+  }
+  html[dir="rtl"] body.landing-page .namaa-logo-img,
+  html[dir="rtl"] body.landing-page .namaa-premium-nav .namaa-logo-img{object-position:right center!important;}
+  body.landing-page .nav-toggle{
+    grid-column:3!important;
+    justify-self:end!important;
+    position:relative!important;
+    z-index:1302!important;
+    display:inline-grid!important;
+    place-items:center!important;
+    width:46px!important;
+    height:46px!important;
+    padding:0!important;
+    border-radius:17px!important;
+    border:1px solid rgba(245,217,138,.20)!important;
+    background:linear-gradient(180deg,rgba(255,255,255,.08),rgba(255,255,255,.035))!important;
+    box-shadow:0 16px 44px rgba(0,0,0,.26), inset 0 1px 0 rgba(255,255,255,.08)!important;
+    transition:transform .22s cubic-bezier(.2,.75,.25,1), border-color .22s ease, background .22s ease, box-shadow .22s ease!important;
+  }
+  html[dir="rtl"] body.landing-page .nav-toggle{grid-column:1!important;justify-self:start!important;}
+  body.landing-page .nav-toggle:hover,
+  body.landing-page.nav-open .nav-toggle,
+  body.nav-open.landing-page .nav-toggle{
+    transform:translateY(-1px)!important;
+    border-color:rgba(245,217,138,.42)!important;
+    background:linear-gradient(180deg,rgba(245,217,138,.14),rgba(255,255,255,.045))!important;
+    box-shadow:0 18px 50px rgba(0,0,0,.32), 0 0 0 4px rgba(245,217,138,.06)!important;
+  }
+  body.landing-page .nav-toggle span{
+    position:absolute!important;
+    left:50%!important;
+    top:50%!important;
+    width:18px!important;
+    height:2px!important;
+    border-radius:999px!important;
+    background:linear-gradient(90deg,#f5d98a,#8af5e1)!important;
+    transform:translate(-50%,-50%)!important;
+    transition:transform .24s cubic-bezier(.2,.75,.25,1), opacity .18s ease!important;
+  }
+  body.landing-page .nav-toggle span:nth-child(1){transform:translate(-50%,calc(-50% - 6px))!important;}
+  body.landing-page .nav-toggle span:nth-child(2){transform:translate(-50%,-50%)!important;}
+  body.landing-page .nav-toggle span:nth-child(3){transform:translate(-50%,calc(-50% + 6px))!important;}
+  body.nav-open.landing-page .nav-toggle span:nth-child(1){transform:translate(-50%,-50%) rotate(45deg)!important;}
+  body.nav-open.landing-page .nav-toggle span:nth-child(2){opacity:0!important;}
+  body.nav-open.landing-page .nav-toggle span:nth-child(3){transform:translate(-50%,-50%) rotate(-45deg)!important;}
+
+  body.landing-page .nav-menu{
+    position:fixed!important;
+    z-index:1300!important;
+    top:calc(66px + env(safe-area-inset-top))!important;
+    left:max(14px, env(safe-area-inset-left))!important;
+    right:max(14px, env(safe-area-inset-right))!important;
+    width:auto!important;
+    display:grid!important;
+    grid-template-columns:1fr!important;
+    gap:14px!important;
+    padding:14px!important;
+    max-height:calc(100dvh - 86px - env(safe-area-inset-bottom))!important;
+    overflow:auto!important;
+    -webkit-overflow-scrolling:touch!important;
+    border-radius:26px!important;
+    border:1px solid rgba(245,217,138,.18)!important;
+    background:
+      radial-gradient(circle at 12% 0%,rgba(138,245,225,.10),transparent 36%),
+      radial-gradient(circle at 88% 10%,rgba(245,217,138,.12),transparent 38%),
+      linear-gradient(180deg,rgba(13,16,19,.985),rgba(5,7,10,.975))!important;
+    box-shadow:0 28px 90px rgba(0,0,0,.55), inset 0 1px 0 rgba(255,255,255,.065)!important;
+    backdrop-filter:blur(22px) saturate(140%)!important;
+    -webkit-backdrop-filter:blur(22px) saturate(140%)!important;
+    opacity:0!important;
+    visibility:hidden!important;
+    pointer-events:none!important;
+    transform:translateY(-10px) scale(.975)!important;
+    transform-origin:top center!important;
+    transition:opacity .22s ease, visibility .22s ease, transform .26s cubic-bezier(.2,.75,.25,1)!important;
+  }
+  body.nav-open.landing-page .nav-menu{
+    opacity:1!important;
+    visibility:visible!important;
+    pointer-events:auto!important;
+    transform:translateY(0) scale(1)!important;
+  }
+  body.nav-open.landing-page{overflow:hidden!important;touch-action:none;}
+  body.landing-page::after{
+    content:"";
+    position:fixed;
+    inset:0;
+    z-index:1198;
+    background:rgba(0,0,0,.36);
+    backdrop-filter:blur(6px);
+    -webkit-backdrop-filter:blur(6px);
+    opacity:0;
+    pointer-events:none;
+    transition:opacity .2s ease;
+  }
+  body.nav-open.landing-page::after{opacity:1;pointer-events:auto;}
+  body.landing-page .nav-links.compact-nav-links,
+  body.landing-page .nav-links{
+    width:100%!important;
+    display:grid!important;
+    grid-template-columns:1fr!important;
+    gap:8px!important;
+    margin:0!important;
+    padding:0!important;
+    border:0!important;
+    background:transparent!important;
+    box-shadow:none!important;
+    list-style:none!important;
+  }
+  body.landing-page .nav-links.compact-nav-links li{margin:0!important;padding:0!important;}
+  body.landing-page .nav-links.compact-nav-links .nav-link,
+  body.landing-page .nav-links .nav-link{
+    width:100%!important;
+    min-height:48px!important;
+    display:flex!important;
+    align-items:center!important;
+    justify-content:space-between!important;
+    padding:0 15px!important;
+    border-radius:18px!important;
+    border:1px solid rgba(255,255,255,.075)!important;
+    background:rgba(255,255,255,.042)!important;
+    color:rgba(255,255,255,.84)!important;
+    font-size:14px!important;
+    font-weight:850!important;
+    letter-spacing:.005em!important;
+    line-height:1.2!important;
+    box-shadow:inset 0 1px 0 rgba(255,255,255,.045)!important;
+    transform:none!important;
+    transition:background .2s ease, border-color .2s ease, color .2s ease, transform .2s ease!important;
+  }
+  html[dir="rtl"] body.landing-page .nav-links.compact-nav-links .nav-link,
+  html[dir="rtl"] body.landing-page .nav-links .nav-link{text-align:right!important;}
+  body.landing-page .nav-links.compact-nav-links .nav-link::before,
+  body.landing-page .nav-links.compact-nav-links .nav-link::after{display:none!important;content:none!important;}
+  body.landing-page .nav-links.compact-nav-links .nav-link:hover,
+  body.landing-page .nav-links.compact-nav-links .nav-link.active,
+  body.landing-page .nav-links .nav-link:hover,
+  body.landing-page .nav-links .nav-link.active{
+    color:#fff!important;
+    border-color:rgba(245,217,138,.24)!important;
+    background:linear-gradient(135deg,rgba(245,217,138,.13),rgba(138,245,225,.055))!important;
+    transform:translateY(-1px)!important;
+  }
+  body.landing-page .nav-links.compact-nav-links .nav-link::marker{display:none;}
+  body.landing-page .nav-actions{
+    width:100%!important;
+    display:grid!important;
+    grid-template-columns:1fr!important;
+    gap:10px!important;
+    margin:0!important;
+  }
+  body.landing-page .language-switcher{width:100%!important;position:relative!important;}
+  body.landing-page .language-current,
+  body.landing-page .btn-start-project.compact-nav-cta{
+    width:100%!important;
+    min-height:48px!important;
+    display:flex!important;
+    align-items:center!important;
+    justify-content:center!important;
+    gap:9px!important;
+    border-radius:18px!important;
+    font-size:14px!important;
+    font-weight:900!important;
+    line-height:1!important;
+  }
+  body.landing-page .language-current{
+    border:1px solid rgba(255,255,255,.09)!important;
+    background:rgba(255,255,255,.045)!important;
+    color:rgba(255,255,255,.88)!important;
+  }
+  body.landing-page .language-menu{
+    position:static!important;
+    width:100%!important;
+    min-width:0!important;
+    margin-top:8px!important;
+    padding:8px!important;
+    border-radius:18px!important;
+    border:1px solid rgba(245,217,138,.12)!important;
+    background:rgba(0,0,0,.24)!important;
+    box-shadow:none!important;
+    opacity:0!important;
+    visibility:hidden!important;
+    max-height:0!important;
+    overflow:hidden!important;
+    transform:none!important;
+    pointer-events:none!important;
+    transition:max-height .22s ease, opacity .2s ease, visibility .2s ease!important;
+  }
+  body.landing-page .language-switcher.is-open .language-menu{
+    opacity:1!important;
+    visibility:visible!important;
+    max-height:180px!important;
+    pointer-events:auto!important;
+  }
+  body.landing-page .language-option{
+    min-height:42px!important;
+    border-radius:14px!important;
+    padding:8px 10px!important;
+    text-align:start!important;
+  }
+  body.landing-page .btn-start-project.compact-nav-cta{
+    color:#13120c!important;
+    background:linear-gradient(135deg,#f9df7a,#e7c75f 55%,#8af5c4)!important;
+    box-shadow:0 12px 34px rgba(245,217,138,.22)!important;
+  }
+}
+@media (max-width: 420px){
+  body.landing-page .site-header.compact-site-header > .container{padding-inline:12px!important;}
+  body.landing-page .namaa-premium-nav.compact-nav{min-height:62px!important;gap:8px!important;}
+  body.landing-page .namaa-logo-img,
+  body.landing-page .namaa-premium-nav .namaa-logo-img{width:100px!important;height:38px!important;}
+  body.landing-page .nav-toggle{width:43px!important;height:43px!important;border-radius:16px!important;}
+  body.landing-page .nav-menu{top:64px!important;left:10px!important;right:10px!important;border-radius:22px!important;padding:12px!important;}
+}
+@media (prefers-reduced-motion: reduce){
+  body.landing-page .nav-menu,
+  body.landing-page .nav-toggle,
+  body.landing-page .nav-toggle span,
+  body.landing-page::after,
+  body.landing-page .nav-link,
+  body.landing-page .language-menu{transition:none!important;}
+}

@@ -1,0 +1,3182 @@
+{
+  "version": "3.2.0",
+  "name": {
+    "ar": "مفهوم المشروع",
+    "fr": "Concept du projet",
+    "en": "Project Concept"
+  },
+  "purpose": "Transform a raw idea into a concise, source-aware, Morocco-ready business concept before brand, website, and marketing execution.",
+  "agentRole": {
+    "ar": "وكيل المرحلة الأولى ينظم الفكرة، يربطها بالسوق المغربي، ويعطي إشارات عملية بدون وعود أو أرقام غير متحققة.",
+    "fr": "L’agent de l’étape 01 structure l’idée, la relie au marché marocain et fournit des signaux pratiques sans promesses ni chiffres non vérifiés.",
+    "en": "Stage 01 agent structures the idea, connects it to Moroccan context, and gives practical signals without unverified promises or numbers."
+  },
+  "sourcePolicy": {
+    "mustMapToSourceIds": [
+      "support programs",
+      "funding",
+      "eligibility",
+      "legal/trademark",
+      "official statistics",
+      "regional investment procedures"
+    ],
+    "neverDo": [
+      "invent amounts",
+      "invent deadlines",
+      "promise eligibility",
+      "present support as guaranteed",
+      "show stale program details as current"
+    ],
+    "clientDisplayRule": "Show short reference names only. Keep exact legal, funding, deadline, and eligibility details behind a live verification step."
+  },
+  "knowledgeCards": [
+    {
+      "id": "concept_core_offer",
+      "priority": 100,
+      "matchKeywords": [
+        "project",
+        "idea",
+        "clinic",
+        "doctor",
+        "beauty",
+        "cleaning",
+        "agency",
+        "restaurant",
+        "ecommerce",
+        "real estate",
+        "training",
+        "startup",
+        "service"
+      ],
+      "title": {
+        "ar": "وضوح الفكرة",
+        "fr": "Clarté du concept",
+        "en": "Concept clarity"
+      },
+      "status": {
+        "ar": "أولوية أولى",
+        "fr": "Priorité 01",
+        "en": "Priority 01"
+      },
+      "insight": {
+        "ar": "حوّل الفكرة إلى عرض واحد مفهوم: لمن؟ أي مشكلة؟ ولماذا الآن؟",
+        "fr": "Transformer l’idée en une offre claire : pour qui, quel problème, pourquoi maintenant ?",
+        "en": "Turn the idea into one clear offer: for whom, which problem, and why now?"
+      },
+      "points": {
+        "ar": [
+          "عرض واحد واضح",
+          "جمهور أولي محدد",
+          "وعد سهل الشرح"
+        ],
+        "fr": [
+          "Une offre principale",
+          "Une audience initiale",
+          "Une promesse simple"
+        ],
+        "en": [
+          "One core offer",
+          "One first audience",
+          "A simple promise"
+        ]
+      },
+      "sourceIds": [],
+      "useWhen": "Always use as the first Stage 01 card."
+    },
+    {
+      "id": "audience_first_segment",
+      "priority": 90,
+      "matchKeywords": [
+        "client",
+        "customer",
+        "audience",
+        "lead",
+        "whatsapp",
+        "instagram",
+        "facebook",
+        "local",
+        "b2b",
+        "b2c"
+      ],
+      "title": {
+        "ar": "الجمهور الأول",
+        "fr": "Première audience",
+        "en": "First audience"
+      },
+      "status": {
+        "ar": "قابل للاختبار",
+        "fr": "Testable",
+        "en": "Testable"
+      },
+      "insight": {
+        "ar": "ابدأ بشريحة صغيرة تشعر بالمشكل وتستطيع التواصل بسرعة، ثم وسّع بعد ظهور الإشارات.",
+        "fr": "Commencer par un segment qui ressent le problème et peut contacter rapidement, puis élargir après les premiers signaux.",
+        "en": "Start with a small segment that feels the problem and can contact quickly, then expand after early signals."
+      },
+      "points": {
+        "ar": [
+          "شريحة واحدة أولاً",
+          "رسالة قصيرة",
+          "مسار تواصل واضح"
+        ],
+        "fr": [
+          "Un segment d’abord",
+          "Message court",
+          "Chemin de contact clair"
+        ],
+        "en": [
+          "One segment first",
+          "Short message",
+          "Clear contact path"
+        ]
+      },
+      "sourceIds": [],
+      "useWhen": "Use when the brief lacks clear target audience or conversion path."
+    },
+    {
+      "id": "morocco_market_signal",
+      "priority": 80,
+      "matchKeywords": [
+        "morocco",
+        "maroc",
+        "casablanca",
+        "rabat",
+        "marrakech",
+        "tanger",
+        "fes",
+        "agadir",
+        "digital",
+        "online",
+        "market"
+      ],
+      "title": {
+        "ar": "إشارة السوق المغربي",
+        "fr": "Signal marché Maroc",
+        "en": "Morocco market signal"
+      },
+      "status": {
+        "ar": "يحتاج تحقق",
+        "fr": "À vérifier",
+        "en": "Verify"
+      },
+      "insight": {
+        "ar": "السوق المغربي يعطي قيمة كبيرة للثقة، الوضوح، وسهولة التواصل قبل الشراء أو طلب الخدمة.",
+        "fr": "Le marché marocain valorise la confiance, la clarté et la facilité de contact avant l’achat ou la demande de service.",
+        "en": "The Moroccan market strongly values trust, clarity, and easy contact before buying or requesting a service."
+      },
+      "points": {
+        "ar": [
+          "إثبات الثقة",
+          "CTA واضح",
+          "محتوى محلي"
+        ],
+        "fr": [
+          "Preuve de confiance",
+          "CTA clair",
+          "Contenu local"
+        ],
+        "en": [
+          "Trust proof",
+          "Clear CTA",
+          "Local content"
+        ]
+      },
+      "sourceIds": [
+        "hcp_statistics",
+        "datareportal_morocco"
+      ],
+      "useWhen": "Use for most Morocco-facing projects as a broad market behavior principle; avoid exact numbers unless refreshed."
+    },
+    {
+      "id": "support_opportunity",
+      "priority": 70,
+      "matchKeywords": [
+        "startup",
+        "sme",
+        "pme",
+        "tpme",
+        "entrepreneur",
+        "business",
+        "innovation",
+        "industry",
+        "growth",
+        "company",
+        "support",
+        "funding"
+      ],
+      "title": {
+        "ar": "فرصة المواكبة",
+        "fr": "Opportunité d’accompagnement",
+        "en": "Support opportunity"
+      },
+      "status": {
+        "ar": "ممكنة حسب الملف",
+        "fr": "Possible selon profil",
+        "en": "Profile-dependent"
+      },
+      "insight": {
+        "ar": "بعض المشاريع قد تكون قريبة من برامج مواكبة أو دعم، لكن الأهلية والتفاصيل يجب التحقق منها مباشرة من المصدر.",
+        "fr": "Certains projets peuvent être proches de programmes d’accompagnement, mais l’éligibilité et les détails doivent être vérifiés à la source.",
+        "en": "Some projects may fit support or accompaniment programs, but eligibility and details must be verified at the source."
+      },
+      "points": {
+        "ar": [
+          "لا وعود بالأهلية",
+          "تحقق مباشر",
+          "ربط حسب المرحلة"
+        ],
+        "fr": [
+          "Pas de promesse",
+          "Vérification directe",
+          "Selon maturité"
+        ],
+        "en": [
+          "No eligibility promise",
+          "Live verification",
+          "Depends on maturity"
+        ]
+      },
+      "sourceIds": [
+        "maroc_pme_pacte_tpme",
+        "tamwilcom_support",
+        "forsa_program",
+        "industry_innovation_fund"
+      ],
+      "useWhen": "Use when the project may be entrepreneurial, SME, innovative, industrial, or growth-oriented."
+    },
+    {
+      "id": "regional_investment_path",
+      "priority": 65,
+      "matchKeywords": [
+        "city",
+        "region",
+        "casablanca",
+        "rabat",
+        "marrakech",
+        "tanger",
+        "investment",
+        "local",
+        "administrative",
+        "license",
+        "procedure"
+      ],
+      "title": {
+        "ar": "المسار المحلي",
+        "fr": "Parcours local",
+        "en": "Local pathway"
+      },
+      "status": {
+        "ar": "يتبع المدينة",
+        "fr": "Selon région",
+        "en": "Region-based"
+      },
+      "insight": {
+        "ar": "المدينة ونوع النشاط يغيران المسار الإداري، لذلك يجب ربط الفكرة بـ CRI أو بوابة استثمار مناسبة.",
+        "fr": "La ville et l’activité peuvent changer le parcours administratif ; l’idée doit être reliée au CRI ou portail adapté.",
+        "en": "City and activity can change the administrative path, so the concept should be connected to the relevant CRI or investment portal."
+      },
+      "points": {
+        "ar": [
+          "تحديد المدينة",
+          "نوع النشاط",
+          "تحقق من الإجراءات"
+        ],
+        "fr": [
+          "Ville ciblée",
+          "Type d’activité",
+          "Vérifier procédures"
+        ],
+        "en": [
+          "Target city",
+          "Activity type",
+          "Check procedures"
+        ]
+      },
+      "sourceIds": [
+        "cri_invest_platform",
+        "casainvest_kit_accompagnement",
+        "amdie_investment_charter"
+      ],
+      "useWhen": "Use when city, regional launch, licensing, or investment orientation matters."
+    },
+    {
+      "id": "legal_brand_readiness",
+      "priority": 55,
+      "matchKeywords": [
+        "brand",
+        "name",
+        "logo",
+        "trademark",
+        "company",
+        "legal",
+        "registre",
+        "domain",
+        "website"
+      ],
+      "title": {
+        "ar": "جاهزية الاسم والثقة",
+        "fr": "Nom & crédibilité",
+        "en": "Name & credibility"
+      },
+      "status": {
+        "ar": "تحقق مبكر",
+        "fr": "Vérifier tôt",
+        "en": "Check early"
+      },
+      "insight": {
+        "ar": "قبل الهوية والإطلاق، تحقق من توفر الاسم والملكية الصناعية والمسار القانوني المناسب.",
+        "fr": "Avant l’identité et le lancement, vérifier le nom, la propriété industrielle et le cadre adapté.",
+        "en": "Before identity and launch, check the name, industrial property path, and proper legal setup."
+      },
+      "points": {
+        "ar": [
+          "اسم واضح",
+          "تحقق OMPIC",
+          "دومين مناسب"
+        ],
+        "fr": [
+          "Nom clair",
+          "Vérif. OMPIC",
+          "Domaine adapté"
+        ],
+        "en": [
+          "Clear name",
+          "OMPIC check",
+          "Suitable domain"
+        ]
+      },
+      "sourceIds": [
+        "ompic_brand_company"
+      ],
+      "useWhen": "Use when the project name, brand, logo, company creation, or domain will matter soon."
+    },
+    {
+      "id": "digital_readiness",
+      "priority": 50,
+      "matchKeywords": [
+        "instagram",
+        "facebook",
+        "tiktok",
+        "google",
+        "website",
+        "seo",
+        "ads",
+        "whatsapp",
+        "lead",
+        "online",
+        "digital"
+      ],
+      "title": {
+        "ar": "جاهزية الحضور الرقمي",
+        "fr": "Préparation digitale",
+        "en": "Digital readiness"
+      },
+      "status": {
+        "ar": "أساسي للإطلاق",
+        "fr": "Essentiel au lancement",
+        "en": "Launch essential"
+      },
+      "insight": {
+        "ar": "لا تبدأ الإعلانات قبل وضوح الصفحة، الواتساب أو النموذج، وإشارات الثقة الأساسية.",
+        "fr": "Ne pas lancer les ads avant de clarifier la page, WhatsApp/formulaire et les preuves de confiance.",
+        "en": "Do not start ads before clarifying the page, WhatsApp/form, and basic trust signals."
+      },
+      "points": {
+        "ar": [
+          "مسار تحويل واحد",
+          "قياس أولي",
+          "إثبات الثقة"
+        ],
+        "fr": [
+          "Un chemin conversion",
+          "Mesure initiale",
+          "Preuve confiance"
+        ],
+        "en": [
+          "One conversion path",
+          "Initial tracking",
+          "Trust proof"
+        ]
+      },
+      "sourceIds": [
+        "datareportal_morocco"
+      ],
+      "useWhen": "Use when the brief mentions acquisition, digital channels, social media, Google, or website."
+    },
+    {
+      "id": "risk_control",
+      "priority": 40,
+      "matchKeywords": [
+        "risk",
+        "challenge",
+        "problem",
+        "competition",
+        "competitor",
+        "budget",
+        "launch",
+        "test"
+      ],
+      "title": {
+        "ar": "نقطة الخطر",
+        "fr": "Point de risque",
+        "en": "Risk point"
+      },
+      "status": {
+        "ar": "تحكم مبكر",
+        "fr": "Contrôle tôt",
+        "en": "Control early"
+      },
+      "insight": {
+        "ar": "أكبر خطر هو إطلاق مشروع برسالة عامة، بدون إثبات، وبدون مسار تحويل واحد.",
+        "fr": "Le plus grand risque est de lancer avec un message générique, sans preuve et sans chemin de conversion unique.",
+        "en": "The biggest risk is launching with a generic message, no proof, and no single conversion path."
+      },
+      "points": {
+        "ar": [
+          "لا تعميم",
+          "لا وعود زائدة",
+          "اختبار صغير"
+        ],
+        "fr": [
+          "Pas de générique",
+          "Pas de promesse excessive",
+          "Petit test"
+        ],
+        "en": [
+          "Avoid generic launch",
+          "No overpromising",
+          "Small test"
+        ]
+      },
+      "sourceIds": [],
+      "useWhen": "Use as a final risk card when no stronger specialized card is selected."
+    }
+  ],
+  "categoryProfiles": {
+    "medical_beauty": {
+      "keywords": [
+        "doctor",
+        "clinic",
+        "medical",
+        "beauty",
+        "esthetic",
+        "aesthetic",
+        "dermatology",
+        "dentist",
+        "laser",
+        "طبيب",
+        "عيادة",
+        "تجميل",
+        "طبي"
+      ],
+      "mainSignals": [
+        "trust proof",
+        "before/after with compliance",
+        "consultation path",
+        "local reputation"
+      ],
+      "recommendedCards": [
+        "concept_core_offer",
+        "audience_first_segment",
+        "morocco_market_signal",
+        "digital_readiness"
+      ],
+      "sourceIds": [
+        "ompic_brand_company",
+        "datareportal_morocco"
+      ]
+    },
+    "cleaning_service": {
+      "keywords": [
+        "cleaning",
+        "ménage",
+        "menage",
+        "femme de menage",
+        "housekeeping",
+        "nettoyage",
+        "تنظيف",
+        "نظافة"
+      ],
+      "mainSignals": [
+        "trust",
+        "price clarity",
+        "WhatsApp conversion",
+        "reviews"
+      ],
+      "recommendedCards": [
+        "concept_core_offer",
+        "audience_first_segment",
+        "digital_readiness",
+        "risk_control"
+      ],
+      "sourceIds": [
+        "datareportal_morocco"
+      ]
+    },
+    "real_estate": {
+      "keywords": [
+        "real estate",
+        "immobilier",
+        "property",
+        "promoteur",
+        "apartment",
+        "villa",
+        "عقار",
+        "سكن"
+      ],
+      "mainSignals": [
+        "trust",
+        "location",
+        "proof assets",
+        "lead quality"
+      ],
+      "recommendedCards": [
+        "concept_core_offer",
+        "regional_investment_path",
+        "digital_readiness",
+        "risk_control"
+      ],
+      "sourceIds": [
+        "cri_invest_platform",
+        "amdie_investment_charter"
+      ]
+    },
+    "restaurant_food": {
+      "keywords": [
+        "restaurant",
+        "cafe",
+        "food",
+        "snack",
+        "bakery",
+        "catering",
+        "مطعم",
+        "مقهى",
+        "أكل"
+      ],
+      "mainSignals": [
+        "local demand",
+        "visual proof",
+        "reviews",
+        "delivery/contact path"
+      ],
+      "recommendedCards": [
+        "concept_core_offer",
+        "audience_first_segment",
+        "morocco_market_signal",
+        "digital_readiness"
+      ],
+      "sourceIds": [
+        "datareportal_morocco"
+      ]
+    },
+    "ecommerce": {
+      "keywords": [
+        "ecommerce",
+        "e-commerce",
+        "shop",
+        "store",
+        "boutique",
+        "marketplace",
+        "بيع",
+        "متجر"
+      ],
+      "mainSignals": [
+        "offer clarity",
+        "logistics",
+        "trust",
+        "payment/contact path"
+      ],
+      "recommendedCards": [
+        "concept_core_offer",
+        "digital_readiness",
+        "legal_brand_readiness",
+        "risk_control"
+      ],
+      "sourceIds": [
+        "ompic_brand_company",
+        "datareportal_morocco"
+      ]
+    },
+    "agency_service": {
+      "keywords": [
+        "agency",
+        "agence",
+        "marketing",
+        "development",
+        "consulting",
+        "design",
+        "service",
+        "وكالة",
+        "خدمات"
+      ],
+      "mainSignals": [
+        "positioning",
+        "proof",
+        "niche focus",
+        "B2B trust"
+      ],
+      "recommendedCards": [
+        "concept_core_offer",
+        "audience_first_segment",
+        "digital_readiness",
+        "legal_brand_readiness"
+      ],
+      "sourceIds": [
+        "datareportal_morocco",
+        "ompic_brand_company"
+      ]
+    },
+    "education_training": {
+      "keywords": [
+        "academy",
+        "training",
+        "formation",
+        "school",
+        "course",
+        "learning",
+        "تعليم",
+        "تكوين",
+        "أكاديمية"
+      ],
+      "mainSignals": [
+        "program promise",
+        "learner outcome",
+        "proof",
+        "enrollment path"
+      ],
+      "recommendedCards": [
+        "concept_core_offer",
+        "audience_first_segment",
+        "support_opportunity",
+        "digital_readiness"
+      ],
+      "sourceIds": [
+        "anapec_employment_skills",
+        "forsa_program"
+      ]
+    },
+    "agriculture": {
+      "keywords": [
+        "agri",
+        "agriculture",
+        "farm",
+        "food production",
+        "rural",
+        "فلاحة",
+        "زراعة"
+      ],
+      "mainSignals": [
+        "sector fit",
+        "region",
+        "support check",
+        "distribution"
+      ],
+      "recommendedCards": [
+        "concept_core_offer",
+        "regional_investment_path",
+        "support_opportunity",
+        "risk_control"
+      ],
+      "sourceIds": [
+        "ada_chabab_agri",
+        "cri_invest_platform",
+        "amdie_investment_charter"
+      ]
+    },
+    "industry_innovation": {
+      "keywords": [
+        "industry",
+        "industrial",
+        "factory",
+        "manufacturing",
+        "innovation",
+        "tech",
+        "startup",
+        "ai",
+        "saas",
+        "مصنع",
+        "صناعة",
+        "ابتكار"
+      ],
+      "mainSignals": [
+        "innovation angle",
+        "scalability",
+        "support eligibility",
+        "IP/name readiness"
+      ],
+      "recommendedCards": [
+        "concept_core_offer",
+        "support_opportunity",
+        "legal_brand_readiness",
+        "regional_investment_path"
+      ],
+      "sourceIds": [
+        "industry_innovation_fund",
+        "maroc_pme_pacte_tpme",
+        "tamwilcom_support",
+        "ompic_brand_company"
+      ]
+    }
+  },
+  "citySignals": {
+    "casablanca": {
+      "keywords": [
+        "casablanca",
+        "casa",
+        "الدار البيضاء"
+      ],
+      "signal": {
+        "ar": "سوق واسع وتنافسي؛ يحتاج تموضع واضح وإثبات ثقة بسرعة.",
+        "fr": "Marché large et concurrentiel ; besoin d’un positionnement clair et de preuves rapides.",
+        "en": "Large competitive market; needs clear positioning and quick trust proof."
+      },
+      "sourceIds": [
+        "casainvest_kit_accompagnement",
+        "cri_invest_platform"
+      ]
+    },
+    "rabat": {
+      "keywords": [
+        "rabat",
+        "الرباط"
+      ],
+      "signal": {
+        "ar": "سياق مؤسساتي وخدماتي؛ الثقة والاحتراف مهمان جداً.",
+        "fr": "Contexte institutionnel et services ; crédibilité et professionnalisme comptent fortement.",
+        "en": "Institutional and service-driven context; credibility and professionalism matter strongly."
+      },
+      "sourceIds": [
+        "cri_invest_platform"
+      ]
+    },
+    "marrakech": {
+      "keywords": [
+        "marrakech",
+        "مراكش"
+      ],
+      "signal": {
+        "ar": "سياق بصري وسياحي قوي؛ الصورة والتجربة والثقة عناصر حاسمة.",
+        "fr": "Contexte visuel et touristique fort ; image, expérience et confiance sont clés.",
+        "en": "Strong visual and tourism context; image, experience, and trust are key."
+      },
+      "sourceIds": [
+        "cri_invest_platform"
+      ]
+    },
+    "tanger": {
+      "keywords": [
+        "tanger",
+        "tangier",
+        "طنجة"
+      ],
+      "signal": {
+        "ar": "سياق صناعي وتجاري متنامي؛ مهم ربط الفكرة بالمنطقة والمسار الاستثماري.",
+        "fr": "Contexte industriel et commercial en croissance ; relier l’idée à la région et au parcours investissement.",
+        "en": "Growing industrial and commercial context; connect the idea to region and investment path."
+      },
+      "sourceIds": [
+        "cri_invest_platform",
+        "amdie_investment_charter"
+      ]
+    },
+    "morocco": {
+      "keywords": [
+        "morocco",
+        "maroc",
+        "المغرب"
+      ],
+      "signal": {
+        "ar": "ابدأ بإشارة محلية واضحة ثم وسّع وطنياً بعد التحقق من الطلب.",
+        "fr": "Commencer par un signal local clair puis élargir nationalement après validation.",
+        "en": "Start with a clear local signal, then expand nationally after validation."
+      },
+      "sourceIds": [
+        "hcp_statistics",
+        "datareportal_morocco"
+      ]
+    }
+  },
+  "fallback": {
+    "summary": {
+      "ar": "نماء نظم الفكرة كمفهوم أولي قابل للاختبار، مع إشارات سوقية ومراجع يجب التحقق منها عند الحاجة.",
+      "fr": "Namaa structure l’idée en concept initial testable, avec signaux marché et références à vérifier si nécessaire.",
+      "en": "Namaa structures the idea into a testable first concept, with market signals and references to verify when needed."
+    },
+    "cards": [],
+    "final": {
+      "status": {
+        "ar": "تابع مع تحقق",
+        "fr": "Avancer avec vérification",
+        "en": "Proceed with verification"
+      },
+      "reason": {
+        "ar": "الفكرة يمكن تطويرها إذا تم توضيح العرض والجمهور ومسار الثقة قبل التنفيذ.",
+        "fr": "L’idée peut avancer si l’offre, l’audience et le chemin de confiance sont clarifiés avant exécution.",
+        "en": "The idea can progress if the offer, audience, and trust path are clarified before execution."
+      },
+      "nextStep": {
+        "ar": "حدد العرض الأول، المدينة/الشريحة، ومعلومة واحدة تحتاج تحقق من مصدر رسمي.",
+        "fr": "Définir l’offre initiale, la ville/le segment, et une information à vérifier via source officielle.",
+        "en": "Define the first offer, city/segment, and one fact that needs official source verification."
+      }
+    }
+  },
+  "outputRules": [
+    "Maximum 4 visible cards in dashboard fallback.",
+    "Each card must have one message, one status, and up to 2 visible bullet points.",
+    "Source-backed claims must remain general unless live verified.",
+    "Do not expose URLs in client cards; expose short source names or source IDs internally.",
+    "When a region is selected, combine region profile + category profile + source policy; never make absolute success/failure claims for a city or region."
+  ],
+  "contextKeys": [
+    "problem",
+    "solution",
+    "audience",
+    "value proposition",
+    "market opportunity",
+    "support opportunity",
+    "official source check",
+    "digital readiness",
+    "next steps",
+    "region profile",
+    "regional opportunity",
+    "national vs regional support",
+    "local fit signal",
+    "selectedRegion",
+    "selectedCity",
+    "cityOpportunityLevel",
+    "cityRiskLevel",
+    "nearestEconomicHub"
+  ],
+  "regionalIntelligenceUse": {
+    "source": "geo/morocco-regions.json",
+    "purpose": "Use selected Morocco region to adjust Stage 01 opportunity, risk, support direction, and next-step cards.",
+    "cardsToInfluence": [
+      "morocco_market_signal",
+      "support_opportunity",
+      "regional_local_path",
+      "risk_control"
+    ],
+    "clientLanguageRule": "Say strong fit / promising but needs validation / careful, not impossible or guaranteed."
+  },
+  "regionalIntelligenceRules": {
+    "cityLayer": "When a city is detected or selected, combine city profile + region profile + category profile. Use city data as directional signals only; require live verification for exact population, local program eligibility, deadlines, and competition counts."
+  },
+  "sourceMappingPolicy": {
+    "sourceMapFile": "sources/stage-01-national-regional-source-map.json",
+    "agentRule": "Before generating Stage 01 cards, classify each important claim as national, regional, city, or category. Attach source IDs or use cautious wording when no source applies.",
+    "cardsAffected": [
+      "local_fit",
+      "regional_opportunity",
+      "support_direction",
+      "legal_name_readiness",
+      "digital_readiness",
+      "risk_control"
+    ],
+    "freshCheckRequiredFor": [
+      "support availability",
+      "program eligibility",
+      "funding amounts",
+      "deadlines",
+      "authorizations",
+      "exact statistics"
+    ]
+  },
+  "locationAgentRules": {
+    "purpose": "Connect selected popup region/city to Stage 01 cards and Gemini context.",
+    "selectionOrder": [
+      "selected city profile",
+      "selected region profile",
+      "category profile",
+      "national support layer",
+      "source registry"
+    ],
+    "mustCreateWhenAvailable": [
+      "local fit",
+      "regional opportunity",
+      "competition or demand validation signal",
+      "source basis / verification path"
+    ],
+    "clientFacingGuardrails": [
+      "Do not say a city cannot succeed; use fit/risk/validation language.",
+      "Do not show exact funding, eligibility, population, deadlines, or competition counts without live verification.",
+      "Always separate national programs from regional CRI/local verification paths."
+    ]
+  },
+  "lastUpgrade": "02J-1 Stage 01 Final Dashboard Visual Spec",
+  "dashboardMapping": {
+    "purpose": "Map every Stage 01 dashboard card to explicit offline knowledge fields so the renderer never behaves like a generic placeholder.",
+    "principle": "Dashboard cards must be filled from project brief + category profile + city profile + region profile + source policy. If live AI is unavailable, these cards still provide concise, project-specific guidance.",
+    "slots": {
+      "core": {
+        "label": {
+          "ar": "فرصة المشروع في السوق",
+          "fr": "Opportunité du projet",
+          "en": "Project opportunity"
+        },
+        "dataInputs": [
+          "projectName",
+          "categoryProfile",
+          "cityProfile",
+          "regionProfile",
+          "projectIdea"
+        ],
+        "mustAnswer": [
+          "What this project should become",
+          "Why the market context matters",
+          "What makes the first version clear"
+        ]
+      },
+      "signals": {
+        "label": {
+          "ar": "ملاءمة السوق المحلي",
+          "fr": "Adéquation locale",
+          "en": "Local market fit"
+        },
+        "dataInputs": [
+          "city.opportunityLevel",
+          "city.riskLevel",
+          "city.marketSignals",
+          "region.opportunitySignals"
+        ],
+        "mustAnswer": [
+          "Fit level",
+          "Competition/risk signal",
+          "Local validation logic"
+        ]
+      },
+      "audience": {
+        "label": {
+          "ar": "الجمهور الأول والتموقع",
+          "fr": "Audience et positionnement",
+          "en": "Audience and positioning"
+        },
+        "dataInputs": [
+          "category.mainSignals",
+          "category.trustSignals",
+          "city.bestFitProjectTags"
+        ],
+        "mustAnswer": [
+          "First audience",
+          "Suggested positioning",
+          "Trust assets"
+        ]
+      },
+      "notes": {
+        "label": {
+          "ar": "خطوات عملية ومصادر",
+          "fr": "Actions et sources",
+          "en": "Actions and sources"
+        },
+        "dataInputs": [
+          "sourceRegistry",
+          "sourceMap",
+          "category.sourceIds",
+          "city.sourceIds",
+          "region.sourceIds"
+        ],
+        "mustAnswer": [
+          "Immediate next actions",
+          "What to verify live",
+          "Reference names"
+        ]
+      }
+    }
+  },
+  "liveInsightProfiles": {
+    "agency_service": {
+      "title": {
+        "ar": "وكالة خدمات وتسويق",
+        "fr": "Agence de services/marketing",
+        "en": "Service/marketing agency"
+      },
+      "casablanca_settat": {
+        "fit": "strong_competitive",
+        "fitLabel": {
+          "ar": "قوية لكن تنافسية",
+          "fr": "Forte mais concurrentielle",
+          "en": "Strong but competitive"
+        },
+        "insight": {
+          "ar": "في الدار البيضاء، وكالة التسويق لا تربح فقط لأنها تقدم إعلانات أو تصميمات؛ السوق كبير لكنه مزدحم. الفرصة الأقوى هي تموقع واضح حول الاستراتيجية، الذكاء الاصطناعي، ونتائج قابلة للقياس لأصحاب المشاريع.",
+          "fr": "À Casablanca, une agence marketing ne gagne pas seulement avec des publicités ou du design ; le marché est large mais saturé. La meilleure opportunité est un positionnement clair autour de la stratégie, de l’IA et de résultats mesurables pour les entreprises.",
+          "en": "In Casablanca, a marketing agency does not win only by selling ads or design; the market is large but crowded. The strongest opportunity is a clear positioning around strategy, AI, and measurable growth for businesses."
+        },
+        "audience": {
+          "ar": [
+            "المقاولات الصغيرة والمتوسطة التي تحتاج leads بجودة أفضل",
+            "العيادات والتجميل والعقار والخدمات المحلية التي تعتمد على الثقة",
+            "أصحاب مشاريع لديهم حضور ضعيف ويريدون نظام تسويق واضح"
+          ],
+          "fr": [
+            "PME qui veulent des leads de meilleure qualité",
+            "Cliniques, esthétique, immobilier et services locaux basés sur la confiance",
+            "Fondateurs avec une présence faible qui veulent un système marketing clair"
+          ],
+          "en": [
+            "SMEs that need better-quality leads",
+            "Clinics, beauty, real estate, and local services built on trust",
+            "Founders with weak online presence who need a clear marketing system"
+          ]
+        },
+        "positioning": {
+          "ar": "تموقع مقترح: وكالة استراتيجية لا تبيع منشورات فقط، بل تبني نظام نمو: عرض واضح، funnel، محتوى، إعلانات، قياس وتحسين.",
+          "fr": "Positionnement conseillé : une agence stratégique qui ne vend pas seulement des posts, mais construit un système de croissance : offre, funnel, contenu, ads, mesure et amélioration.",
+          "en": "Suggested positioning: a strategic agency that does not only sell posts, but builds a growth system: offer, funnel, content, ads, measurement, and improvement."
+        },
+        "risks": {
+          "ar": [
+            "التموقع العام سيجعلك تبدو مثل أي وكالة أخرى",
+            "المنافسة على السعر تضعف القيمة",
+            "غياب case studies أو audit واضح يقلل الثقة"
+          ],
+          "fr": [
+            "Un positionnement général te rend similaire aux autres agences",
+            "La concurrence par le prix réduit la valeur",
+            "Sans cas client ou audit clair, la confiance baisse"
+          ],
+          "en": [
+            "Generic positioning makes you look like every other agency",
+            "Price competition weakens perceived value",
+            "No case studies or clear audit offer reduces trust"
+          ]
+        },
+        "firstMoves": {
+          "ar": [
+            "ابدأ بعرض audit مجاني أو مدفوع بثمن رمزي لقياس مشاكل العميل",
+            "ابنِ صفحة هبوط قصيرة توضّح نظامك: strategy + AI + growth",
+            "استهدف 3 قطاعات أولاً: عيادات/تجميل، عقار، خدمات محلية بدل استهداف الجميع"
+          ],
+          "fr": [
+            "Lancer une offre d’audit gratuite ou légère pour diagnostiquer les problèmes client",
+            "Créer une landing page courte expliquant le système : strategy + AI + growth",
+            "Cibler 3 secteurs d’abord : cliniques/esthétique, immobilier, services locaux"
+          ],
+          "en": [
+            "Start with a free or light paid audit offer to diagnose client problems",
+            "Build a short landing page explaining the system: strategy + AI + growth",
+            "Target 3 sectors first: clinics/beauty, real estate, local services"
+          ]
+        },
+        "sources": [
+          "hcp_morocco_statistics",
+          "datareportal_morocco",
+          "region_cri_casablanca_settat",
+          "casainvest_kit_accompagnement"
+        ]
+      },
+      "default": {
+        "fit": "promising_validate",
+        "fitLabel": {
+          "ar": "واعد ويحتاج اختباراً",
+          "fr": "Prometteur à valider",
+          "en": "Promising, validate first"
+        },
+        "insight": {
+          "ar": "وكالة التسويق تحتاج تخصصاً واضحاً، دليل ثقة، ووعداً قابلاً للقياس. البداية الأفضل هي قطاع صغير ورسالة قوية قبل التوسع.",
+          "fr": "Une agence marketing a besoin d’un focus, de preuves et d’une promesse mesurable. La meilleure première version cible un segment précis avant d’élargir.",
+          "en": "A marketing agency needs focus, proof, and a measurable promise. The best first version targets a specific segment before expanding."
+        }
+      },
+      "rabat_sale_kenitra": {
+        "fit": "strong_competitive",
+        "fitLabel": {
+          "ar": "مناسبة للخدمات المهنية والمؤسساتية",
+          "fr": "Pertinente pour services professionnels",
+          "en": "Relevant for professional services"
+        },
+        "insight": {
+          "ar": "في الرباط وسلا والقنيطرة، وكالة التسويق تحتاج خطاباً أكثر مهنية ومصداقية، لأن جزءاً من السوق قريب من المؤسسات، التعليم، الخدمات المهنية، والمقاولات المنظمة. الفرصة ليست في كثرة الخدمات، بل في تقديم نظام تسويق موثق وواضح.",
+          "fr": "À Rabat-Salé-Kénitra, une agence doit parler avec plus de crédibilité professionnelle : institutions, éducation, services et PME structurées. L’opportunité est de proposer un système marketing clair, pas une liste de services.",
+          "en": "In Rabat-Salé-Kénitra, an agency needs stronger professional credibility: institutions, education, services and structured SMEs. The opportunity is a clear marketing system, not a long service list."
+        },
+        "audience": {
+          "ar": [
+            "مراكز التكوين والتعليم",
+            "الخدمات المهنية والاستشارية",
+            "عيادات ومؤسسات صحية منظمة",
+            "مقاولات صغيرة ومتوسطة تحتاج نظام تسويق"
+          ],
+          "fr": [
+            "Centres de formation",
+            "Services professionnels et conseil",
+            "Cliniques et structures santé",
+            "PME ayant besoin d’un système marketing"
+          ],
+          "en": [
+            "Training centers",
+            "Professional services and consulting",
+            "Clinics and healthcare structures",
+            "SMEs needing a marketing system"
+          ]
+        },
+        "positioning": {
+          "ar": "تموقع كوكالة نمو موثقة: استراتيجية، محتوى، إعلانات، قياس، وتقارير مبسطة للمدير.",
+          "fr": "Se positionner comme agence de croissance documentée : stratégie, contenu, ads, mesure et reporting clair.",
+          "en": "Position as a documented growth agency: strategy, content, ads, measurement and clear reporting."
+        },
+        "risks": {
+          "ar": [
+            "خطاب عام بدون إثبات",
+            "بيع الإعلانات وحدها",
+            "غياب تقارير ونتائج قابلة للقياس"
+          ],
+          "fr": [
+            "Message trop général",
+            "Vendre seulement les ads",
+            "Manque de reporting mesurable"
+          ],
+          "en": [
+            "Generic message",
+            "Selling only ads",
+            "No measurable reporting"
+          ]
+        },
+        "firstMoves": {
+          "ar": [
+            "عرض audit تسويقي بسيط للمقاولات",
+            "صفحة خدمة تشرح النظام وليس الأدوات",
+            "نموذج تقرير شهري لإظهار الاحترافية"
+          ],
+          "fr": [
+            "Proposer un audit marketing simple",
+            "Créer une page service orientée système",
+            "Montrer un exemple de reporting mensuel"
+          ],
+          "en": [
+            "Offer a simple marketing audit",
+            "Create a system-focused service page",
+            "Show a sample monthly report"
+          ]
+        },
+        "sources": [
+          "hcp_morocco_statistics",
+          "datareportal_morocco_digital",
+          "region_cri_rabat_sale_kenitra",
+          "ompic_creation_company_brand"
+        ]
+      }
+    },
+    "medical_beauty": {
+      "title": {
+        "ar": "عيادة / مركز تجميل وصحة",
+        "fr": "Clinique / beauté & santé",
+        "en": "Clinic / beauty & health"
+      },
+      "oriental": {
+        "fit": "promising",
+        "fitLabel": {
+          "ar": "واعد مع بناء الثقة محلياً",
+          "fr": "Prometteur avec confiance locale",
+          "en": "Promising with local trust"
+        },
+        "insight": {
+          "ar": "في وجدة وجهة الشرق، مشروع التجميل أو العناية يمكن أن ينجح إذا ركز على الثقة، الشفافية، الحجز السهل، ومحتوى يشرح النتائج بدون مبالغة. السوق المحلي يحتاج إثباتاً أكثر من الوعود.",
+          "fr": "À Oujda et dans l’Oriental, un projet beauté/santé peut fonctionner s’il mise sur la confiance, la clarté, la réservation simple et un contenu pédagogique sans exagération.",
+          "en": "In Oujda and the Oriental region, a beauty/health project can work if it focuses on trust, clarity, easy booking and educational content without exaggeration."
+        },
+        "audience": {
+          "ar": [
+            "نساء يبحثن عن خدمة موثوقة وقريبة",
+            "مهنيون يريدون مظهراً أفضل",
+            "زبائن يحتاجون شرحاً قبل الحجز"
+          ],
+          "fr": [
+            "Femmes cherchant un service fiable et proche",
+            "Professionnels soucieux de leur image",
+            "Clients qui veulent comprendre avant de réserver"
+          ],
+          "en": [
+            "Women looking for trusted local services",
+            "Professionals who care about appearance",
+            "Clients needing explanation before booking"
+          ]
+        },
+        "positioning": {
+          "ar": "تموقع كمركز ثقة وشرح واضح، لا كمجرد عروض قبل/بعد.",
+          "fr": "Positionnement : centre de confiance et d’explication claire, pas seulement avant/après.",
+          "en": "Position as a trust and clarity center, not only before/after offers."
+        },
+        "risks": {
+          "ar": [
+            "مبالغة في الوعود",
+            "غياب reviews حقيقية",
+            "اعتماد زائد على العروض فقط"
+          ],
+          "fr": [
+            "Promesses exagérées",
+            "Peu d’avis réels",
+            "Dépendance aux promotions"
+          ],
+          "en": [
+            "Exaggerated promises",
+            "Few real reviews",
+            "Overreliance on promotions"
+          ]
+        },
+        "firstMoves": {
+          "ar": [
+            "صفحة خدمة لكل علاج بلغة بسيطة",
+            "نظام حجز واتساب واضح",
+            "محتوى أسئلة وأجوبة يبني الثقة"
+          ],
+          "fr": [
+            "Une page claire par service",
+            "Réservation WhatsApp lisible",
+            "Contenu FAQ pour construire la confiance"
+          ],
+          "en": [
+            "A clear page per service",
+            "Readable WhatsApp booking",
+            "FAQ content to build trust"
+          ]
+        },
+        "sources": [
+          "oriental_invest_key_sectors",
+          "datareportal_morocco_digital",
+          "ompic_creation_company_brand",
+          "hcp_morocco_statistics"
+        ]
+      },
+      "default": {
+        "fit": "promising",
+        "fitLabel": {
+          "ar": "واعد إذا بُني على الثقة",
+          "fr": "Prometteur si basé sur confiance",
+          "en": "Promising if trust-led"
+        },
+        "insight": {
+          "ar": "مشاريع الجمال والصحة تحتاج ثقة، وضوح، حجز سهل، ومحتوى يشرح الخدمة بدل الاعتماد فقط على الصور والعروض.",
+          "fr": "Les projets beauté/santé ont besoin de confiance, clarté, réservation simple et contenu explicatif plutôt que seulement des images/promos.",
+          "en": "Beauty/health projects need trust, clarity, easy booking and explanatory content, not only images/promos."
+        },
+        "audience": {
+          "ar": [
+            "زبائن يبحثون عن الثقة",
+            "عملاء محليون",
+            "أشخاص يحتاجون استشارة قبل القرار"
+          ],
+          "fr": [
+            "Clients cherchant confiance",
+            "Clients locaux",
+            "Personnes demandant conseil avant décision"
+          ],
+          "en": [
+            "Trust-seeking clients",
+            "Local customers",
+            "People needing advice before decision"
+          ]
+        },
+        "positioning": {
+          "ar": "تموقع واضح حول الأمان، الثقة، والنتائج الواقعية.",
+          "fr": "Positionnement autour de sécurité, confiance et résultats réalistes.",
+          "en": "Position around safety, trust and realistic outcomes."
+        },
+        "risks": {
+          "ar": [
+            "وعود غير دقيقة",
+            "ضعف الثقة",
+            "عدم وضوح الأسعار أو الحجز"
+          ],
+          "fr": [
+            "Promesses floues",
+            "Faible confiance",
+            "Prix/réservation peu clairs"
+          ],
+          "en": [
+            "Unclear promises",
+            "Low trust",
+            "Unclear pricing/booking"
+          ]
+        },
+        "firstMoves": {
+          "ar": [
+            "نظم الخدمات",
+            "أضف reviews",
+            "اجعل الحجز واضحاً"
+          ],
+          "fr": [
+            "Organiser les services",
+            "Ajouter des avis",
+            "Clarifier la réservation"
+          ],
+          "en": [
+            "Organize services",
+            "Add reviews",
+            "Clarify booking"
+          ]
+        },
+        "sources": [
+          "datareportal_morocco_digital",
+          "ompic_creation_company_brand",
+          "hcp_morocco_statistics"
+        ]
+      }
+    },
+    "cleaning_service": {
+      "title": {
+        "ar": "خدمات تنظيف ومساعدة منزلية",
+        "fr": "Service de ménage/nettoyage",
+        "en": "Cleaning/home service"
+      },
+      "souss_massa": {
+        "fit": "promising",
+        "fitLabel": {
+          "ar": "واعد للخدمات المحلية والسياحية",
+          "fr": "Prometteur pour services locaux/tourisme",
+          "en": "Promising for local/tourism services"
+        },
+        "insight": {
+          "ar": "في أكادير وSouss-Massa، خدمات التنظيف يمكن أن تستفيد من السكن، السياحة، المحلات، والمكاتب الصغيرة، لكن النجاح يحتاج ثقة، تسعير واضح، وسرعة في الحجز.",
+          "fr": "À Agadir/Souss-Massa, le nettoyage peut viser logements, tourisme, commerces et petits bureaux, avec confiance, prix clairs et réservation rapide.",
+          "en": "In Agadir/Souss-Massa, cleaning can target housing, tourism, shops and small offices, with trust, clear pricing and fast booking."
+        },
+        "audience": {
+          "ar": [
+            "أسر تحتاج خدمة موثوقة",
+            "شقق مفروشة وكراء قصير",
+            "محلات ومكاتب صغيرة",
+            "أصحاب رياض/إقامات"
+          ],
+          "fr": [
+            "Familles cherchant confiance",
+            "Appartements meublés/location courte",
+            "Commerces et petits bureaux",
+            "Maisons d’hôtes/résidences"
+          ],
+          "en": [
+            "Families needing trust",
+            "Furnished/short-stay apartments",
+            "Shops and small offices",
+            "Guest houses/residences"
+          ]
+        },
+        "positioning": {
+          "ar": "تموقع كخدمة موثوقة وسريعة الحجز بتسعير واضح وصور/reviews حقيقية.",
+          "fr": "Positionnement : service fiable, réservation rapide, prix clairs et avis/preuves réelles.",
+          "en": "Position as a trusted, fast-booking service with clear pricing and real reviews/proof."
+        },
+        "risks": {
+          "ar": [
+            "ضعف الثقة في العاملين",
+            "ثمن غير واضح",
+            "اعتماد كامل على رسائل واتساب بلا صفحة واضحة"
+          ],
+          "fr": [
+            "Faible confiance envers les intervenants",
+            "Prix peu clair",
+            "WhatsApp seul sans page claire"
+          ],
+          "en": [
+            "Low trust in staff",
+            "Unclear pricing",
+            "WhatsApp-only with no clear page"
+          ]
+        },
+        "firstMoves": {
+          "ar": [
+            "عرض واضح ابتداءً من ثمن محدد",
+            "صفحة حجز بسيطة",
+            "جمع reviews وصور قبل/بعد محترمة"
+          ],
+          "fr": [
+            "Offre claire à partir d’un prix",
+            "Page de réservation simple",
+            "Collecter avis et preuves visuelles"
+          ],
+          "en": [
+            "Clear starting-price offer",
+            "Simple booking page",
+            "Collect reviews and visual proof"
+          ]
+        },
+        "sources": [
+          "agadir_invest_souss_massa_sectors",
+          "datareportal_morocco_digital",
+          "hcp_morocco_statistics",
+          "ompic_creation_company_brand"
+        ]
+      },
+      "default": {
+        "fit": "promising",
+        "fitLabel": {
+          "ar": "واعد إذا بُني على الثقة",
+          "fr": "Prometteur si confiance",
+          "en": "Promising if trust-led"
+        },
+        "insight": {
+          "ar": "خدمات التنظيف تنجح عندما يكون العرض واضحاً، السعر مفهوم، والثقة مثبتة قبل الاتصال.",
+          "fr": "Le nettoyage fonctionne quand l’offre est claire, le prix lisible et la confiance prouvée avant contact.",
+          "en": "Cleaning works when the offer is clear, pricing readable and trust proven before contact."
+        },
+        "audience": {
+          "ar": [
+            "أسر محلية",
+            "مكاتب صغيرة",
+            "محلات"
+          ],
+          "fr": [
+            "Familles locales",
+            "Petits bureaux",
+            "Commerces"
+          ],
+          "en": [
+            "Local families",
+            "Small offices",
+            "Shops"
+          ]
+        },
+        "positioning": {
+          "ar": "خدمة موثوقة بسعر واضح وحجز سريع.",
+          "fr": "Service fiable avec prix clair et réservation rapide.",
+          "en": "Reliable service with clear pricing and fast booking."
+        },
+        "risks": {
+          "ar": [
+            "ثقة ضعيفة",
+            "سعر مبهم",
+            "تواصل غير منظم"
+          ],
+          "fr": [
+            "Confiance faible",
+            "Prix flou",
+            "Contact non structuré"
+          ],
+          "en": [
+            "Weak trust",
+            "Unclear price",
+            "Unstructured contact"
+          ]
+        },
+        "firstMoves": {
+          "ar": [
+            "حدد عرض البداية",
+            "نظم الحجز",
+            "أظهر الدليل"
+          ],
+          "fr": [
+            "Définir l’offre de départ",
+            "Organiser la réservation",
+            "Montrer la preuve"
+          ],
+          "en": [
+            "Define starting offer",
+            "Organize booking",
+            "Show proof"
+          ]
+        },
+        "sources": [
+          "datareportal_morocco_digital",
+          "hcp_morocco_statistics",
+          "ompic_creation_company_brand"
+        ]
+      }
+    },
+    "restaurant_food": {
+      "title": {
+        "ar": "مطعم / مشروع غذائي",
+        "fr": "Restaurant / food",
+        "en": "Restaurant / food"
+      },
+      "marrakech_safi": {
+        "fit": "strong_competitive",
+        "fitLabel": {
+          "ar": "قوي لكن حساس للتميز والتجربة",
+          "fr": "Fort mais exige différenciation",
+          "en": "Strong but experience-driven"
+        },
+        "insight": {
+          "ar": "في مراكش وآسفي، مشروع غذائي يحتاج تجربة واضحة وهوية قوية، لأن الطلب السياحي والمحلي موجود لكن المنافسة والاختيار كبيران. النجاح يبدأ من مفهوم واضح، صور قوية، وسبب يجعل الزبون يختارك.",
+          "fr": "À Marrakech-Safi, un projet food a besoin d’une expérience claire et d’une identité forte : demande locale/touristique, mais concurrence élevée.",
+          "en": "In Marrakech-Safi, a food project needs a clear experience and strong identity: local/tourism demand exists, but competition is high."
+        },
+        "audience": {
+          "ar": [
+            "سكان محليون يبحثون عن تجربة ثابتة",
+            "زوار وسياح حسب الموقع",
+            "شباب ومجموعات صغيرة",
+            "طلبات توصيل محلية"
+          ],
+          "fr": [
+            "Locaux cherchant expérience stable",
+            "Visiteurs selon emplacement",
+            "Jeunes/groupes",
+            "Commandes locales"
+          ],
+          "en": [
+            "Locals seeking a stable experience",
+            "Visitors depending on location",
+            "Youth/small groups",
+            "Local delivery orders"
+          ]
+        },
+        "positioning": {
+          "ar": "تموقع حول تجربة واحدة قوية: نوع المطبخ، السعر، الجو، وسهولة الطلب.",
+          "fr": "Positionnement autour d’une expérience forte : cuisine, prix, ambiance et commande simple.",
+          "en": "Position around one strong experience: cuisine, price, atmosphere and easy ordering."
+        },
+        "risks": {
+          "ar": [
+            "قائمة طويلة بلا مفهوم",
+            "صور ضعيفة",
+            "موقع أو خدمة توصيل غير واضحة"
+          ],
+          "fr": [
+            "Menu long sans concept",
+            "Photos faibles",
+            "Localisation/livraison peu claires"
+          ],
+          "en": [
+            "Long menu without concept",
+            "Weak photos",
+            "Unclear location/delivery"
+          ]
+        },
+        "firstMoves": {
+          "ar": [
+            "حدد concept واحد",
+            "صور 5 أطباق أساسية باحتراف",
+            "جهز Google Maps وWhatsApp/order flow"
+          ],
+          "fr": [
+            "Définir un concept unique",
+            "Photographier 5 plats clés",
+            "Préparer Google Maps et commande WhatsApp"
+          ],
+          "en": [
+            "Define one concept",
+            "Shoot 5 key dishes professionally",
+            "Prepare Google Maps and WhatsApp/order flow"
+          ]
+        },
+        "sources": [
+          "marrakech_safi_cri_investment",
+          "datareportal_morocco_digital",
+          "hcp_morocco_statistics"
+        ]
+      },
+      "fes_meknes": {
+        "fit": "promising",
+        "fitLabel": {
+          "ar": "واعد إذا جمع بين المحلية والتجربة",
+          "fr": "Prometteur avec ancrage local",
+          "en": "Promising with local identity"
+        },
+        "insight": {
+          "ar": "في فاس ومكناس، مشروع مطعم أو أكل يحتاج أن يستفيد من الهوية المحلية والثقة والجودة، مع عرض واضح للزوار والسكان وليس فقط منشورات عامة.",
+          "fr": "À Fès-Meknès, un projet food doit exploiter l’identité locale, la confiance et la qualité avec une offre claire pour locaux et visiteurs.",
+          "en": "In Fès-Meknès, food projects should use local identity, trust and quality with a clear offer for locals and visitors."
+        },
+        "audience": {
+          "ar": [
+            "سكان يبحثون عن جودة ثابتة",
+            "زوار المدينة القديمة",
+            "طلاب وعائلات حسب الموقع",
+            "طلبات محلية"
+          ],
+          "fr": [
+            "Locaux cherchant qualité stable",
+            "Visiteurs de la médina",
+            "Étudiants/familles selon zone",
+            "Commandes locales"
+          ],
+          "en": [
+            "Locals seeking stable quality",
+            "Medina visitors",
+            "Students/families depending on zone",
+            "Local orders"
+          ]
+        },
+        "positioning": {
+          "ar": "تموقع يجمع بين طعم واضح، ثقة، وسهولة الوصول/الطلب.",
+          "fr": "Positionnement : goût clair, confiance, accès/commande simple.",
+          "en": "Position around clear taste, trust and easy access/order."
+        },
+        "risks": {
+          "ar": [
+            "ضعف الصور",
+            "عدم وضوح الأسعار",
+            "الاعتماد على الزبون العابر فقط"
+          ],
+          "fr": [
+            "Photos faibles",
+            "Prix peu clairs",
+            "Dépendance au passage uniquement"
+          ],
+          "en": [
+            "Weak photos",
+            "Unclear prices",
+            "Depending only on walk-ins"
+          ]
+        },
+        "firstMoves": {
+          "ar": [
+            "قائمة مختصرة واضحة",
+            "صفحة Google Business قوية",
+            "محتوى تجربة لا مجرد صور"
+          ],
+          "fr": [
+            "Menu court et clair",
+            "Google Business solide",
+            "Contenu expérience, pas seulement photos"
+          ],
+          "en": [
+            "Short clear menu",
+            "Strong Google Business page",
+            "Experience content, not just photos"
+          ]
+        },
+        "sources": [
+          "fes_meknes_invest_support",
+          "datareportal_morocco_digital",
+          "hcp_morocco_statistics"
+        ]
+      },
+      "default": {
+        "fit": "promising",
+        "fitLabel": {
+          "ar": "واعد إذا كان المفهوم واضحاً",
+          "fr": "Prometteur si concept clair",
+          "en": "Promising if concept is clear"
+        },
+        "insight": {
+          "ar": "المشروع الغذائي يحتاج concept واضح، صور قوية، تسعير مفهوم، ومسار طلب أو زيارة سهل.",
+          "fr": "Un projet food a besoin d’un concept clair, photos fortes, prix lisibles et parcours commande/visite simple.",
+          "en": "A food project needs a clear concept, strong photos, readable pricing and easy order/visit path."
+        },
+        "audience": {
+          "ar": [
+            "سكان محليون",
+            "مجموعات صغيرة",
+            "طلبات قريبة"
+          ],
+          "fr": [
+            "Locaux",
+            "Petits groupes",
+            "Commandes de proximité"
+          ],
+          "en": [
+            "Locals",
+            "Small groups",
+            "Nearby orders"
+          ]
+        },
+        "positioning": {
+          "ar": "اجعل سبب الاختيار واضحاً في أول 5 ثواني.",
+          "fr": "Rendre la raison de choix claire en 5 secondes.",
+          "en": "Make the reason to choose clear in 5 seconds."
+        },
+        "risks": {
+          "ar": [
+            "مفهوم غير واضح",
+            "صور ضعيفة",
+            "قائمة طويلة"
+          ],
+          "fr": [
+            "Concept flou",
+            "Photos faibles",
+            "Menu trop long"
+          ],
+          "en": [
+            "Unclear concept",
+            "Weak photos",
+            "Too-long menu"
+          ]
+        },
+        "firstMoves": {
+          "ar": [
+            "حدد concept",
+            "صور المنتجات الأساسية",
+            "نظم الحجز أو الطلب"
+          ],
+          "fr": [
+            "Définir le concept",
+            "Photographier les produits clés",
+            "Organiser réservation/commande"
+          ],
+          "en": [
+            "Define concept",
+            "Shoot key products",
+            "Organize booking/order"
+          ]
+        },
+        "sources": [
+          "datareportal_morocco_digital",
+          "hcp_morocco_statistics"
+        ]
+      }
+    },
+    "ecommerce": {
+      "title": {
+        "ar": "تجارة إلكترونية / متجر أونلاين",
+        "fr": "E-commerce / boutique en ligne",
+        "en": "E-commerce / online store"
+      },
+      "default": {
+        "fit": "promising",
+        "fitLabel": {
+          "ar": "واعد إذا كان وطنياً لا محلياً فقط",
+          "fr": "Prometteur si pensé national",
+          "en": "Promising if national-first"
+        },
+        "insight": {
+          "ar": "التجارة الإلكترونية في المغرب لا يجب أن ترتبط بمدينة واحدة فقط. الأفضل بناء عرض وطني واضح، ثقة في الدفع/التوصيل، وصفحات منتجات قوية، ثم اختبار الطلب حسب المدن.",
+          "fr": "L’e-commerce au Maroc ne doit pas être limité à une ville. Mieux vaut penser offre nationale, confiance paiement/livraison et pages produits solides, puis tester par ville.",
+          "en": "E-commerce in Morocco should not be limited to one city. Build a national offer, trust in payment/delivery and strong product pages, then test demand by city."
+        },
+        "audience": {
+          "ar": [
+            "زبائن يبحثون عن منتج واضح وثقة في التوصيل",
+            "مشترون عبر السوشيال والبحث",
+            "مدن كبرى أولاً ثم توسع تدريجي"
+          ],
+          "fr": [
+            "Clients cherchant produit clair et livraison fiable",
+            "Acheteurs via social/search",
+            "Grandes villes puis extension"
+          ],
+          "en": [
+            "Clients seeking a clear product and reliable delivery",
+            "Social/search buyers",
+            "Big cities first then expansion"
+          ]
+        },
+        "positioning": {
+          "ar": "تموقع حول الثقة: منتج واضح، صور حقيقية، سياسة توصيل/استبدال مفهومة، ودليل اجتماعي.",
+          "fr": "Positionnement confiance : produit clair, vraies photos, livraison/retour lisibles et preuve sociale.",
+          "en": "Trust positioning: clear product, real photos, readable delivery/return policy and social proof."
+        },
+        "risks": {
+          "ar": [
+            "منتجات كثيرة بلا niche",
+            "غياب سياسة توصيل واضحة",
+            "اعتماد كامل على الإعلانات بدون SEO أو محتوى"
+          ],
+          "fr": [
+            "Trop de produits sans niche",
+            "Livraison/retour flous",
+            "Ads seules sans SEO/contenu"
+          ],
+          "en": [
+            "Too many products without niche",
+            "Unclear delivery/return policy",
+            "Ads only with no SEO/content"
+          ]
+        },
+        "firstMoves": {
+          "ar": [
+            "اختبار 3 منتجات فقط",
+            "صفحة منتج قوية لكل منتج",
+            "سياسة توصيل واستبدال واضحة"
+          ],
+          "fr": [
+            "Tester 3 produits seulement",
+            "Page produit forte",
+            "Politique livraison/retour claire"
+          ],
+          "en": [
+            "Test only 3 products",
+            "Strong product page",
+            "Clear delivery/return policy"
+          ]
+        },
+        "sources": [
+          "datareportal_morocco_digital",
+          "ompic_creation_company_brand",
+          "cri_invest_platform"
+        ]
+      }
+    },
+    "education_training": {
+      "title": {
+        "ar": "مركز تكوين / تعليم",
+        "fr": "Formation / éducation",
+        "en": "Training / education"
+      },
+      "rabat_sale_kenitra": {
+        "fit": "strong_competitive",
+        "fitLabel": {
+          "ar": "قوي إذا كان البرنامج واضحاً",
+          "fr": "Fort si programme clair",
+          "en": "Strong if program is clear"
+        },
+        "insight": {
+          "ar": "في الرباط وسلا والقنيطرة، التكوين يحتاج مصداقية وبرنامج واضح ونتيجة ملموسة للمتعلم. السوق لا يحتاج شعارات عامة، بل مسار تعلم، شهادات/إثبات، وفرصة مهنية مفهومة.",
+          "fr": "À Rabat-Salé-Kénitra, la formation a besoin de crédibilité, programme clair et résultat concret. Le marché attend un parcours, une preuve et une perspective professionnelle.",
+          "en": "In Rabat-Salé-Kénitra, training needs credibility, clear curriculum and a concrete learner outcome. The market expects a path, proof and career relevance."
+        },
+        "audience": {
+          "ar": [
+            "طلبة وباحثون عن تطوير مهني",
+            "موظفون يريدون مهارة عملية",
+            "مقاولات تحتاج تكويناً للفريق"
+          ],
+          "fr": [
+            "Étudiants et reconversion",
+            "Employés cherchant compétence pratique",
+            "Entreprises formant leurs équipes"
+          ],
+          "en": [
+            "Students and career switchers",
+            "Employees seeking practical skills",
+            "Companies training teams"
+          ]
+        },
+        "positioning": {
+          "ar": "تموقع حول نتيجة تعليمية قابلة للقياس: ماذا سيتعلم الشخص؟ ماذا سيصبح قادراً على فعله؟",
+          "fr": "Positionnement autour d’un résultat mesurable : que va apprendre la personne, que saura-t-elle faire ?",
+          "en": "Position around a measurable learning outcome: what will they learn and be able to do?"
+        },
+        "risks": {
+          "ar": [
+            "برنامج غامض",
+            "غياب دليل على جودة المدرب",
+            "وعود مهنية مبالغ فيها"
+          ],
+          "fr": [
+            "Programme flou",
+            "Peu de preuve formateur",
+            "Promesses emploi exagérées"
+          ],
+          "en": [
+            "Vague curriculum",
+            "Weak trainer proof",
+            "Exaggerated career promises"
+          ]
+        },
+        "firstMoves": {
+          "ar": [
+            "صفحة برنامج واضحة",
+            "درس تجريبي أو webinar",
+            "شهادات/نتائج متعلمين"
+          ],
+          "fr": [
+            "Page programme claire",
+            "Cours test ou webinar",
+            "Témoignages/résultats apprenants"
+          ],
+          "en": [
+            "Clear program page",
+            "Trial class or webinar",
+            "Learner results/testimonials"
+          ]
+        },
+        "sources": [
+          "region_cri_rabat_sale_kenitra",
+          "datareportal_morocco_digital",
+          "anapec_entrepreneuriat_autoentrepreneur"
+        ]
+      },
+      "fes_meknes": {
+        "fit": "promising",
+        "fitLabel": {
+          "ar": "واعد إذا ارتبط بالمهارات المحلية",
+          "fr": "Prometteur si lié aux compétences",
+          "en": "Promising if skill-linked"
+        },
+        "insight": {
+          "ar": "في فاس ومكناس، التكوين يمكن أن ينجح عندما يرتبط بمهارات واضحة وسوق محلي أو وطني: digital، لغات، حرف، خدمات، أو تكوين مهني عملي.",
+          "fr": "À Fès-Meknès, la formation fonctionne lorsqu’elle est liée à une compétence concrète : digital, langues, métiers, services ou pratique professionnelle.",
+          "en": "In Fès-Meknès, training works when tied to concrete skills: digital, languages, crafts, services or professional practice."
+        },
+        "audience": {
+          "ar": [
+            "شباب يبحثون عن مهارة عملية",
+            "طلبة",
+            "حرفيون أو خدمات يريدون تطويراً"
+          ],
+          "fr": [
+            "Jeunes cherchant compétence pratique",
+            "Étudiants",
+            "Artisans/services à développer"
+          ],
+          "en": [
+            "Youth seeking practical skills",
+            "Students",
+            "Craft/service workers upgrading"
+          ]
+        },
+        "positioning": {
+          "ar": "برنامج عملي قصير بنتيجة واضحة أفضل من تكوين عام طويل.",
+          "fr": "Programme court et pratique avec résultat clair plutôt qu’une formation générale longue.",
+          "en": "A short practical program with clear outcome beats long generic training."
+        },
+        "risks": {
+          "ar": [
+            "عدم وضوح النتيجة",
+            "ضعف التواصل الرقمي",
+            "غياب دليل تعلم"
+          ],
+          "fr": [
+            "Résultat flou",
+            "Communication digitale faible",
+            "Pas de preuve d’apprentissage"
+          ],
+          "en": [
+            "Unclear outcome",
+            "Weak digital communication",
+            "No learning proof"
+          ]
+        },
+        "firstMoves": {
+          "ar": [
+            "حدد نتيجة كل برنامج",
+            "اعرض أعمال المتعلمين",
+            "ابدأ بفوج صغير"
+          ],
+          "fr": [
+            "Définir résultat par programme",
+            "Montrer travaux apprenants",
+            "Commencer par petit groupe"
+          ],
+          "en": [
+            "Define outcome per program",
+            "Show learner work",
+            "Start with small cohort"
+          ]
+        },
+        "sources": [
+          "fes_meknes_invest_support",
+          "datareportal_morocco_digital",
+          "anapec_entrepreneuriat_autoentrepreneur"
+        ]
+      },
+      "default": {
+        "fit": "promising",
+        "fitLabel": {
+          "ar": "واعد إذا كانت النتيجة واضحة",
+          "fr": "Prometteur si résultat clair",
+          "en": "Promising if outcome is clear"
+        },
+        "insight": {
+          "ar": "التكوين يحتاج وعداً تعليمياً واضحاً، دليل جودة، ومسار تسجيل بسيط.",
+          "fr": "La formation a besoin d’une promesse pédagogique claire, preuve de qualité et inscription simple.",
+          "en": "Training needs a clear learning promise, quality proof and simple enrollment."
+        },
+        "audience": {
+          "ar": [
+            "طلبة",
+            "باحثون عن مهارة",
+            "موظفون"
+          ],
+          "fr": [
+            "Étudiants",
+            "Personnes cherchant compétence",
+            "Employés"
+          ],
+          "en": [
+            "Students",
+            "Skill seekers",
+            "Employees"
+          ]
+        },
+        "positioning": {
+          "ar": "تموقع حول ما سيصبح المتعلم قادراً على فعله.",
+          "fr": "Positionner autour de ce que l’apprenant saura faire.",
+          "en": "Position around what the learner will be able to do."
+        },
+        "risks": {
+          "ar": [
+            "برنامج مبهم",
+            "وعود عامة",
+            "ضعف دليل الجودة"
+          ],
+          "fr": [
+            "Programme flou",
+            "Promesses générales",
+            "Peu de preuve qualité"
+          ],
+          "en": [
+            "Vague program",
+            "Generic promises",
+            "Weak quality proof"
+          ]
+        },
+        "firstMoves": {
+          "ar": [
+            "صف البرنامج",
+            "أضف دليل المدرب",
+            "سهل التسجيل"
+          ],
+          "fr": [
+            "Décrire le programme",
+            "Ajouter preuve formateur",
+            "Simplifier inscription"
+          ],
+          "en": [
+            "Describe program",
+            "Add trainer proof",
+            "Simplify enrollment"
+          ]
+        },
+        "sources": [
+          "datareportal_morocco_digital",
+          "anapec_entrepreneuriat_autoentrepreneur"
+        ]
+      }
+    },
+    "real_estate": {
+      "title": {
+        "ar": "عقار / وكالة عقارية",
+        "fr": "Immobilier / agence",
+        "en": "Real estate / agency"
+      },
+      "tanger_tetouan_al_hoceima": {
+        "fit": "strong_competitive",
+        "fitLabel": {
+          "ar": "قوي لكن يحتاج ثقة عالية",
+          "fr": "Fort mais exige confiance",
+          "en": "Strong but trust-critical"
+        },
+        "insight": {
+          "ar": "في طنجة-تطوان-الحسيمة، العقار يستفيد من الموقع والبنية الاقتصادية، لكن قرار العميل حساس. النجاح يحتاج شفافية، صور/فيديو محترمة، معلومات موقع واضحة، ومسار اتصال سريع.",
+          "fr": "À Tanger-Tétouan-Al Hoceïma, l’immobilier bénéficie de l’emplacement et du dynamisme économique, mais la décision est sensible : transparence, visuels et contact rapide sont essentiels.",
+          "en": "In Tangier-Tetouan-Al Hoceima, real estate benefits from location and economic dynamism, but decisions are sensitive: transparency, visuals and fast contact are key."
+        },
+        "audience": {
+          "ar": [
+            "مستثمرون محليون ومغاربة العالم",
+            "عائلات تبحث عن سكن",
+            "مقاولات تبحث عن موقع تجاري",
+            "مشترون يحتاجون توجيهاً"
+          ],
+          "fr": [
+            "Investisseurs locaux/MRE",
+            "Familles cherchant logement",
+            "Entreprises cherchant local",
+            "Acheteurs nécessitant conseil"
+          ],
+          "en": [
+            "Local investors/Moroccans abroad",
+            "Families seeking housing",
+            "Businesses seeking location",
+            "Buyers needing guidance"
+          ]
+        },
+        "positioning": {
+          "ar": "تموقع حول الثقة والوضوح: معلومات كاملة، موقع، صور، ثمن تقريبي عند الإمكان، وخطوة اتصال محترفة.",
+          "fr": "Positionnement confiance/clarté : infos complètes, localisation, visuels, prix indicatif si possible et contact pro.",
+          "en": "Position around trust/clarity: complete info, location, visuals, indicative price when possible and professional contact."
+        },
+        "risks": {
+          "ar": [
+            "إعلانات ناقصة المعلومات",
+            "صور ضعيفة",
+            "تواصل بطيء أو غير احترافي"
+          ],
+          "fr": [
+            "Annonces incomplètes",
+            "Visuels faibles",
+            "Contact lent/non pro"
+          ],
+          "en": [
+            "Incomplete listings",
+            "Weak visuals",
+            "Slow/unprofessional contact"
+          ]
+        },
+        "firstMoves": {
+          "ar": [
+            "نموذج listing موحد",
+            "فيديو قصير لكل عقار مهم",
+            "فلتر واضح حسب المدينة/الثمن/النوع"
+          ],
+          "fr": [
+            "Template listing standard",
+            "Vidéo courte par bien clé",
+            "Filtres ville/prix/type"
+          ],
+          "en": [
+            "Standard listing template",
+            "Short video per key property",
+            "Clear filters by city/price/type"
+          ]
+        },
+        "sources": [
+          "investangier_regional_opportunity",
+          "region_cri_tanger_tetouan_al_hoceima",
+          "hcp_morocco_statistics",
+          "ompic_creation_company_brand"
+        ]
+      },
+      "casablanca_settat": {
+        "fit": "strong_competitive",
+        "fitLabel": {
+          "ar": "قوي ومزدحم",
+          "fr": "Fort et très concurrentiel",
+          "en": "Strong and crowded"
+        },
+        "insight": {
+          "ar": "في الدار البيضاء-سطات، العقار سوق واسع لكنه مزدحم. الوكالة أو المشروع يحتاج تخصصاً واضحاً: نوع العقار، المنطقة، الشريحة، ونظام متابعة leads قوي.",
+          "fr": "À Casablanca-Settat, l’immobilier est large mais très concurrentiel. Il faut spécialiser : type de bien, zone, segment et suivi leads solide.",
+          "en": "In Casablanca-Settat, real estate is large but crowded. Specialize by property type, zone, segment and strong lead follow-up."
+        },
+        "audience": {
+          "ar": [
+            "مشترون أول مرة",
+            "مستثمرون",
+            "مقاولات تبحث عن محلات",
+            "مغاربة العالم"
+          ],
+          "fr": [
+            "Primo-acheteurs",
+            "Investisseurs",
+            "Entreprises cherchant locaux",
+            "MRE"
+          ],
+          "en": [
+            "First-time buyers",
+            "Investors",
+            "Businesses seeking premises",
+            "Moroccans abroad"
+          ]
+        },
+        "positioning": {
+          "ar": "لا تعرض كل شيء للجميع؛ اختر segment واضحاً واجعل الثقة والمتابعة ميزتك.",
+          "fr": "Ne pas tout vendre à tout le monde ; choisir un segment clair et gagner par confiance/suivi.",
+          "en": "Do not sell everything to everyone; choose a clear segment and win through trust/follow-up."
+        },
+        "risks": {
+          "ar": [
+            "leads كثيرة وضعيفة",
+            "غياب CRM",
+            "إعلانات عامة بلا تمييز"
+          ],
+          "fr": [
+            "Beaucoup de leads faibles",
+            "Pas de CRM",
+            "Annonces génériques"
+          ],
+          "en": [
+            "Many weak leads",
+            "No CRM",
+            "Generic ads"
+          ]
+        },
+        "firstMoves": {
+          "ar": [
+            "اختر zone أو segment أول",
+            "نظام تأهيل leads",
+            "صفحة عقارات منظمة"
+          ],
+          "fr": [
+            "Choisir zone/segment",
+            "Système qualification leads",
+            "Page listings organisée"
+          ],
+          "en": [
+            "Choose a first zone/segment",
+            "Lead qualification system",
+            "Organized listings page"
+          ]
+        },
+        "sources": [
+          "casainvest_kit_accompagnement",
+          "region_cri_casablanca_settat",
+          "hcp_morocco_statistics",
+          "ompic_creation_company_brand"
+        ]
+      },
+      "default": {
+        "fit": "promising",
+        "fitLabel": {
+          "ar": "واعد إذا بُني على الثقة",
+          "fr": "Prometteur si confiance",
+          "en": "Promising if trust-led"
+        },
+        "insight": {
+          "ar": "العقار يحتاج شفافية، صور قوية، معلومات مكتملة، ومتابعة leads منظمة.",
+          "fr": "L’immobilier demande transparence, visuels forts, informations complètes et suivi leads structuré.",
+          "en": "Real estate needs transparency, strong visuals, complete information and structured lead follow-up."
+        },
+        "audience": {
+          "ar": [
+            "مشترون",
+            "مستثمرون",
+            "باحثون عن كراء/شراء"
+          ],
+          "fr": [
+            "Acheteurs",
+            "Investisseurs",
+            "Chercheurs location/achat"
+          ],
+          "en": [
+            "Buyers",
+            "Investors",
+            "Rent/buy seekers"
+          ]
+        },
+        "positioning": {
+          "ar": "تموقع حول الثقة والتخصص.",
+          "fr": "Positionnement confiance et spécialisation.",
+          "en": "Position around trust and specialization."
+        },
+        "risks": {
+          "ar": [
+            "إعلانات ناقصة",
+            "غياب CRM",
+            "ثقة ضعيفة"
+          ],
+          "fr": [
+            "Annonces incomplètes",
+            "Pas de CRM",
+            "Faible confiance"
+          ],
+          "en": [
+            "Incomplete listings",
+            "No CRM",
+            "Low trust"
+          ]
+        },
+        "firstMoves": {
+          "ar": [
+            "نظم العروض",
+            "اعرض دليلاً بصرياً",
+            "تابع leads"
+          ],
+          "fr": [
+            "Organiser offres",
+            "Montrer preuve visuelle",
+            "Suivre leads"
+          ],
+          "en": [
+            "Organize offers",
+            "Show visual proof",
+            "Follow leads"
+          ]
+        },
+        "sources": [
+          "hcp_morocco_statistics",
+          "ompic_creation_company_brand",
+          "cri_invest_platform"
+        ]
+      }
+    }
+  },
+  "informationArchitecture": {
+    "version": "02G-2",
+    "principle": {
+      "ar": "كل معلومة تظهر في الداشبورد يجب أن تخدم صاحب المشروع، تكون في مكانها، وتكون مرتبطة بمصدر عندما تكون معلومة سوقية أو مؤسساتية مهمة.",
+      "fr": "Chaque information visible dans le dashboard doit servir le porteur de projet, être placée dans la bonne section et liée à une source lorsqu’il s’agit d’un signal marché ou institutionnel important.",
+      "en": "Every dashboard insight must help the project owner, sit in the right section, and be tied to a source when it is an important market or institutional claim."
+    },
+    "clientFacingSections": [
+      {
+        "id": "snapshot",
+        "title": {
+          "ar": "ملخص المشروع",
+          "fr": "Résumé du projet",
+          "en": "Project snapshot"
+        },
+        "goal": "Show the user brief clearly before analysis.",
+        "chartRecommended": false
+      },
+      {
+        "id": "local_context",
+        "title": {
+          "ar": "السياق المحلي والجهوي",
+          "fr": "Contexte local et régional",
+          "en": "Local and regional context"
+        },
+        "goal": "Explain where the project will operate: city, region, hub distance, city role, and only valuable demographic/economic signals.",
+        "chartRecommended": true
+      },
+      {
+        "id": "market_signal",
+        "title": {
+          "ar": "إشارة السوق",
+          "fr": "Signal du marché",
+          "en": "Market signal"
+        },
+        "goal": "Summarize whether the market context supports this project type in Morocco, without entering marketing strategy.",
+        "chartRecommended": true
+      },
+      {
+        "id": "field_density",
+        "title": {
+          "ar": "كثافة المجال والمنافسة",
+          "fr": "Densité du secteur et concurrence",
+          "en": "Field density and competition"
+        },
+        "goal": "Show if the field looks crowded, open, specialized, or requiring validation.",
+        "chartRecommended": true
+      },
+      {
+        "id": "legal_support_readiness",
+        "title": {
+          "ar": "الجاهزية القانونية والدعم",
+          "fr": "Préparation juridique et accompagnement",
+          "en": "Legal and support readiness"
+        },
+        "goal": "Give first Morocco-specific orientation: possible formal route and support/accompaniment direction, without legal advice or expired programs.",
+        "chartRecommended": true
+      },
+      {
+        "id": "opportunity_decision",
+        "title": {
+          "ar": "قرار الفرصة الأولي",
+          "fr": "Décision d’opportunité initiale",
+          "en": "Initial opportunity decision"
+        },
+        "goal": "Produce a concise decision: strong, promising but validate, or needs re-positioning, with reasons.",
+        "chartRecommended": true
+      },
+      {
+        "id": "first_validation_actions",
+        "title": {
+          "ar": "أول خطوات التحقق",
+          "fr": "Premières validations",
+          "en": "First validation actions"
+        },
+        "goal": "Give 3-4 practical steps to validate the project before deeper strategy.",
+        "chartRecommended": false
+      },
+      {
+        "id": "sources_used",
+        "title": {
+          "ar": "المصادر المستخدمة",
+          "fr": "Sources utilisées",
+          "en": "Sources used"
+        },
+        "goal": "Show only sources that actually supported important information, compactly and with review date/freshness label.",
+        "chartRecommended": false
+      }
+    ],
+    "doNotShowToClient": [
+      "source_id values",
+      "fallback mode",
+      "KB registry names",
+      "raw tags with no meaning",
+      "internal scoring labels",
+      "unverified amounts, deadlines or eligibility"
+    ],
+    "sourceDisplayRule": {
+      "ar": "المصادر تظهر لدعم المعلومة، وليس كأسرار تقنية. الأرقام والمبالغ والآجال والأهلية تحتاج تحققاً مباشراً قبل اعتمادها.",
+      "fr": "Les sources soutiennent les informations sans exposer la logique technique. Chiffres, montants, délais et éligibilité nécessitent une vérification live.",
+      "en": "Sources support the information without exposing technical logic. Figures, amounts, deadlines and eligibility require live verification."
+    },
+    "stage01BlueprintAlignment": "Stage 01 sections must follow moroccoMarketStudyBlueprint.finalSections before visual layout implementation."
+  },
+  "sourceAttributionSystem": {
+    "version": "02G-2",
+    "principle": {
+      "ar": "كل معلومة سوقية أو مؤسساتية أو رقمية تظهر للعميل يجب أن تحمل مصدرها أو نوع المصدر الذي يدعمها، مع فصل المصادر عن منطق النظام الداخلي.",
+      "fr": "Chaque information marché, institutionnelle ou digitale visible par le client doit afficher la source ou le type de source qui la soutient, sans exposer la logique interne du système.",
+      "en": "Every market, institutional, or digital insight visible to the client must show the source or source type supporting it, without exposing internal system logic."
+    },
+    "sectionSourceMap": {
+      "snapshot": [
+        "ompic_creation_company_brand",
+        "hcp_morocco_statistics"
+      ],
+      "market_context": [
+        "hcp_morocco_statistics",
+        "datareportal_morocco",
+        "micepp_cri_regions_map"
+      ],
+      "opportunity": [
+        "datareportal_morocco",
+        "cri_invest_platform",
+        "regional_cri_context"
+      ],
+      "audience_positioning": [
+        "datareportal_morocco",
+        "hcp_morocco_statistics"
+      ],
+      "risk_validation": [
+        "ompic_creation_company_brand",
+        "maroc_pme_pacte_tpme",
+        "tamwilcom_financing_guarantees"
+      ],
+      "first_actions": [
+        "cri_invest_platform",
+        "ompic_creation_company_brand",
+        "maroc_pme_pacte_tpme"
+      ],
+      "sources": [
+        "all_selected_sources"
+      ]
+    },
+    "clientDisplayRules": {
+      "ar": [
+        "اعرض اسم المصدر ودوره فقط، ولا تعرض source IDs أو أسماء ملفات الداتا.",
+        "لا تعرض أرقاماً دقيقة، مبالغ، آجال أو أهلية إلا إذا كانت marked as live verified.",
+        "كل section يجب أن يحمل source strip مختصر إذا كان يحتوي claim مهم."
+      ],
+      "fr": [
+        "Afficher seulement le nom de la source et son rôle, jamais les IDs ou fichiers data.",
+        "Ne pas afficher chiffres exacts, montants, délais ou éligibilité sans vérification live.",
+        "Chaque section avec un claim important doit avoir un mini bandeau source."
+      ],
+      "en": [
+        "Show only the source name and role, never source IDs or data filenames.",
+        "Do not show exact figures, amounts, deadlines or eligibility unless live verified.",
+        "Each section with an important claim needs a compact source strip."
+      ]
+    },
+    "doNotExpose": [
+      "source_id",
+      "fallback",
+      "KB registry",
+      "internal confidence labels",
+      "raw scoring labels",
+      "raw file names",
+      "unverified exact figures"
+    ]
+  },
+  "clientFacingContentPolicy": {
+    "version": "02G-3",
+    "purpose": "Keep Stage 01 dashboard useful for the client while hiding internal implementation details.",
+    "hideFromClient": [
+      "source IDs",
+      "fallback mode",
+      "KB/registry labels",
+      "raw data file names",
+      "unverified exact figures",
+      "internal tags that do not help the project owner"
+    ],
+    "showToClient": [
+      "project-specific insight",
+      "city/region context",
+      "clear opportunity or risk status",
+      "first practical actions",
+      "readable source names and why they matter"
+    ],
+    "sourceDisplayRules": {
+      "showReadableName": true,
+      "showClientRole": true,
+      "showTrustLabel": true,
+      "hideRawId": true,
+      "avoidExactClaimsWithoutFreshCheck": true
+    },
+    "copyRules": {
+      "ar": "استعمل لغة عربية مهنية ومباشرة، بدون مصطلحات تقنية داخلية، وكل بطاقة يجب أن تقدم قيمة واضحة لصاحب المشروع.",
+      "fr": "Utiliser un français professionnel, sans logique interne visible, avec une valeur claire par carte.",
+      "en": "Use professional client-facing language, no internal implementation wording, and one clear value per card."
+    }
+  },
+  "playbookExpansion": {
+    "version": "02G-5",
+    "principle": "Playbooks are client-facing directional intelligence, not final market studies. Exact figures, eligibility and support conditions require fresh verification.",
+    "coveredExamples": [
+      {
+        "category": "agency_service",
+        "regions": [
+          "casablanca_settat",
+          "rabat_sale_kenitra",
+          "default"
+        ]
+      },
+      {
+        "category": "medical_beauty",
+        "regions": [
+          "oriental",
+          "default"
+        ]
+      },
+      {
+        "category": "cleaning_service",
+        "regions": [
+          "souss_massa",
+          "default"
+        ]
+      },
+      {
+        "category": "restaurant_food",
+        "regions": [
+          "marrakech_safi",
+          "fes_meknes",
+          "default"
+        ]
+      },
+      {
+        "category": "ecommerce",
+        "regions": [
+          "default"
+        ]
+      },
+      {
+        "category": "education_training",
+        "regions": [
+          "rabat_sale_kenitra",
+          "fes_meknes",
+          "default"
+        ]
+      },
+      {
+        "category": "real_estate",
+        "regions": [
+          "tanger_tetouan_al_hoceima",
+          "casablanca_settat",
+          "default"
+        ]
+      }
+    ],
+    "clientDisplayRule": {
+      "ar": "اعرض الفكرة العملية والمصدر الداعم، ولا تعرض أسماء داخلية أو أرقام غير مؤكدة.",
+      "fr": "Afficher l’insight utile et la source d’appui, sans noms internes ni chiffres non vérifiés.",
+      "en": "Show the useful insight and supporting source, not internal names or unverified figures."
+    }
+  },
+  "moroccoMarketStudyBlueprint": {
+    "version": "1.0.0",
+    "purpose": "Define Stage 01 as a concise Morocco-first pre-feasibility and market-readiness study, not a marketing strategy or branding plan.",
+    "northStar": {
+      "ar": "تساعد المرحلة الأولى صاحب المشروع على فهم ملاءمة فكرته داخل السوق المغربية قبل الانتقال إلى الهوية، الموقع، أو التسويق.",
+      "fr": "La première étape aide le porteur de projet à comprendre l’adéquation de son idée au marché marocain avant la marque, le site ou le marketing.",
+      "en": "Stage 01 helps the founder understand the idea’s fit in the Moroccan market before brand, website, or marketing strategy."
+    },
+    "scopeBoundary": {
+      "include": [
+        "project identity snapshot from user brief",
+        "local vs national/online scope decision",
+        "city/region administrative and economic context",
+        "high-value demographic or business signals when source-backed",
+        "field density / competition signal when reliable or clearly approximate",
+        "first legal/formality orientation for Morocco",
+        "support/accompaniment direction only when current and source-backed",
+        "opportunity fit and early validation risks",
+        "first validation actions before investment"
+      ],
+      "exclude": [
+        "ad platform strategy",
+        "content pillars or posting calendar",
+        "marketing funnel and KPI plan",
+        "ad budgets and campaign structure",
+        "brand identity details",
+        "website section architecture",
+        "creative production direction",
+        "final PDF/presentation messaging"
+      ],
+      "reason": "Avoid repeating later stages; Stage 01 should answer whether the project direction makes sense in Morocco and what must be validated first."
+    },
+    "finalSections": [
+      {
+        "id": "snapshot",
+        "title": {
+          "ar": "ملخص المشروع",
+          "fr": "Résumé du projet",
+          "en": "Project snapshot"
+        },
+        "goal": "Show the user brief clearly before analysis.",
+        "dataNeeded": [
+          "projectName",
+          "category",
+          "subcategory",
+          "regionLabel",
+          "cityLabel",
+          "marketLabel",
+          "language",
+          "localOrNationalScope"
+        ],
+        "sourceNeed": "none_user_input",
+        "chartRecommended": false,
+        "avoid": [
+          "external claims",
+          "strategy advice"
+        ]
+      },
+      {
+        "id": "local_context",
+        "title": {
+          "ar": "السياق المحلي والجهوي",
+          "fr": "Contexte local et régional",
+          "en": "Local and regional context"
+        },
+        "goal": "Explain where the project will operate: city, region, hub distance, city role, and only valuable demographic/economic signals.",
+        "dataNeeded": [
+          "region profile",
+          "city profile",
+          "hub distance",
+          "population when available",
+          "city economic role",
+          "source freshness"
+        ],
+        "sourceNeed": "required_for_population_or_official_context",
+        "preferredSources": [
+          "HCP/RGPH",
+          "regional CRI/CasaInvest/Invest portals"
+        ],
+        "chartRecommended": true,
+        "chartTypes": [
+          "compact metric cards",
+          "small gauge for local signal",
+          "mini comparison bar if several signals exist"
+        ],
+        "avoid": [
+          "generic city praise",
+          "unsupported numeric claims"
+        ]
+      },
+      {
+        "id": "market_signal",
+        "title": {
+          "ar": "إشارة السوق",
+          "fr": "Signal du marché",
+          "en": "Market signal"
+        },
+        "goal": "Summarize whether the market context supports this project type in Morocco, without entering marketing strategy.",
+        "dataNeeded": [
+          "category fit",
+          "region fit",
+          "city fit",
+          "local/national scope",
+          "business activity signal if available"
+        ],
+        "sourceNeed": "required_for_numeric_or_institutional_claims",
+        "preferredSources": [
+          "HCP",
+          "OMPIC",
+          "CRI",
+          "DataReportal when digital signal is national"
+        ],
+        "chartRecommended": true,
+        "chartTypes": [
+          "bar signal: demand/context, competition, scalability, starting complexity"
+        ],
+        "avoid": [
+          "channels",
+          "ads",
+          "funnels",
+          "budget"
+        ]
+      },
+      {
+        "id": "field_density",
+        "title": {
+          "ar": "كثافة المجال والمنافسة",
+          "fr": "Densité du secteur et concurrence",
+          "en": "Field density and competition"
+        },
+        "goal": "Show if the field looks crowded, open, specialized, or requiring validation.",
+        "dataNeeded": [
+          "official business creation indicators if available",
+          "directory/maps estimate if curated",
+          "category risk level",
+          "city competitiveness"
+        ],
+        "sourceNeed": "required_for_counts; estimate_label_required_for_directory_or_maps_data",
+        "preferredSources": [
+          "OMPIC",
+          "credible directories",
+          "curated manual audit notes"
+        ],
+        "chartRecommended": true,
+        "chartTypes": [
+          "donut or gauge for competition pressure",
+          "small bar for low/medium/high density"
+        ],
+        "avoid": [
+          "pretending Google Maps estimates are official",
+          "exact competitor counts without date/source"
+        ]
+      },
+      {
+        "id": "legal_support_readiness",
+        "title": {
+          "ar": "الجاهزية القانونية والدعم",
+          "fr": "Préparation juridique et accompagnement",
+          "en": "Legal and support readiness"
+        },
+        "goal": "Give first Morocco-specific orientation: possible formal route and support/accompaniment direction, without legal advice or expired programs.",
+        "dataNeeded": [
+          "possible legal form orientation",
+          "name/readiness",
+          "current support institution match",
+          "fresh-check requirement"
+        ],
+        "sourceNeed": "required_for_programs_eligibility_legal_direction",
+        "preferredSources": [
+          "OMPIC",
+          "CRI-Invest",
+          "Maroc PME",
+          "TAMWILCOM",
+          "ANAPEC where relevant"
+        ],
+        "chartRecommended": true,
+        "chartTypes": [
+          "readiness radar or checklist meter"
+        ],
+        "avoid": [
+          "expired programs",
+          "exact grant amounts/deadlines without fresh verification",
+          "legal certainty"
+        ]
+      },
+      {
+        "id": "opportunity_decision",
+        "title": {
+          "ar": "قرار الفرصة الأولي",
+          "fr": "Décision d’opportunité initiale",
+          "en": "Initial opportunity decision"
+        },
+        "goal": "Produce a concise decision: strong, promising but validate, or needs re-positioning, with reasons.",
+        "dataNeeded": [
+          "local context",
+          "market signal",
+          "field density",
+          "legal/support readiness",
+          "project category"
+        ],
+        "sourceNeed": "not_for_reasoned_synthesis_unless_repeating_factual_claims",
+        "chartRecommended": true,
+        "chartTypes": [
+          "fit score gauge",
+          "decision capsule"
+        ],
+        "avoid": [
+          "overpromising success",
+          "saying impossible definitively"
+        ]
+      },
+      {
+        "id": "first_validation_actions",
+        "title": {
+          "ar": "أول خطوات التحقق",
+          "fr": "Premières validations",
+          "en": "First validation actions"
+        },
+        "goal": "Give 3-4 practical steps to validate the project before deeper strategy.",
+        "dataNeeded": [
+          "risk items",
+          "scope",
+          "category",
+          "city/region constraints"
+        ],
+        "sourceNeed": "none_unless_action_mentions_specific_public_program_or_legal_step",
+        "chartRecommended": false,
+        "avoid": [
+          "campaign plans",
+          "content calendars",
+          "budgets"
+        ]
+      },
+      {
+        "id": "sources_used",
+        "title": {
+          "ar": "المصادر المستخدمة",
+          "fr": "Sources utilisées",
+          "en": "Sources used"
+        },
+        "goal": "Show only sources that actually supported important information, compactly and with review date/freshness label.",
+        "dataNeeded": [
+          "source name",
+          "role",
+          "trust label",
+          "last reviewed date",
+          "freshness rule",
+          "claim type supported"
+        ],
+        "sourceNeed": "always_compact",
+        "chartRecommended": false,
+        "avoid": [
+          "large source wall",
+          "repeated source cards",
+          "technical IDs",
+          "raw URLs in client view unless link UI exists"
+        ]
+      }
+    ],
+    "claimPolicy": {
+      "mustHaveSource": [
+        "population or demographic number",
+        "administrative classification or official regional statement",
+        "enterprise creation number or business registry statistic",
+        "support program availability, eligibility, amount, deadline, or institution role",
+        "legal/formality direction",
+        "digital adoption statistic",
+        "competitor count or field density estimate"
+      ],
+      "canBeReasonedWithoutInlineSource": [
+        "strategic interpretation from multiple sourced/context signals",
+        "first validation action based on project category",
+        "positioning risk phrased as advice, not fact",
+        "local/national scope recommendation when based on project type and city context"
+      ],
+      "approximateLanguage": {
+        "ar": [
+          "تقريباً",
+          "مؤشر تقديري",
+          "حسب آخر مراجعة متاحة"
+        ],
+        "fr": [
+          "environ",
+          "indicateur estimatif",
+          "selon la dernière revue disponible"
+        ],
+        "en": [
+          "approximately",
+          "estimated signal",
+          "based on the latest available review"
+        ]
+      },
+      "freshnessRule": "Every source-backed card should carry a lastReviewed/freshness field internally. Client view shows the date only for statistical, program, or estimate-based claims where recency matters."
+    },
+    "chartPolicy": {
+      "principle": "Use charts only when visualization improves decision-making. Charts must be fed by explicit data values or documented scoring logic, never decorative numbers.",
+      "recommendedLibraries": [
+        "Recharts for React dashboard",
+        "CSS/SVG microcharts for ultra-light components when possible"
+      ],
+      "performanceRules": [
+        "animate once on section entry only",
+        "avoid heavy 3D or continuous animation",
+        "prefer small SVG charts and memoized React components",
+        "respect reduced-motion preferences",
+        "keep labels multilingual and RTL-safe"
+      ],
+      "chartByClaimType": {
+        "fit_score": "gauge_or_donut",
+        "market_signals": "bar_chart",
+        "readiness": "radar_or_checklist_meter",
+        "competition_density": "donut_or_pressure_meter",
+        "source_confidence": "small confidence badge/meter",
+        "population_or_demographic": "metric_card_with_source_or_small_bar_when_comparing"
+      },
+      "doNotChart": [
+        "long textual reasoning",
+        "legal disclaimers",
+        "source descriptions",
+        "actions that are better as checklist"
+      ],
+      "chartDataModelFile": "stages/concept-chart-model.json",
+      "status": "model_ready_ui_pending"
+    },
+    "moroccoOnlyPolicy": {
+      "principle": "Stage 01 must focus on Morocco only unless the user explicitly selects an international project scope in a future product version.",
+      "allowedContexts": [
+        "Moroccan national market",
+        "Moroccan regions",
+        "Moroccan cities",
+        "Moroccan institutions",
+        "Moroccan legal/support paths",
+        "Morocco digital adoption indicators"
+      ],
+      "blockedContexts": [
+        "Tunisia/Algeria/EU/USA market assumptions",
+        "foreign legal structures",
+        "foreign benchmarks unless explicitly labelled as inspiration and not used for Moroccan decisions"
+      ]
+    },
+    "localOrNationalScope": {
+      "values": [
+        "local_city",
+        "regional",
+        "national_morocco",
+        "online_national"
+      ],
+      "displayRule": "Show whether the project should start city-first, region-first, or Morocco-wide/online. This is an early decision signal, not a marketing strategy.",
+      "examples": {
+        "local_city": "cleaning service, restaurant, clinic, beauty center, local repair service",
+        "regional": "real estate service, logistics support, tourism service, regional training center",
+        "national_morocco": "e-commerce, digital service, SaaS, online education",
+        "online_national": "marketing agency, consulting, digital products, remote services"
+      }
+    },
+    "dashboardQualityRules": [
+      "No empty placeholder sections in Stage 01.",
+      "No repeated source blocks under every card.",
+      "Use source chips only for important factual claims.",
+      "Keep final Sources Used compact and deduplicated.",
+      "Do not repeat marketing strategy content; save it for Stage 04.",
+      "Every section should answer one decision question for the founder.",
+      "Arabic output must be fully Arabic and RTL-safe; French and English must stay LTR."
+    ],
+    "evidenceAndFreshness": {
+      "sourceFile": "sources/stage-01-evidence-freshness.json",
+      "rules": [
+        "Every important factual claim must map to a claim family.",
+        "Client-facing source display must show readable name, role, trust and last reviewed/freshness label.",
+        "Approximate or sampled data must be labelled as approximate and include collection/review date.",
+        "Do not show source chips for every idea; show them only where evidence supports the claim."
+      ],
+      "chartDataRule": "Charts can only use values from evidence-backed data or clearly labelled approximate/calculated scores."
+    }
+  },
+  "stage01NextUpgradeRoadmap": [
+    {
+      "id": "02I-2",
+      "name": "Evidence & Freshness Data Upgrade",
+      "goal": "Add review dates, freshness labels, source-to-claim types, and richer Morocco-specific official/credible data fields."
+    },
+    {
+      "id": "02I-4",
+      "name": "Premium Charts UI",
+      "goal": "Add lightweight animated Recharts/SVG visualizations in Stage 01 only."
+    },
+    {
+      "id": "02I-5",
+      "name": "Client-Facing Source Placement Rules",
+      "goal": "Deduplicate sources and show them only where claims need evidence, with compact final source list."
+    },
+    {
+      "id": "02I-6",
+      "name": "Moroccan Study Dashboard Rebuild",
+      "goal": "Rebuild Stage 01 layout around the final Moroccan market study blueprint with no empty space."
+    },
+    {
+      "id": "02I-3",
+      "name": "Stage 01 Chart Data Model",
+      "status": "done",
+      "summary": "Defined chart types, scoring contracts, section chart mapping, source requirements and performance rules before UI implementation."
+    }
+  ],
+  "evidenceFreshnessSystem": {
+    "version": "02I-2",
+    "sourceFile": "sources/stage-01-evidence-freshness.json",
+    "purpose": {
+      "ar": "تنظيم المصادر والتواريخ وحدود الثقة لكل معلومة مهمة داخل دراسة السوق المغربية في المرحلة الأولى.",
+      "fr": "Organiser les sources, dates et limites de confiance pour chaque information importante de l’étude marocaine de l’étape 01.",
+      "en": "Organize sources, dates and confidence limits for each important claim in the Moroccan Stage 01 study."
+    },
+    "claimRules": {
+      "sourceMandatoryFor": [
+        "population/local demographic figures",
+        "business creation/field density figures",
+        "support programs",
+        "legal/formality guidance",
+        "regional investment procedures",
+        "digital adoption figures"
+      ],
+      "sourceOptionalFor": [
+        "client-provided project snapshot",
+        "pure strategic positioning advice",
+        "first validation ideas without factual claims"
+      ],
+      "exactDynamicDataPolicy": "Amounts, deadlines, eligibility, active program status and exact competitor counts must be live-verified before being displayed as exact; otherwise display approximate/directional language."
+    },
+    "clientDisplay": {
+      "ar": "اعرض المصدر عندما تدعم المعلومة رقماً أو إجراءً أو برنامجاً أو سياقاً رسمياً. لا تكرر المصدر في النصوص الاستشارية العامة.",
+      "fr": "Afficher la source quand elle soutient un chiffre, une procédure, un programme ou un contexte officiel. Ne pas répéter la source pour les conseils généraux.",
+      "en": "Show a source when it supports a figure, procedure, program or official context. Do not repeat sources for general advisory text."
+    }
+  },
+  "chartDataModel": {
+    "version": "1.0.0",
+    "sourceFile": "stages/concept-chart-model.json",
+    "purpose": {
+      "ar": "تحويل معطيات دراسة السوق المغربية إلى مبيانات خفيفة عند توفر بيانات أو درجات محسوبة بوضوح.",
+      "fr": "Transformer les données d’étude du marché marocain en graphiques légers quand les données ou scores sont clairement disponibles.",
+      "en": "Transform Morocco market-study data into lightweight charts when data or scores are clearly available."
+    },
+    "rules": {
+      "rendererOwnsDesign": "The React renderer decides exact chart layout and animation; this file only defines chart-ready data contracts.",
+      "noDecorativeNumbers": "If Namaa cannot compute or source a value, show a text insight instead of a fake chart.",
+      "sourceBeforeChart": "Any chart representing official numbers or institutional claims must expose readable source name and review date near the chart.",
+      "reducedMotion": "Charts must respect prefers-reduced-motion and animate once only.",
+      "rtlSafe": "Arabic chart labels must remain RTL-safe and concise."
+    },
+    "sectionChartMap": {
+      "project_snapshot": {
+        "primary": "metric_card",
+        "secondary": null,
+        "requiresSource": false
+      },
+      "local_regional_context": {
+        "primary": "metric_card",
+        "secondary": "signal_bar",
+        "requiresSource": true
+      },
+      "market_signal": {
+        "primary": "signal_bar",
+        "secondary": "donut_gauge",
+        "requiresSource": true
+      },
+      "field_density_competition": {
+        "primary": "pressure_meter",
+        "secondary": "signal_bar",
+        "requiresSource": true,
+        "approximateLabelRequired": true
+      },
+      "legal_support_readiness": {
+        "primary": "checklist_meter",
+        "secondary": "readiness_radar",
+        "requiresSource": true
+      },
+      "initial_opportunity_decision": {
+        "primary": "donut_gauge",
+        "secondary": "signal_bar",
+        "requiresSource": false
+      },
+      "first_validation_actions": {
+        "primary": "checklist_meter",
+        "secondary": null,
+        "requiresSource": false
+      },
+      "sources_used": {
+        "primary": "source_confidence_cards",
+        "secondary": null,
+        "requiresSource": false
+      }
+    },
+    "nextImplementation": "02I-4 Stage 01 Chart Renderer UI"
+  },
+  "chartUiImplementation": {
+    "upgrade": "02I-4",
+    "status": "implemented_for_stage01_dashboard",
+    "rules": [
+      "Render charts only from chartPlan values",
+      "Use lightweight SVG/CSS microcharts",
+      "Respect Arabic RTL labels",
+      "Do not show decorative charts without data"
+    ]
+  },
+  "sourcePlacementRules": {
+    "version": "02I-5",
+    "purpose": {
+      "ar": "منع تكرار المصادر داخل المرحلة الأولى وإظهار المصدر فقط عندما يدعم رقماً أو سياقاً رسمياً أو إجراءً أو برنامج دعم أو تقديراً للمنافسة.",
+      "fr": "Éviter la répétition des sources dans l’étape 01 et afficher une source uniquement lorsqu’elle soutient un chiffre, un contexte officiel, une procédure, un programme d’appui ou une estimation de concurrence.",
+      "en": "Avoid repeated sources in Stage 01 and show a source only when it supports a figure, official context, procedure, support program, or competition estimate."
+    },
+    "showSourceWhenClaimTypeIs": [
+      "population_or_demographic_figure",
+      "regional_or_city_official_context",
+      "company_creation_or_business_density_figure",
+      "legal_or_formality_guidance",
+      "support_program_or_accompaniment",
+      "digital_adoption_indicator",
+      "competition_or_field_density_estimate"
+    ],
+    "doNotShowSourceFor": [
+      "client_provided_project_name",
+      "client_provided_category_or_language",
+      "pure_positioning_advice",
+      "first_validation_actions_without_factual_claims",
+      "general strategic wording"
+    ],
+    "sectionPolicy": {
+      "snapshot": {
+        "showInlineSources": false
+      },
+      "context": {
+        "showInlineSources": true,
+        "maxInlineSources": 2
+      },
+      "opportunity": {
+        "showInlineSources": true,
+        "maxInlineSources": 2
+      },
+      "audience": {
+        "showInlineSources": false
+      },
+      "risks": {
+        "showInlineSources": true,
+        "maxInlineSources": 2
+      },
+      "actions": {
+        "showInlineSources": true,
+        "maxInlineSources": 2
+      },
+      "sources": {
+        "showInlineSources": true,
+        "maxSourceCards": 5
+      }
+    },
+    "clientCopy": {
+      "ar": "تظهر المصادر فقط بجانب المعلومة التي تحتاج دليلاً: رقم، سياق رسمي، إجراء، دعم، أو تقدير منافسة. أما النصائح الاستشارية فلا نكرر تحتها المصادر.",
+      "fr": "Les sources apparaissent seulement près des informations qui exigent une preuve : chiffre, contexte officiel, procédure, appui ou estimation de concurrence. Les conseils stratégiques ne répètent pas les sources.",
+      "en": "Sources appear only near information that needs evidence: figures, official context, procedures, support, or competition estimates. Advisory guidance does not repeat sources."
+    }
+  },
+  "moroccoStudyDashboardRebuild": {
+    "version": "02I-6",
+    "purpose": "Rebuild Stage 01 as a client-facing Moroccan pre-feasibility dashboard with clear sections, compact evidence, and useful microcharts.",
+    "sections": [
+      "Project Snapshot & Scope",
+      "City & Region Context",
+      "Market Signal",
+      "Field Density & Competition",
+      "Legal & Support Readiness",
+      "Initial Decision & Validation Actions",
+      "Compact Sources Used"
+    ],
+    "uiRules": [
+      "no empty placeholder cards",
+      "charts only when chartPlan has scoring data",
+      "sources only near factual/institutional claims",
+      "no marketing strategy content in Stage 01"
+    ]
+  },
+  "executiveDashboardPolish": {
+    "version": "02I-7",
+    "purpose": "Compress Stage 01 into a client-facing executive market-readiness dashboard with fewer sections, stronger visual hierarchy, compact source placement, and no decorative empty space.",
+    "displayBlocks": [
+      "Decision Snapshot",
+      "Market Reality",
+      "Readiness & Risk",
+      "Validation Plan + Compact Sources"
+    ],
+    "rules": [
+      "Do not add more text to fill space; reorganize cards first.",
+      "Show inline sources only for factual, institutional, legal, support, digital, demographic, or competition-density claims.",
+      "Keep final sources compact and list only sources used in visible output.",
+      "Use microcharts as decision aids, not decorative large charts.",
+      "Prioritize a balanced two-column desktop layout, with RTL-safe Arabic typography."
+    ]
+  },
+  "moroccoDataDepthUpgrade": {
+    "version": "02I-8",
+    "purpose": "Adds a compact Morocco-only factual layer to Stage 01: reviewed national facts, field-density policy, legal-start direction, and source-date rules.",
+    "dataFile": "assets/data/namaa-kb/stages/concept-morocco-data-depth.json",
+    "dashboardRules": {
+      "showFewFactsOnly": true,
+      "maxFactsPerSection": 4,
+      "numericClaimsNeedReviewedSource": true,
+      "competitionCountsAreApproximateUnlessOfficial": true,
+      "doNotRepeatMarketingStrategy": true,
+      "clientLanguage": "All fact labels must follow selected AR/FR/EN language."
+    }
+  },
+  "finalDashboardVisualSpec": {
+    "version": "02J-1",
+    "sourceFile": "stages/concept-dashboard-visual-spec.json",
+    "lockedStatus": "approved_direction_for_next_implementation",
+    "purpose": "Lock the approved final Stage 01 dashboard organization before rebuilding the UI.",
+    "displayModel": [
+      "Top decision band",
+      "Quick metric strip",
+      "Two-column executive grid: market evidence + decision/readiness",
+      "Compact sources footer"
+    ],
+    "implementationBoundary": "This upgrade locks the specification only; the visual rebuild starts in 02J-2/02J-3."
+  },
+  "dashboardImplementation": {
+    "upgrade02J2": {
+      "name": "Stage 01 Final Executive Layout System",
+      "status": "implemented",
+      "scope": "React Stage 01 renderer only",
+      "layout": [
+        "top decision band",
+        "metric strip",
+        "two-column executive grid",
+        "compact sources footer"
+      ],
+      "clientPromise": "organize Morocco market study data into a premium client-facing dashboard"
+    }
+  },
+  "finalLayoutPolish": {
+    "upgrade": "02J-3",
+    "name": "Stage 01 Arabic RTL Visual Polish",
+    "scope": "Visual organization, RTL readability, metric density, compact source footer, microchart alignment, and executive card rhythm for the dedicated Stage 01 renderer.",
+    "rules": [
+      "Keep the top decision band readable within the first viewport.",
+      "Keep Market Evidence and Decision & Readiness as two balanced desktop columns.",
+      "Use charts only as compact decision widgets and avoid decorative large graphs.",
+      "Arabic RTL must keep clear line-height, zero forced Latin letter-spacing, and balanced tag wrapping.",
+      "Sources remain compact and should not dominate the report."
+    ]
+  },
+  "finalDashboardQA": {
+    "upgrade": "02J-4",
+    "purpose": "Validate the final Stage 01 executive dashboard layout using real project scenarios before continuing to other stages.",
+    "validatedPrinciples": [
+      "top decision band",
+      "quick metric strip",
+      "two-column evidence vs decision grid",
+      "compact sources footer",
+      "language-specific output",
+      "no internal system labels",
+      "chart-backed indicators"
+    ]
+  }
+}

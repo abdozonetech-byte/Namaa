@@ -1,0 +1,228 @@
+{
+  "version": "4.3.0",
+  "system": "Namaa Offline Knowledge Base",
+  "purpose": "Local fallback and context packs for Namaa Factory stages. Gemini can enhance this data, but Namaa can still produce organized outputs when AI is unavailable.",
+  "languages": [
+    "ar",
+    "fr",
+    "en"
+  ],
+  "defaultLanguage": "fr",
+  "stageOrder": [
+    "concept",
+    "brand",
+    "website",
+    "marketing",
+    "creative",
+    "pdf"
+  ],
+  "shared": [
+    {
+      "id": "businessRules",
+      "path": "shared/business-rules.json"
+    },
+    {
+      "id": "moroccoMarketInsights",
+      "path": "shared/morocco-market-insights.json"
+    },
+    {
+      "id": "categories",
+      "path": "shared/categories.json"
+    }
+  ],
+  "stages": {
+    "concept": "stages/concept.json",
+    "brand": "stages/brand.json",
+    "website": {
+      "path": "stages/website.json",
+      "version": "1.4.0",
+      "lastUpgrade": "04D Stage 03 Website Preview QA with Real Projects"
+    },
+    "marketing": {
+      "path": "stages/marketing.json",
+      "version": "1.2.0",
+      "lastUpgrade": "05B Stage 04 Marketing Strategy Dashboard Renderer"
+    },
+    "creative": "stages/creative.json",
+    "pdf": "stages/pdf.json",
+    "conceptChartModel": "stages/concept-chart-model.json",
+    "conceptDataDepth": {
+      "path": "stages/concept-morocco-data-depth.json",
+      "version": "1.0.0",
+      "upgrade": "02I-8",
+      "purpose": "High-value Morocco-only factual layer for Stage 01 dashboard facts, source dates, field density policy, and legal-start signals."
+    },
+    "conceptDashboardVisualSpec": {
+      "path": "stages/concept-dashboard-visual-spec.json",
+      "version": "02J-1",
+      "upgrade": "02J-1",
+      "purpose": "Locked final visual specification for the Stage 01 executive Morocco market-study dashboard."
+    },
+    "websiteRenderer": {
+      "path": "stages/website.json",
+      "version": "1.2.0",
+      "upgrade": "04B",
+      "purpose": "Client-facing Stage 03 Website Preview dashboard renderer with desktop/mobile preview, architecture, trust/conversion, SEO basis, and risks."
+    }
+  },
+  "rules": {
+    "designOwner": "Renderer controls UI/UX. Knowledge base provides content only.",
+    "aiRole": "Gemini enhances and adapts. Offline fallback remains usable without Gemini.",
+    "contentStyle": "premium, concise, practical, Morocco-aware, no fake statistics",
+    "privacy": "Do not store secrets, API keys, or private client data in this public offline KB.",
+    "sourcePolicy": "Important Stage 01 factual claims must be mapped to curated source ids. Dynamic funding, eligibility, and deadlines require live verification before exact claims.",
+    "stage01KnowledgeCards": "Stage 01 fallback and Gemini context must use curated knowledge cards, source policies, category profiles, and city signals from stages/concept.json.",
+    "stage01RegionalIntelligence": "Stage 01 can use Morocco region profiles from geo/morocco-regions.json to ground regional opportunity, risk, and support direction before city-level intelligence is added.",
+    "stage01CityIntelligence": "Stage 01 can use geo/morocco-cities.json to match selected city, province/prefecture, region, local opportunity tags, careful project tags, and source policy. City claims remain directional; exact population/program/competition details require live verification.",
+    "stage01SourceMapping": "Stage 01 can separate national, regional, city, and category source scopes using sources/stage-01-national-regional-source-map.json. Important factual claims must stay source-aware and fresh-check-gated.",
+    "stage01LocationAgent": "Stage 01 fallback and Gemini context should use selected popup region/city labels and IDs to create local-fit, regional-opportunity, risk/validation, and source-basis cards.",
+    "stage01MoroccoMarketStudyBlueprint": "Stage 01 is now governed by stages/concept.json moroccoMarketStudyBlueprint: Morocco-only pre-feasibility, sourced high-value claims, compact source display, and chart-ready planning without mixing Stage 04 marketing strategy.",
+    "stage01EvidenceFreshness": "Stage 01 must use sources/stage-01-evidence-freshness.json to decide which claims require sources, freshness labels, and live verification.",
+    "stage01ChartDataModel": "Stage 01 uses stages/concept-chart-model.json to decide when a chart is allowed, what values are required, and how chart-ready scores must remain source-aware and client-safe.",
+    "stage01SourcePlacementRules": "Stage 01 only displays inline source chips for factual/institutional/statistical/legal/support claims; advisory text does not repeat sources.",
+    "stage01DashboardVisualSpec": "Stage 01 visual implementation must follow stages/concept-dashboard-visual-spec.json: decision band, metric strip, two-column evidence/decision grid, compact source footer, and no internal client-facing terms.",
+    "stage02PremiumVisualSystem": "Stage 02 Brand Identity should present brand strategy and visual system as a premium client-facing dashboard with logo direction concepts, palette roles, applications, and clear non-final-logo wording.",
+    "stage04MarketingStrategyFoundation": "Stage 04 should use stages/marketing.json to build a Morocco-aware first go-to-market system without repeating Stage 01 market study, Stage 02 brand identity, or Stage 03 website architecture.",
+    "stage04MarketingDashboardRenderer": "Stage 04 now has a dedicated React dashboard renderer for launch snapshot, channel priority, funnel path, message/offer testing, content pillars, KPIs, and marketing risk controls."
+  },
+  "sources": {
+    "concept": "sources/stage-01-source-registry.json",
+    "conceptEvidenceFreshness": "sources/stage-01-evidence-freshness.json"
+  },
+  "lastUpgrade": "05B Stage 04 Marketing Strategy Dashboard Renderer",
+  "geo": {
+    "regions": "geo/morocco-regions.json",
+    "cities": "geo/morocco-cities.json",
+    "distancePolicy": "Approximate road distances from each region hub are stored in morocco-cities.json for popup orientation; exact routing needs live verification."
+  },
+  "sourceMaps": {
+    "conceptNationalRegional": "sources/stage-01-national-regional-source-map.json"
+  },
+  "upgrades": [
+    {
+      "id": "02G-1",
+      "name": "Stage 01 Information Architecture",
+      "scope": "Define client-facing Stage 01 sections and data-to-dashboard slots without changing other stages.",
+      "date": "2026-05-20"
+    },
+    {
+      "id": "02I-6",
+      "name": "Stage 01 Moroccan Study Dashboard Rebuild",
+      "scope": "Rebuild Stage 01 as a Morocco market-readiness dashboard with compact microcharts and client-facing sources.",
+      "date": "2026-05-20"
+    },
+    {
+      "id": "02I-7",
+      "name": "Stage 01 Layout Compression & Executive Dashboard Polish",
+      "scope": "dashboard-stage01-layout",
+      "status": "done"
+    },
+    {
+      "id": "05A",
+      "name": "Stage 04 Marketing Strategy Knowledge Foundation",
+      "scope": "Strengthen marketing.json with funnel/channel/KPI/category profiles for Morocco-aware client-facing strategy outputs.",
+      "date": "2026-05-20"
+    },
+    {
+      "id": "05B",
+      "name": "Stage 04 Marketing Strategy Dashboard Renderer",
+      "scope": "Render Stage 04 marketing strategy as a client-facing dashboard using marketing.json category/channel/funnel data.",
+      "date": "2026-05-20"
+    }
+  ],
+  "features": {
+    "stage01SourceAttribution": "02G-2"
+  },
+  "updates": [
+    {
+      "id": "02G-5",
+      "date": "2026-05-20",
+      "summary": "Expanded Stage 01 live insight playbooks for high-priority Moroccan project/category/region scenarios."
+    },
+    {
+      "id": "02I-2",
+      "date": "2026-05-20",
+      "summary": "Added claim-family evidence rules, freshness metadata, source review dates and client-safe source display fields for Stage 01."
+    },
+    {
+      "id": "02I-3",
+      "date": "2026-05-20",
+      "summary": "Added Stage 01 chart data model, scoring contracts and section chart mapping. Visual chart renderer is intentionally deferred to the next upgrade."
+    },
+    {
+      "upgrade": "02J-2",
+      "name": "Stage 01 Final Executive Layout System",
+      "date": "2026-05-20",
+      "scope": "Stage 01 React dashboard renderer only",
+      "status": "implemented"
+    },
+    {
+      "upgrade": "04A",
+      "name": "Stage 03 Website Preview Knowledge Foundation",
+      "date": "2026-05-20",
+      "scope": "Stage 03 offline website strategy data only",
+      "status": "implemented"
+    },
+    {
+      "id": "05B",
+      "date": "2026-05-20",
+      "summary": "Added Stage 04 Marketing Strategy React renderer and CSS using the Morocco-aware marketing knowledge foundation."
+    }
+  ],
+  "dashboard": {
+    "stage01ChartsUi": "dashboard-react/src/styles/dashboard-stage01-charts-v02i4.css",
+    "stage01FinalLayout": {
+      "version": "02J-2",
+      "renderer": "Stage01ExecutiveDashboard.jsx",
+      "css": "dashboard-stage01-final-layout-v02j2.css",
+      "layout": [
+        "decision band",
+        "metric strip",
+        "two-column grid",
+        "compact sources footer"
+      ]
+    }
+  },
+  "ui": {
+    "stage01FinalPolish": "dashboard-stage01-final-polish-v02j3.css"
+  },
+  "lastUpgradeSummary": "Started Stage 03 Website Preview with a website strategy knowledge foundation: archetypes, category profiles, section roles, device preview rules, trust/conversion and SEO basis.",
+  "qa": {
+    "stage01ExecutiveDashboard": "docs/qa/upgrade-02j4-stage01-executive-dashboard-qa-report.json"
+  },
+  "stageMetadata": {
+    "brand": {
+      "version": "1.1.0",
+      "upgrade": "03A",
+      "purpose": "Stage 02 offline brand identity knowledge foundation with category profiles, archetypes, palette roles, logo direction and mockup guidance."
+    },
+    "website": {
+      "version": "1.1.0",
+      "upgrade": "04A",
+      "purpose": "Stage 03 website preview knowledge foundation with Morocco-aware website archetypes, section architecture, device preview, trust/conversion and SEO guidance."
+    }
+  },
+  "renderers": {
+    "brand": "stage02_brand_dashboard_v03b",
+    "marketing": {
+      "id": "Stage04MarketingDashboard",
+      "version": "05B",
+      "status": "implemented"
+    }
+  },
+  "stageUpgrades": {
+    "brandMockupStudio": {
+      "path": "stages/brand.json",
+      "version": "1.4.0",
+      "upgrade": "03D",
+      "purpose": "Stage 02 logo direction studio and realistic lightweight application mockup system."
+    }
+  },
+  "qualityAssurance": {
+    "stage02BrandIdentity": {
+      "upgrade": "03E",
+      "path": "docs/qa/upgrade-03e-stage02-brand-qa-report.json",
+      "purpose": "Stage 02 real-project brand output validation after premium logo/mockup studio."
+    }
+  }
+}

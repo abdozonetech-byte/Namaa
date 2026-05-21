@@ -1,0 +1,12 @@
+{
+  "upgrade": "02C-6 Region/City Flow Real Examples QA",
+  "passed": true,
+  "checkedAt": "2026-05-20T14:30:23.981Z",
+  "regions": 12,
+  "cities": 92,
+  "scenarios": [
+    "Arabic beauty clinic in Oujda",
+    "French cleaning service in Agadir",
+    "English national online ecommerce project"
+  ]
+}

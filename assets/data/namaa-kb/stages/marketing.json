@@ -1,0 +1,916 @@
+{
+  "version": "1.2.0",
+  "lastUpgrade": "05B Stage 04 Marketing Strategy Dashboard Renderer",
+  "name": {
+    "ar": "استراتيجية التسويق",
+    "fr": "Stratégie marketing",
+    "en": "Marketing Strategy"
+  },
+  "purpose": "Define a focused Morocco-aware marketing direction after the project concept, brand identity, and website preview stages are clear.",
+  "stageBoundary": {
+    "role": "Stage 04 turns the validated project direction into a first go-to-market system. It should not repeat Stage 01 market study, Stage 02 visual identity, or Stage 03 website architecture.",
+    "include": [
+      "funnel direction",
+      "channel priority",
+      "offer/message testing",
+      "lead path",
+      "campaign angles",
+      "content pillars",
+      "first KPIs",
+      "budget logic",
+      "validation rhythm"
+    ],
+    "exclude": [
+      "official market feasibility facts already covered in Stage 01",
+      "logo design and visual identity decisions from Stage 02",
+      "full website sections and SEO architecture from Stage 03",
+      "final ad creatives from Stage 05",
+      "PDF export layout from Stage 06"
+    ],
+    "clientTone": "strategic, practical, concise, Morocco-focused, no fake performance promises"
+  },
+  "marketingBlueprint": {
+    "sections": [
+      {
+        "id": "strategy_snapshot",
+        "labels": {
+          "ar": "ملخص استراتيجية الإطلاق",
+          "fr": "Résumé de lancement",
+          "en": "Launch strategy snapshot"
+        },
+        "purpose": "Give the client a fast decision on how marketing should start."
+      },
+      {
+        "id": "funnel_path",
+        "labels": {
+          "ar": "مسار التحويل الأول",
+          "fr": "Premier parcours de conversion",
+          "en": "First conversion path"
+        },
+        "purpose": "Define awareness to lead/contact path without overbuilding."
+      },
+      {
+        "id": "channel_priority",
+        "labels": {
+          "ar": "أولوية القنوات",
+          "fr": "Priorité des canaux",
+          "en": "Channel priority"
+        },
+        "purpose": "Choose first test channels by category and Moroccan buyer behavior."
+      },
+      {
+        "id": "message_offer_test",
+        "labels": {
+          "ar": "اختبار الرسالة والعرض",
+          "fr": "Test du message et de l’offre",
+          "en": "Message and offer test"
+        },
+        "purpose": "Define first offer angle and trust promise."
+      },
+      {
+        "id": "content_pillars",
+        "labels": {
+          "ar": "محاور المحتوى الأولى",
+          "fr": "Premiers piliers de contenu",
+          "en": "First content pillars"
+        },
+        "purpose": "Provide a compact content direction without becoming a creative studio."
+      },
+      {
+        "id": "kpi_budget_logic",
+        "labels": {
+          "ar": "المؤشرات والميزانية التجريبية",
+          "fr": "Indicateurs et budget de test",
+          "en": "Test KPIs and budget logic"
+        },
+        "purpose": "Show what to measure first and how to avoid wasting budget."
+      },
+      {
+        "id": "risk_controls",
+        "labels": {
+          "ar": "ضوابط المخاطر التسويقية",
+          "fr": "Contrôles des risques marketing",
+          "en": "Marketing risk controls"
+        },
+        "purpose": "Prevent common early-campaign mistakes."
+      }
+    ],
+    "sourcePolicy": "Stage 04 can use Stage 01 evidence for market context, but performance predictions, CPL, conversion rates, and budget results must be labelled as test assumptions unless verified by live campaign data. Do not promise results."
+  },
+  "channelRules": {
+    "moroccoDefaults": [
+      {
+        "channel": "whatsapp",
+        "labels": {
+          "ar": "واتساب",
+          "fr": "WhatsApp",
+          "en": "WhatsApp"
+        },
+        "role": {
+          "ar": "قناة محادثة وتحويل سريعة عندما يكون القرار شخصياً أو محلياً.",
+          "fr": "Canal de conversation et conversion rapide quand la décision est locale ou personnelle.",
+          "en": "Fast conversation and conversion path when the decision is local or personal."
+        },
+        "bestFor": [
+          "cleaning_service",
+          "medical_beauty",
+          "restaurant_food",
+          "real_estate",
+          "local_services"
+        ],
+        "caution": {
+          "ar": "لا يكفي وحده إذا كان المستخدم يحتاج معلومات أو ثقة قبل التواصل.",
+          "fr": "Ne suffit pas seul si l’utilisateur a besoin d’information ou de confiance avant le contact.",
+          "en": "Not enough alone when the user needs information or trust before contacting."
+        }
+      },
+      {
+        "channel": "meta_ads",
+        "labels": {
+          "ar": "Meta Ads",
+          "fr": "Meta Ads",
+          "en": "Meta Ads"
+        },
+        "role": {
+          "ar": "اختبار الوعي والطلب السريع على الخدمات المحلية والمرئية.",
+          "fr": "Tester l’attention et la demande rapide pour les services locaux et visuels.",
+          "en": "Test attention and quick demand for local and visual services."
+        },
+        "bestFor": [
+          "cleaning_service",
+          "medical_beauty",
+          "restaurant_food",
+          "ecommerce",
+          "education_training"
+        ],
+        "caution": {
+          "ar": "يجب اختبار الرسالة والجمهور قبل رفع الميزانية.",
+          "fr": "Tester le message et l’audience avant d’augmenter le budget.",
+          "en": "Test message and audience before scaling budget."
+        }
+      },
+      {
+        "channel": "google_search",
+        "labels": {
+          "ar": "Google Search",
+          "fr": "Google Search",
+          "en": "Google Search"
+        },
+        "role": {
+          "ar": "التقاط الطلب الجاهز عندما يبحث الناس عن خدمة مباشرة.",
+          "fr": "Capturer la demande active quand les gens recherchent directement un service.",
+          "en": "Capture active demand when people search directly for a service."
+        },
+        "bestFor": [
+          "medical_beauty",
+          "cleaning_service",
+          "real_estate",
+          "education_training",
+          "local_services"
+        ],
+        "caution": {
+          "ar": "يحتاج صفحة هبوط واضحة وتتبع دقيق للكلمات والاتصالات.",
+          "fr": "Nécessite une landing claire et un suivi précis des mots-clés et contacts.",
+          "en": "Needs a clear landing page and precise tracking of keywords and contacts."
+        }
+      },
+      {
+        "channel": "linkedin",
+        "labels": {
+          "ar": "LinkedIn",
+          "fr": "LinkedIn",
+          "en": "LinkedIn"
+        },
+        "role": {
+          "ar": "بناء الثقة والمكانة للخدمات B2B أو الاستشارية.",
+          "fr": "Construire la crédibilité pour les services B2B ou de conseil.",
+          "en": "Build credibility for B2B or consulting services."
+        },
+        "bestFor": [
+          "agency_service",
+          "education_training",
+          "real_estate_b2b"
+        ],
+        "caution": {
+          "ar": "ليس دائماً قناة تحويل سريع؛ يحتاج محتوى إثبات وخطاب مهني.",
+          "fr": "Pas toujours un canal de conversion rapide; demande preuve et discours professionnel.",
+          "en": "Not always a fast conversion channel; needs proof content and professional positioning."
+        }
+      }
+    ],
+    "trackingBasics": [
+      "UTM parameters",
+      "source/medium/campaign naming",
+      "WhatsApp click tracking",
+      "landing page form or event tracking",
+      "lead quality notes"
+    ]
+  },
+  "categoryProfiles": {
+    "agency_service": {
+      "matches": [
+        "marketing",
+        "agency",
+        "digital marketing",
+        "service agency",
+        "consulting",
+        "communication"
+      ],
+      "labels": {
+        "ar": "وكالة خدمات / تسويق",
+        "fr": "Agence de services / marketing",
+        "en": "Service / marketing agency"
+      },
+      "strategy": {
+        "ar": "ابدأ بتموقع واضح حول الاستراتيجية والنتائج القابلة للقياس بدل عرض كل الخدمات دفعة واحدة.",
+        "fr": "Commencer avec un positionnement clair autour de la stratégie et des résultats mesurables, pas une liste de services générale.",
+        "en": "Start with clear positioning around strategy and measurable outcomes rather than a broad list of services."
+      },
+      "funnel": {
+        "ar": [
+          "محتوى إثبات وخبرة",
+          "عرض تدقيق أو تشخيص أولي",
+          "صفحة خدمة أو نموذج حجز",
+          "مكالمة تأهيل"
+        ],
+        "fr": [
+          "Contenu de preuve et expertise",
+          "Offre d’audit ou diagnostic",
+          "Page service ou prise de rendez-vous",
+          "Appel de qualification"
+        ],
+        "en": [
+          "Proof and expertise content",
+          "Audit or diagnostic offer",
+          "Service page or booking form",
+          "Qualification call"
+        ]
+      },
+      "priorityChannels": [
+        "linkedin",
+        "meta_ads",
+        "google_search"
+      ],
+      "contentPillars": {
+        "ar": [
+          "تحليل أخطاء التسويق الشائعة",
+          "دراسات حالة مبسطة",
+          "قبل/بعد في النظام التسويقي",
+          "رأي المؤسس في السوق"
+        ],
+        "fr": [
+          "Erreurs marketing fréquentes",
+          "Mini cas clients",
+          "Avant/après du système marketing",
+          "Point de vue fondateur"
+        ],
+        "en": [
+          "Common marketing mistakes",
+          "Mini case studies",
+          "Marketing system before/after",
+          "Founder market point of view"
+        ]
+      },
+      "firstKPIs": [
+        "qualified conversations",
+        "audit requests",
+        "booking rate",
+        "lead source quality"
+      ],
+      "risks": {
+        "ar": [
+          "عرض خدمات كثيرة بدون تموقع",
+          "استهداف واسع بدون proof",
+          "قياس عدد leads فقط بدل جودتها"
+        ],
+        "fr": [
+          "Trop de services sans positionnement",
+          "Ciblage large sans preuve",
+          "Mesurer le volume sans qualité"
+        ],
+        "en": [
+          "Too many services without positioning",
+          "Broad targeting without proof",
+          "Measuring volume without quality"
+        ]
+      }
+    },
+    "medical_beauty": {
+      "matches": [
+        "beauty",
+        "clinic",
+        "medical",
+        "doctor",
+        "esthetic",
+        "wellness",
+        "spa"
+      ],
+      "labels": {
+        "ar": "طبي / تجميل",
+        "fr": "Médical / beauté",
+        "en": "Medical / beauty"
+      },
+      "strategy": {
+        "ar": "الثقة قبل العرض: اشرح الخدمة، السلامة، النتائج المتوقعة، وطريقة الحجز بوضوح.",
+        "fr": "La confiance avant l’offre: expliquer le service, la sécurité, les résultats attendus et la réservation.",
+        "en": "Trust before the offer: explain the service, safety, expected outcomes, and booking path clearly."
+      },
+      "funnel": {
+        "ar": [
+          "توعية وتعليم",
+          "إثبات ثقة",
+          "استشارة أو حجز",
+          "متابعة عبر واتساب"
+        ],
+        "fr": [
+          "Éducation",
+          "Preuve de confiance",
+          "Consultation ou réservation",
+          "Suivi WhatsApp"
+        ],
+        "en": [
+          "Education",
+          "Trust proof",
+          "Consultation or booking",
+          "WhatsApp follow-up"
+        ]
+      },
+      "priorityChannels": [
+        "meta_ads",
+        "google_search",
+        "whatsapp"
+      ],
+      "contentPillars": {
+        "ar": [
+          "شرح الخدمات",
+          "أسئلة شائعة",
+          "ثقة وتجربة",
+          "قبل/بعد بحذر مهني"
+        ],
+        "fr": [
+          "Explication des services",
+          "Questions fréquentes",
+          "Confiance et expérience",
+          "Avant/après avec prudence"
+        ],
+        "en": [
+          "Service explanation",
+          "FAQs",
+          "Trust and experience",
+          "Careful before/after proof"
+        ]
+      },
+      "firstKPIs": [
+        "consultation requests",
+        "WhatsApp conversations",
+        "booking rate",
+        "lead quality"
+      ],
+      "risks": {
+        "ar": [
+          "وعود مبالغ فيها",
+          "صور بلا سياق طبي",
+          "رسائل سعر فقط بدون ثقة"
+        ],
+        "fr": [
+          "Promesses exagérées",
+          "Images sans contexte médical",
+          "Messages prix sans confiance"
+        ],
+        "en": [
+          "Overpromising",
+          "Images without medical context",
+          "Price-only messages without trust"
+        ]
+      }
+    },
+    "cleaning_service": {
+      "matches": [
+        "cleaning",
+        "ménage",
+        "menage",
+        "home service",
+        "femmes de ménage",
+        "service local"
+      ],
+      "labels": {
+        "ar": "خدمة تنظيف",
+        "fr": "Service de ménage",
+        "en": "Cleaning service"
+      },
+      "strategy": {
+        "ar": "ركّز على الثقة والسرعة والوضوح: السعر المبدئي، المنطقة، طريقة الحجز، وضمان الخدمة.",
+        "fr": "Mettre l’accent sur confiance, rapidité et clarté: prix de départ, zone, réservation, garantie.",
+        "en": "Focus on trust, speed, and clarity: starting price, area, booking method, and service reassurance."
+      },
+      "funnel": {
+        "ar": [
+          "فيديو/صورة ثقة",
+          "عرض واضح",
+          "واتساب أو نموذج سريع",
+          "تأكيد الموعد"
+        ],
+        "fr": [
+          "Vidéo/photo de confiance",
+          "Offre claire",
+          "WhatsApp ou formulaire court",
+          "Confirmation rendez-vous"
+        ],
+        "en": [
+          "Trust video/photo",
+          "Clear offer",
+          "WhatsApp or short form",
+          "Booking confirmation"
+        ]
+      },
+      "priorityChannels": [
+        "meta_ads",
+        "google_search",
+        "whatsapp"
+      ],
+      "contentPillars": {
+        "ar": [
+          "نتائج قبل/بعد",
+          "ثقة الفريق",
+          "سرعة الحجز",
+          "تجارب العملاء"
+        ],
+        "fr": [
+          "Avant/après",
+          "Confiance équipe",
+          "Réservation rapide",
+          "Avis clients"
+        ],
+        "en": [
+          "Before/after results",
+          "Team trust",
+          "Fast booking",
+          "Client feedback"
+        ]
+      },
+      "firstKPIs": [
+        "WhatsApp starts",
+        "booking requests",
+        "confirmed appointments",
+        "cost per qualified inquiry"
+      ],
+      "risks": {
+        "ar": [
+          "leads كثيرة وغير مؤهلة",
+          "سعر غير واضح",
+          "غياب متابعة بعد المحادثة"
+        ],
+        "fr": [
+          "Leads nombreux mais faibles",
+          "Prix flou",
+          "Pas de suivi après conversation"
+        ],
+        "en": [
+          "Many low-quality leads",
+          "Unclear price",
+          "No follow-up after conversation"
+        ]
+      }
+    },
+    "restaurant_food": {
+      "matches": [
+        "restaurant",
+        "food",
+        "cafe",
+        "coffee",
+        "snack",
+        "delivery"
+      ],
+      "labels": {
+        "ar": "مطعم / أكل",
+        "fr": "Restaurant / food",
+        "en": "Restaurant / food"
+      },
+      "strategy": {
+        "ar": "حوّل الشهية إلى زيارة أو طلب: صورة قوية، موقع واضح، عرض أولي، وسهولة الطلب.",
+        "fr": "Transformer l’envie en visite ou commande: visuel fort, localisation claire, offre de lancement, commande simple.",
+        "en": "Turn appetite into visit or order: strong visuals, clear location, launch offer, and easy ordering."
+      },
+      "funnel": {
+        "ar": [
+          "محتوى بصري",
+          "عرض/طبق مميز",
+          "اتجاه نحو الزيارة أو الطلب",
+          "إعادة تذكير بالعروض"
+        ],
+        "fr": [
+          "Contenu visuel",
+          "Offre/plat signature",
+          "Visite ou commande",
+          "Rappel des offres"
+        ],
+        "en": [
+          "Visual content",
+          "Signature offer/dish",
+          "Visit or order",
+          "Offer reminders"
+        ]
+      },
+      "priorityChannels": [
+        "meta_ads",
+        "google_search",
+        "whatsapp"
+      ],
+      "contentPillars": {
+        "ar": [
+          "الأطباق",
+          "الأجواء",
+          "العروض",
+          "تجارب الزبناء"
+        ],
+        "fr": [
+          "Plats",
+          "Ambiance",
+          "Offres",
+          "Expériences clients"
+        ],
+        "en": [
+          "Dishes",
+          "Atmosphere",
+          "Offers",
+          "Customer experience"
+        ]
+      },
+      "firstKPIs": [
+        "profile visits",
+        "directions/calls",
+        "orders/messages",
+        "repeat engagement"
+      ],
+      "risks": {
+        "ar": [
+          "صور ضعيفة",
+          "موقع غير واضح",
+          "عروض بلا هامش أو متابعة"
+        ],
+        "fr": [
+          "Visuels faibles",
+          "Localisation floue",
+          "Offres sans marge ni suivi"
+        ],
+        "en": [
+          "Weak visuals",
+          "Unclear location",
+          "Offers without margin or follow-up"
+        ]
+      }
+    },
+    "ecommerce": {
+      "matches": [
+        "ecommerce",
+        "e-commerce",
+        "store",
+        "shop",
+        "product",
+        "online"
+      ],
+      "labels": {
+        "ar": "تجارة إلكترونية",
+        "fr": "E-commerce",
+        "en": "E-commerce"
+      },
+      "strategy": {
+        "ar": "ابدأ بمنتج أو فئة محددة ومسار ثقة واضح: صور، ثمن، توصيل، دفع، ضمان، وآراء.",
+        "fr": "Commencer avec un produit ou une catégorie précise et un parcours confiance: visuels, prix, livraison, paiement, garantie, avis.",
+        "en": "Start with one product/category and a trust path: visuals, price, delivery, payment, guarantee, and reviews."
+      },
+      "funnel": {
+        "ar": [
+          "عرض المنتج",
+          "إثبات وثقة",
+          "صفحة منتج أو كتالوج",
+          "إعادة استهداف"
+        ],
+        "fr": [
+          "Offre produit",
+          "Preuve et confiance",
+          "Page produit ou catalogue",
+          "Retargeting"
+        ],
+        "en": [
+          "Product offer",
+          "Proof and trust",
+          "Product page or catalog",
+          "Retargeting"
+        ]
+      },
+      "priorityChannels": [
+        "meta_ads",
+        "google_search",
+        "whatsapp"
+      ],
+      "contentPillars": {
+        "ar": [
+          "مزايا المنتج",
+          "كيفية الاستعمال",
+          "مراجعات",
+          "عروض وتوصيل"
+        ],
+        "fr": [
+          "Bénéfices produit",
+          "Utilisation",
+          "Avis",
+          "Offres et livraison"
+        ],
+        "en": [
+          "Product benefits",
+          "How to use",
+          "Reviews",
+          "Offers and delivery"
+        ]
+      },
+      "firstKPIs": [
+        "product page views",
+        "add-to-cart or inquiry",
+        "purchase/conversation",
+        "returning visitors"
+      ],
+      "risks": {
+        "ar": [
+          "منتجات كثيرة بدون تركيز",
+          "غياب الثقة في الدفع والتوصيل",
+          "إعلانات بدون صفحة منتج قوية"
+        ],
+        "fr": [
+          "Trop de produits sans focus",
+          "Manque de confiance paiement/livraison",
+          "Ads sans page produit solide"
+        ],
+        "en": [
+          "Too many products without focus",
+          "Weak payment/delivery trust",
+          "Ads without a strong product page"
+        ]
+      }
+    },
+    "real_estate": {
+      "matches": [
+        "real estate",
+        "immobilier",
+        "property",
+        "apartment",
+        "villa",
+        "lotissement"
+      ],
+      "labels": {
+        "ar": "عقار",
+        "fr": "Immobilier",
+        "en": "Real estate"
+      },
+      "strategy": {
+        "ar": "التحويل العقاري يحتاج تأهيل قوي: الموقع، الثمن التقريبي، نوع العقار، وثقة المتابعة.",
+        "fr": "La conversion immobilière demande une qualification forte: localisation, prix indicatif, type de bien, suivi fiable.",
+        "en": "Real estate conversion needs strong qualification: location, indicative price, property type, and reliable follow-up."
+      },
+      "funnel": {
+        "ar": [
+          "إبراز المشروع/العقار",
+          "تأهيل الاهتمام",
+          "نموذج أو واتساب بأسئلة واضحة",
+          "متابعة المبيعات"
+        ],
+        "fr": [
+          "Mise en avant bien/projet",
+          "Qualification intérêt",
+          "Formulaire/WhatsApp structuré",
+          "Suivi commercial"
+        ],
+        "en": [
+          "Property/project showcase",
+          "Interest qualification",
+          "Structured form/WhatsApp",
+          "Sales follow-up"
+        ]
+      },
+      "priorityChannels": [
+        "meta_ads",
+        "google_search",
+        "whatsapp"
+      ],
+      "contentPillars": {
+        "ar": [
+          "الموقع",
+          "المزايا",
+          "الثقة القانونية",
+          "التمويل أو الزيارة"
+        ],
+        "fr": [
+          "Localisation",
+          "Avantages",
+          "Confiance légale",
+          "Financement ou visite"
+        ],
+        "en": [
+          "Location",
+          "Benefits",
+          "Legal trust",
+          "Financing or visit"
+        ]
+      },
+      "firstKPIs": [
+        "qualified inquiries",
+        "appointment requests",
+        "budget fit",
+        "sales follow-up rate"
+      ],
+      "risks": {
+        "ar": [
+          "leads كثيرة بلا تأهيل",
+          "معلومات ناقصة عن الموقع والثمن",
+          "متابعة بطيئة"
+        ],
+        "fr": [
+          "Leads non qualifiés",
+          "Infos prix/localisation incomplètes",
+          "Suivi lent"
+        ],
+        "en": [
+          "Unqualified leads",
+          "Missing price/location info",
+          "Slow follow-up"
+        ]
+      }
+    },
+    "education_training": {
+      "matches": [
+        "education",
+        "training",
+        "school",
+        "academy",
+        "course",
+        "formation"
+      ],
+      "labels": {
+        "ar": "تعليم / تكوين",
+        "fr": "Éducation / formation",
+        "en": "Education / training"
+      },
+      "strategy": {
+        "ar": "بع الفائدة التعليمية لا الدروس فقط: النتيجة، البرنامج، الأستاذ، وطريقة التسجيل.",
+        "fr": "Vendre le résultat d’apprentissage, pas seulement les cours: résultat, programme, formateur, inscription.",
+        "en": "Sell the learning outcome, not just classes: outcome, program, instructor, and enrollment path."
+      },
+      "funnel": {
+        "ar": [
+          "محتوى تعليمي قصير",
+          "عرض البرنامج",
+          "تجربة/استشارة",
+          "تسجيل أو متابعة"
+        ],
+        "fr": [
+          "Contenu éducatif court",
+          "Offre programme",
+          "Essai/consultation",
+          "Inscription ou suivi"
+        ],
+        "en": [
+          "Short educational content",
+          "Program offer",
+          "Trial/consultation",
+          "Enrollment or follow-up"
+        ]
+      },
+      "priorityChannels": [
+        "meta_ads",
+        "google_search",
+        "linkedin"
+      ],
+      "contentPillars": {
+        "ar": [
+          "نتائج التعلم",
+          "قصص المتعلمين",
+          "شرح البرنامج",
+          "فرص العمل/التطور"
+        ],
+        "fr": [
+          "Résultats d’apprentissage",
+          "Histoires apprenants",
+          "Programme",
+          "Opportunités"
+        ],
+        "en": [
+          "Learning outcomes",
+          "Learner stories",
+          "Program explanation",
+          "Career/growth opportunities"
+        ]
+      },
+      "firstKPIs": [
+        "information requests",
+        "trial bookings",
+        "registration intent",
+        "qualified applicants"
+      ],
+      "risks": {
+        "ar": [
+          "وعد بنتيجة غير واقعية",
+          "برنامج غير واضح",
+          "غياب follow-up للمهتمين"
+        ],
+        "fr": [
+          "Promesse irréaliste",
+          "Programme flou",
+          "Pas de suivi des intéressés"
+        ],
+        "en": [
+          "Unrealistic promise",
+          "Unclear program",
+          "No follow-up for interested people"
+        ]
+      }
+    }
+  },
+  "fallback": {
+    "summary": {
+      "ar": "التسويق يبدأ باختبار رسالة وقناة واحدة قبل توسيع الميزانية.",
+      "fr": "Le marketing commence par tester un message et un canal avant d’élargir le budget.",
+      "en": "Marketing starts by testing one message and one channel before scaling budget."
+    },
+    "cards": [
+      {
+        "title": {
+          "ar": "القناة الأولى",
+          "fr": "Premier canal",
+          "en": "First channel"
+        },
+        "status": {
+          "ar": "اختبار",
+          "fr": "Test",
+          "en": "Test"
+        },
+        "insight": {
+          "ar": "اختبر زاوية واضحة مع مسار WhatsApp أو صفحة هبوط حسب المشروع.",
+          "fr": "Tester un angle clair avec WhatsApp ou landing page selon le projet.",
+          "en": "Test a clear angle with WhatsApp or landing page depending on the project."
+        },
+        "points": {
+          "ar": [
+            "وعي أولاً",
+            "قياس جودة المحادثات"
+          ],
+          "fr": [
+            "Awareness d’abord",
+            "Mesurer la qualité des conversations"
+          ],
+          "en": [
+            "Awareness first",
+            "Measure conversation quality"
+          ]
+        }
+      }
+    ],
+    "final": {
+      "status": {
+        "ar": "اختبار صغير",
+        "fr": "Petit test",
+        "en": "Small test"
+      },
+      "reason": {
+        "ar": "التوسع بدون رسالة واضحة يضيع الميزانية.",
+        "fr": "Scaler sans message clair gaspille le budget.",
+        "en": "Scaling without a clear message wastes budget."
+      },
+      "nextStep": {
+        "ar": "حدد funnel بسيط ومؤشرات أولية قبل رفع الميزانية.",
+        "fr": "Définir un funnel simple et des indicateurs avant d’augmenter le budget.",
+        "en": "Define a simple funnel and first indicators before raising budget."
+      }
+    }
+  },
+  "contextKeys": [
+    "channels",
+    "funnel",
+    "KPIs",
+    "content pillars",
+    "budget logic",
+    "campaign angles",
+    "WhatsApp conversion",
+    "landing page test",
+    "lead quality"
+  ],
+  "renderer": {
+    "id": "stage04MarketingDashboard",
+    "version": "05B",
+    "purpose": "Render Stage 04 as a client-facing Morocco-aware go-to-market dashboard without repeating market study, brand identity, or website preview.",
+    "sections": [
+      "launch_snapshot",
+      "metric_strip",
+      "channel_priority",
+      "funnel_path",
+      "message_offer_test",
+      "content_pillars",
+      "first_kpis",
+      "risk_controls"
+    ],
+    "clientRules": [
+      "Do not promise fixed CPL or guaranteed results.",
+      "Keep performance numbers as test assumptions unless real campaign data exists.",
+      "Use WhatsApp, Meta, Google Search, and LinkedIn according to category fit."
+    ]
+  }
+}

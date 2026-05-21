@@ -1,0 +1,110 @@
+{
+  "id": "categories",
+  "description": "Initial category map for matching project briefs to relevant offline guidance.",
+  "items": {
+    "beautywellness": {
+      "labels": {
+        "ar": "الجمال / العناية",
+        "fr": "Beauté / Bien-être",
+        "en": "Beauty / Wellness"
+      },
+      "trustSignals": [
+        "before/after proof",
+        "clean booking path",
+        "premium visuals",
+        "social proof"
+      ]
+    },
+    "doctor": {
+      "labels": {
+        "ar": "طبيب / صحة",
+        "fr": "Médecin / Santé",
+        "en": "Doctor / Health"
+      },
+      "trustSignals": [
+        "credentials",
+        "clear treatments",
+        "patient education",
+        "booking clarity"
+      ]
+    },
+    "marketing": {
+      "labels": {
+        "ar": "وكالة تسويق",
+        "fr": "Agence marketing",
+        "en": "Marketing agency"
+      },
+      "trustSignals": [
+        "case studies",
+        "strategy clarity",
+        "data-driven positioning",
+        "founder credibility"
+      ]
+    },
+    "ecommerce": {
+      "labels": {
+        "ar": "تجارة إلكترونية",
+        "fr": "E-commerce",
+        "en": "E-commerce"
+      },
+      "trustSignals": [
+        "product clarity",
+        "delivery/payment info",
+        "reviews",
+        "offers"
+      ]
+    },
+    "realestate": {
+      "labels": {
+        "ar": "عقار",
+        "fr": "Immobilier",
+        "en": "Real estate"
+      },
+      "trustSignals": [
+        "project proof",
+        "location clarity",
+        "lead qualification",
+        "professional follow-up"
+      ]
+    },
+    "education": {
+      "labels": {
+        "ar": "تعليم",
+        "fr": "Éducation",
+        "en": "Education"
+      },
+      "trustSignals": [
+        "learning outcomes",
+        "program clarity",
+        "testimonials",
+        "simple registration"
+      ]
+    },
+    "restaurant": {
+      "labels": {
+        "ar": "مطعم / أكل",
+        "fr": "Restaurant / Food",
+        "en": "Restaurant / Food"
+      },
+      "trustSignals": [
+        "menu visuals",
+        "location",
+        "reviews",
+        "easy ordering/contact"
+      ]
+    },
+    "project": {
+      "labels": {
+        "ar": "مشروع",
+        "fr": "Projet",
+        "en": "Project"
+      },
+      "trustSignals": [
+        "clear offer",
+        "target audience",
+        "proof",
+        "conversion path"
+      ]
+    }
+  }
+}

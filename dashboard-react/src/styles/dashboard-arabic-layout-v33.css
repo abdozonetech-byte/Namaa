@@ -1,0 +1,408 @@
+/* Upgrade 33 — Arabic Dashboard Layout Match French Quality
+   Scope: React dashboard only. Purpose: make Arabic/RTL dashboard match the French dashboard density, alignment, and SaaS organization without changing FR/EN. */
+
+/* Base RTL product shell: mirror the desktop product, but keep the same density as French. */
+.nd-app[dir="rtl"] {
+  direction: rtl !important;
+  grid-template-columns: minmax(0, 1fr) 92px !important;
+  min-height: 100svh;
+  overflow-x: hidden;
+}
+
+.nd-app[dir="rtl"] .nd-sidebar {
+  grid-column: 2 !important;
+  grid-row: 1 !important;
+  inset-inline-start: auto !important;
+  inset-inline-end: 0 !important;
+  border-inline-start: 1px solid var(--nd-border-soft) !important;
+  border-inline-end: 0 !important;
+  direction: rtl !important;
+}
+
+.nd-app[dir="rtl"] .nd-main {
+  grid-column: 1 !important;
+  width: min(100%, var(--nd-ng-max, 1540px)) !important;
+  margin-inline: auto !important;
+  padding-block-start: clamp(14px, 1.25vw, 22px) !important;
+  padding-inline: clamp(14px, 1.6vw, 26px) !important;
+  direction: rtl !important;
+  min-width: 0;
+}
+
+/* Topbar should look like the French one: one compact row, no tall Arabic block. */
+.nd-app[dir="rtl"] .nd-topbar {
+  direction: rtl !important;
+  display: flex !important;
+  flex-direction: row !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  gap: 14px !important;
+  min-height: 76px !important;
+  padding: 14px 22px 14px 16px !important;
+  text-align: right !important;
+}
+
+.nd-app[dir="rtl"] .nd-title-block {
+  flex: 1 1 auto !important;
+  min-width: 220px !important;
+  max-width: 420px !important;
+  text-align: right !important;
+}
+
+.nd-app[dir="rtl"] .nd-eyebrow,
+.nd-app[dir="rtl"] .nd-topbar h1 {
+  font-family: "Cairo", "IBM Plex Sans Arabic", system-ui, sans-serif !important;
+  letter-spacing: 0 !important;
+  text-align: right !important;
+}
+
+.nd-app[dir="rtl"] .nd-topbar h1 {
+  font-size: clamp(1.2rem, 1.55vw, 1.55rem) !important;
+  line-height: 1.16 !important;
+  font-weight: 800 !important;
+}
+
+.nd-app[dir="rtl"] .nd-meta {
+  flex: 0 1 auto !important;
+  display: flex !important;
+  flex-direction: row !important;
+  flex-wrap: wrap !important;
+  justify-content: flex-start !important;
+  align-items: center !important;
+  gap: 8px !important;
+  max-width: min(760px, 62vw) !important;
+  direction: rtl !important;
+}
+
+.nd-app[dir="rtl"] .nd-meta span,
+.nd-app[dir="rtl"] .nd-meta a {
+  font-family: "Cairo", "IBM Plex Sans Arabic", system-ui, sans-serif !important;
+  letter-spacing: 0 !important;
+  line-height: 1.25 !important;
+  white-space: nowrap !important;
+}
+
+.nd-app[dir="rtl"] .nd-meta a.nd-exit {
+  min-width: 132px !important;
+}
+
+/* Workspace: keep the same professional rhythm as French, with mirrored console. */
+.nd-app[dir="rtl"] .nd-workspace {
+  direction: rtl !important;
+  display: grid !important;
+  grid-template-columns: minmax(0, 1fr) var(--nd-ng-console, clamp(292px, 23vw, 360px)) !important;
+  grid-template-areas: "content console" !important;
+  gap: var(--nd-ng-gap, clamp(14px, 1.4vw, 20px)) !important;
+  align-items: start !important;
+  margin-top: 16px !important;
+}
+
+.nd-app[dir="rtl"] .nd-content {
+  grid-area: content !important;
+  min-width: 0 !important;
+  direction: rtl !important;
+}
+
+.nd-app[dir="rtl"] .nd-right-panel {
+  grid-area: console !important;
+  position: sticky !important;
+  top: 18px !important;
+  align-self: start !important;
+  direction: rtl !important;
+  text-align: right !important;
+}
+
+/* Avoid Arabic cards becoming narrow/scattered by removing the old ltr grid trick. */
+.nd-app[dir="rtl"] .nd-stage-view {
+  direction: rtl !important;
+  gap: var(--nd-ng-gap, clamp(14px, 1.4vw, 20px)) !important;
+}
+
+.nd-app[dir="rtl"] .nd-stage-hero {
+  direction: rtl !important;
+  text-align: right !important;
+  grid-template-columns: auto minmax(0, 1fr) auto !important;
+  align-items: center !important;
+  gap: clamp(14px, 1.4vw, 20px) !important;
+}
+
+.nd-app[dir="rtl"] .nd-stage-hero h2 {
+  font-family: "Cairo", "IBM Plex Sans Arabic", system-ui, sans-serif !important;
+  font-weight: 800 !important;
+  font-size: clamp(1.65rem, 2.15vw, 2.35rem) !important;
+  line-height: 1.18 !important;
+  letter-spacing: 0 !important;
+  text-wrap: balance;
+}
+
+.nd-app[dir="rtl"] .nd-stage-hero p,
+.nd-app[dir="rtl"] .nd-stage-hero small,
+.nd-app[dir="rtl"] .nd-stage-hero em {
+  font-family: "Cairo", "IBM Plex Sans Arabic", system-ui, sans-serif !important;
+  letter-spacing: 0 !important;
+}
+
+.nd-app[dir="rtl"] .nd-stage-hero small {
+  max-width: 860px !important;
+  line-height: 1.7 !important;
+  font-size: clamp(.9rem, 1.02vw, 1rem) !important;
+}
+
+.nd-app[dir="rtl"] .nd-workspace-route {
+  direction: rtl !important;
+  justify-content: flex-start !important;
+  text-align: right !important;
+  gap: 12px !important;
+}
+
+.nd-app[dir="rtl"] .nd-workspace-route span {
+  font-family: "Cairo", "IBM Plex Sans Arabic", system-ui, sans-serif !important;
+  letter-spacing: 0 !important;
+  white-space: nowrap !important;
+}
+
+/* Stage content grids: Arabic must preserve the same size logic as French. */
+.nd-app[dir="rtl"] .nd-slot-grid {
+  direction: rtl !important;
+  display: grid !important;
+  grid-template-columns: repeat(12, minmax(0, 1fr)) !important;
+  gap: var(--nd-ng-gap, clamp(14px, 1.4vw, 20px)) !important;
+  grid-auto-flow: dense !important;
+}
+
+.nd-app[dir="rtl"] .nd-slot-card {
+  direction: rtl !important;
+  text-align: right !important;
+  overflow: hidden !important;
+  min-width: 0 !important;
+}
+
+.nd-app[dir="rtl"] .nd-slot-head {
+  direction: rtl !important;
+  flex-direction: row !important;
+  align-items: flex-start !important;
+}
+
+.nd-app[dir="rtl"] .nd-slot-head span {
+  font-family: "Cairo", "IBM Plex Sans Arabic", system-ui, sans-serif !important;
+  letter-spacing: 0 !important;
+  line-height: 1.35 !important;
+  font-weight: 800 !important;
+  text-align: right !important;
+  max-width: 78% !important;
+  text-wrap: balance;
+}
+
+.nd-app[dir="rtl"] .nd-slot-card p,
+.nd-app[dir="rtl"] .nd-slot-status small,
+.nd-app[dir="rtl"] .nd-skeleton-stack,
+.nd-app[dir="rtl"] .nd-slot-tags {
+  font-family: "Cairo", "IBM Plex Sans Arabic", system-ui, sans-serif !important;
+  letter-spacing: 0 !important;
+}
+
+.nd-app[dir="rtl"] .nd-slot-card p {
+  line-height: 1.75 !important;
+  text-align: right !important;
+  overflow-wrap: normal !important;
+  word-break: normal !important;
+}
+
+/* Overview in Arabic should use the same strong dashboard structure. */
+.nd-app[dir="rtl"] .nd-stats-card,
+.nd-app[dir="rtl"] .nd-stats-head,
+.nd-app[dir="rtl"] .nd-stats-titlebox,
+.nd-app[dir="rtl"] .nd-project-snapshot {
+  direction: rtl !important;
+  text-align: right !important;
+}
+
+.nd-app[dir="rtl"] .nd-stats-head h2 {
+  font-family: "Cairo", "IBM Plex Sans Arabic", system-ui, sans-serif !important;
+  font-size: clamp(2rem, 2.75vw, 3.3rem) !important;
+  line-height: 1.15 !important;
+  letter-spacing: 0 !important;
+  text-wrap: balance;
+}
+
+.nd-app[dir="rtl"] .nd-stats-subtitle,
+.nd-app[dir="rtl"] .nd-stats-tabs,
+.nd-app[dir="rtl"] .nd-stats-metric span,
+.nd-app[dir="rtl"] .nd-flow-labels-pro span,
+.nd-app[dir="rtl"] .nd-stage-pills-pro button {
+  font-family: "Cairo", "IBM Plex Sans Arabic", system-ui, sans-serif !important;
+  letter-spacing: 0 !important;
+}
+
+.nd-app[dir="rtl"] .nd-stats-metrics,
+.nd-app[dir="rtl"] .nd-stage-pills-pro,
+.nd-app[dir="rtl"] .nd-flow-labels-pro {
+  direction: rtl !important;
+}
+
+/* Console: keep it footer-like but aligned with the top of the workspace, not floating down. */
+.nd-app[dir="rtl"] .nd-project-console-v32 {
+  align-self: start !important;
+  gap: 12px !important;
+}
+
+.nd-app[dir="rtl"] .nd-console-header-v32 {
+  flex-direction: row !important;
+  min-height: 64px !important;
+  padding: 13px 15px !important;
+}
+
+.nd-app[dir="rtl"] .nd-console-grid-v32 {
+  grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  gap: 12px !important;
+}
+
+.nd-app[dir="rtl"] .nd-console-card-v32 {
+  min-height: 118px !important;
+  padding: 14px !important;
+}
+
+.nd-app[dir="rtl"] .nd-console-card-v32 strong {
+  font-size: clamp(.98rem, 1.05vw, 1.18rem) !important;
+  line-height: 1.45 !important;
+  font-weight: 800 !important;
+  text-wrap: balance;
+}
+
+.nd-app[dir="rtl"] .nd-console-card-v32 p {
+  font-size: .86rem !important;
+  line-height: 1.72 !important;
+  overflow-wrap: normal !important;
+  word-break: normal !important;
+}
+
+/* Keep stage-specific spans identical to French when RTL is active. */
+.nd-app[dir="rtl"] .nd-stage-concept .nd-size-hero { grid-column: span 7 !important; }
+.nd-app[dir="rtl"] .nd-stage-concept .nd-size-compact { grid-column: span 5 !important; }
+.nd-app[dir="rtl"] .nd-stage-concept .nd-size-wide { grid-column: span 12 !important; }
+.nd-app[dir="rtl"] .nd-stage-brand .nd-size-wide:first-child { grid-column: span 7 !important; }
+.nd-app[dir="rtl"] .nd-stage-brand .nd-size-compact { grid-column: span 5 !important; }
+.nd-app[dir="rtl"] .nd-stage-brand .nd-size-hero { grid-column: span 7 !important; }
+.nd-app[dir="rtl"] .nd-stage-brand .nd-size-wide:nth-child(4) { grid-column: span 7 !important; }
+.nd-app[dir="rtl"] .nd-stage-website .nd-size-hero { grid-column: span 8 !important; }
+.nd-app[dir="rtl"] .nd-stage-website .nd-size-compact { grid-column: span 4 !important; }
+.nd-app[dir="rtl"] .nd-stage-website .nd-size-wide { grid-column: span 8 !important; }
+.nd-app[dir="rtl"] .nd-stage-marketing .nd-size-hero { grid-column: span 7 !important; }
+.nd-app[dir="rtl"] .nd-stage-marketing .nd-size-compact { grid-column: span 5 !important; }
+.nd-app[dir="rtl"] .nd-stage-marketing .nd-size-wide { grid-column: span 7 !important; }
+.nd-app[dir="rtl"] .nd-stage-creative .nd-size-hero { grid-column: span 7 !important; }
+.nd-app[dir="rtl"] .nd-stage-creative .nd-size-compact { grid-column: span 5 !important; }
+.nd-app[dir="rtl"] .nd-stage-creative .nd-size-wide { grid-column: span 8 !important; }
+.nd-app[dir="rtl"] .nd-slot-grid-overview .nd-size-wide:nth-child(1) { grid-column: span 6 !important; }
+.nd-app[dir="rtl"] .nd-slot-grid-overview .nd-size-compact:nth-child(2) { grid-column: span 3 !important; }
+.nd-app[dir="rtl"] .nd-slot-grid-overview .nd-size-wide:nth-child(3) { grid-column: span 3 !important; }
+.nd-app[dir="rtl"] .nd-slot-grid-overview .nd-size-compact:nth-child(4) { grid-column: span 12 !important; }
+
+@media (max-width: 1180px) {
+  .nd-app[dir="rtl"] { grid-template-columns: minmax(0, 1fr) 78px !important; }
+  .nd-app[dir="rtl"] .nd-sidebar { grid-column: 2 !important; }
+  .nd-app[dir="rtl"] .nd-main { grid-column: 1 !important; }
+  .nd-app[dir="rtl"] .nd-workspace {
+    grid-template-columns: 1fr !important;
+    grid-template-areas: "content" "console" !important;
+  }
+  .nd-app[dir="rtl"] .nd-content,
+  .nd-app[dir="rtl"] .nd-right-panel { grid-area: auto !important; }
+  .nd-app[dir="rtl"] .nd-right-panel {
+    position: static !important;
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  }
+  .nd-app[dir="rtl"] .nd-slot-grid { grid-template-columns: repeat(6, minmax(0, 1fr)) !important; }
+  .nd-app[dir="rtl"] .nd-stage-concept .nd-size-hero,
+  .nd-app[dir="rtl"] .nd-stage-concept .nd-size-compact,
+  .nd-app[dir="rtl"] .nd-stage-concept .nd-size-wide,
+  .nd-app[dir="rtl"] .nd-stage-brand .nd-size-wide:first-child,
+  .nd-app[dir="rtl"] .nd-stage-brand .nd-size-compact,
+  .nd-app[dir="rtl"] .nd-stage-brand .nd-size-hero,
+  .nd-app[dir="rtl"] .nd-stage-brand .nd-size-wide:nth-child(4),
+  .nd-app[dir="rtl"] .nd-stage-website .nd-size-hero,
+  .nd-app[dir="rtl"] .nd-stage-website .nd-size-compact,
+  .nd-app[dir="rtl"] .nd-stage-website .nd-size-wide,
+  .nd-app[dir="rtl"] .nd-stage-marketing .nd-size-hero,
+  .nd-app[dir="rtl"] .nd-stage-marketing .nd-size-compact,
+  .nd-app[dir="rtl"] .nd-stage-marketing .nd-size-wide,
+  .nd-app[dir="rtl"] .nd-stage-creative .nd-size-hero,
+  .nd-app[dir="rtl"] .nd-stage-creative .nd-size-compact,
+  .nd-app[dir="rtl"] .nd-stage-creative .nd-size-wide,
+  .nd-app[dir="rtl"] .nd-slot-grid-overview .nd-size-wide:nth-child(1),
+  .nd-app[dir="rtl"] .nd-slot-grid-overview .nd-size-compact:nth-child(2),
+  .nd-app[dir="rtl"] .nd-slot-grid-overview .nd-size-wide:nth-child(3),
+  .nd-app[dir="rtl"] .nd-slot-grid-overview .nd-size-compact:nth-child(4) { grid-column: span 6 !important; }
+}
+
+@media (max-width: 940px) {
+  .nd-app[dir="rtl"] {
+    display: block !important;
+    direction: rtl !important;
+  }
+  .nd-app[dir="rtl"] .nd-main {
+    width: 100% !important;
+    padding: 10px 10px calc(98px + env(safe-area-inset-bottom,0px)) !important;
+  }
+  .nd-app[dir="rtl"] .nd-topbar {
+    min-height: auto !important;
+    flex-direction: column !important;
+    align-items: stretch !important;
+    gap: 12px !important;
+  }
+  .nd-app[dir="rtl"] .nd-title-block {
+    max-width: none !important;
+    width: 100% !important;
+  }
+  .nd-app[dir="rtl"] .nd-meta {
+    max-width: none !important;
+    width: 100% !important;
+    overflow-x: auto !important;
+    flex-wrap: nowrap !important;
+    justify-content: flex-start !important;
+  }
+  .nd-app[dir="rtl"] .nd-workspace { display: block !important; }
+  .nd-app[dir="rtl"] .nd-right-panel {
+    display: flex !important;
+    overflow-x: auto !important;
+    gap: 10px !important;
+    padding-bottom: 8px !important;
+    margin-top: 12px !important;
+    scroll-snap-type: x proximity !important;
+  }
+  .nd-app[dir="rtl"] .nd-stage-hero {
+    grid-template-columns: auto minmax(0,1fr) !important;
+    border-radius: 24px !important;
+  }
+  .nd-app[dir="rtl"] .nd-stage-hero em {
+    grid-column: 1 / -1 !important;
+    justify-self: end !important;
+  }
+  .nd-app[dir="rtl"] .nd-slot-grid { grid-template-columns: 1fr !important; }
+  .nd-app[dir="rtl"] .nd-slot-card,
+  .nd-app[dir="rtl"] .nd-size-hero,
+  .nd-app[dir="rtl"] .nd-size-wide,
+  .nd-app[dir="rtl"] .nd-size-compact,
+  .nd-app[dir="rtl"] .nd-stage-concept .nd-size-hero,
+  .nd-app[dir="rtl"] .nd-stage-concept .nd-size-compact,
+  .nd-app[dir="rtl"] .nd-stage-concept .nd-size-wide,
+  .nd-app[dir="rtl"] .nd-stage-brand .nd-size-wide:first-child,
+  .nd-app[dir="rtl"] .nd-stage-brand .nd-size-compact,
+  .nd-app[dir="rtl"] .nd-stage-brand .nd-size-hero,
+  .nd-app[dir="rtl"] .nd-stage-brand .nd-size-wide:nth-child(4),
+  .nd-app[dir="rtl"] .nd-stage-website .nd-size-hero,
+  .nd-app[dir="rtl"] .nd-stage-website .nd-size-compact,
+  .nd-app[dir="rtl"] .nd-stage-website .nd-size-wide,
+  .nd-app[dir="rtl"] .nd-stage-marketing .nd-size-hero,
+  .nd-app[dir="rtl"] .nd-stage-marketing .nd-size-compact,
+  .nd-app[dir="rtl"] .nd-stage-marketing .nd-size-wide,
+  .nd-app[dir="rtl"] .nd-stage-creative .nd-size-hero,
+  .nd-app[dir="rtl"] .nd-stage-creative .nd-size-compact,
+  .nd-app[dir="rtl"] .nd-stage-creative .nd-size-wide,
+  .nd-app[dir="rtl"] .nd-slot-grid-overview .nd-size-wide:nth-child(1),
+  .nd-app[dir="rtl"] .nd-slot-grid-overview .nd-size-compact:nth-child(2),
+  .nd-app[dir="rtl"] .nd-slot-grid-overview .nd-size-wide:nth-child(3),
+  .nd-app[dir="rtl"] .nd-slot-grid-overview .nd-size-compact:nth-child(4) {
+    grid-column: 1 / -1 !important;
+  }
+}

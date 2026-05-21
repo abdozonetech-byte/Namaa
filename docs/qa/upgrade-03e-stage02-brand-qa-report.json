@@ -1,0 +1,57 @@
+{
+  "upgrade": "03E Stage 02 Brand Identity QA with Real Projects",
+  "status": "passed",
+  "validatedCases": [
+    {
+      "id": "ar_casablanca_agency",
+      "lang": "ar",
+      "category": "agency_service",
+      "project": "وكالة تسويق رقمية في الدار البيضاء"
+    },
+    {
+      "id": "ar_oujda_beauty",
+      "lang": "ar",
+      "category": "medical_beauty",
+      "project": "عيادة تجميل في وجدة"
+    },
+    {
+      "id": "fr_agadir_cleaning",
+      "lang": "fr",
+      "category": "cleaning_service",
+      "project": "Service de nettoyage à Agadir"
+    },
+    {
+      "id": "fr_fes_restaurant",
+      "lang": "fr",
+      "category": "restaurant_food",
+      "project": "Restaurant à Fès"
+    },
+    {
+      "id": "en_morocco_ecommerce",
+      "lang": "en",
+      "category": "ecommerce",
+      "project": "Morocco-wide e-commerce brand"
+    },
+    {
+      "id": "en_rabat_training",
+      "lang": "en",
+      "category": "education_training",
+      "project": "Training center in Rabat"
+    },
+    {
+      "id": "ar_tanger_real_estate",
+      "lang": "ar",
+      "category": "real_estate",
+      "project": "مشروع عقاري في طنجة"
+    }
+  ],
+  "checks": [
+    "dedicated Stage02BrandDashboard renderer",
+    "brand signal strip",
+    "3 logo direction cards",
+    "mockup studio surfaces",
+    "multilingual category profiles",
+    "client-facing note",
+    "internal wording hidden"
+  ]
+}

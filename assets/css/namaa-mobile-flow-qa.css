@@ -1,0 +1,118 @@
+/* Upgrade 28 — Full Mobile Flow QA
+   Final mobile stabilization layer for Landing → Popup → Factory → Dashboard flows. */
+:root{
+  --namaa-mobile-safe-bottom: max(14px, env(safe-area-inset-bottom));
+  --namaa-mobile-safe-top: max(10px, env(safe-area-inset-top));
+}
+html{scroll-behavior:smooth;overflow-x:hidden;}
+body{overflow-x:hidden;touch-action:manipulation;-webkit-tap-highlight-color:transparent;}
+img,svg,video,canvas{max-width:100%;}
+button,a,input,select,textarea{-webkit-tap-highlight-color:rgba(224,179,91,.18);}
+
+@media (max-width:991px){
+  body.namaa-mobile-menu-open,
+  body.nav-open,
+  body.namaa-chat-open,
+  body.voice-open{
+    overscroll-behavior:contain;
+  }
+  .site-header{top:0!important;}
+  .site-header .container,
+  .nav-container{
+    min-width:0;
+  }
+  .nav-menu,
+  .mobile-menu,
+  #navMenu{
+    max-width:calc(100vw - 24px)!important;
+    box-sizing:border-box;
+  }
+  body.nav-open #navMenu{
+    pointer-events:auto;
+  }
+  .hero,
+  .hero-section{
+    min-height:auto!important;
+  }
+  .hero-container,
+  .container{
+    width:min(100% - 28px, 1180px);
+  }
+  .hero-title,
+  .compact-hero-title{
+    overflow-wrap:normal;
+    word-break:normal;
+    text-wrap:balance;
+  }
+  html[dir="rtl"] .hero-title,
+  html[dir="rtl"] .compact-hero-title{
+    line-height:1.32!important;
+  }
+  .hero-idea-form,
+  .hero-input-wrap,
+  .hero-idea-input,
+  .hero-idea-submit{
+    max-width:100%;
+    min-width:0;
+  }
+  .hero-service-orbit,
+  .service-chip{
+    max-width:100%;
+  }
+  .namaa-chat-panel,
+  #namaaChatPanel{
+    left:12px!important;
+    right:12px!important;
+    bottom:calc(78px + var(--namaa-mobile-safe-bottom))!important;
+    width:auto!important;
+    max-width:none!important;
+    max-height:min(74dvh, 620px)!important;
+  }
+  .namaa-voice-panel{
+    left:12px!important;
+    right:12px!important;
+    bottom:calc(12px + var(--namaa-mobile-safe-bottom))!important;
+    width:auto!important;
+    max-width:none!important;
+    max-height:min(78dvh, 640px)!important;
+  }
+  .namaa-chat-float,
+  #namaaChatFloat{
+    right:max(14px, env(safe-area-inset-right))!important;
+    bottom:calc(18px + var(--namaa-mobile-safe-bottom))!important;
+  }
+  html[dir="rtl"] .namaa-chat-float,
+  html[dir="rtl"] #namaaChatFloat{
+    right:auto!important;
+    left:max(14px, env(safe-area-inset-left))!important;
+  }
+  .namaa-back-to-top,
+  #namaaBackToTop{
+    right:max(14px, env(safe-area-inset-right))!important;
+    bottom:calc(86px + var(--namaa-mobile-safe-bottom))!important;
+  }
+  html[dir="rtl"] .namaa-back-to-top,
+  html[dir="rtl"] #namaaBackToTop{
+    right:auto!important;
+    left:max(14px, env(safe-area-inset-left))!important;
+  }
+}
+
+@media (max-width:560px){
+  .hero-container,.container{width:min(100% - 22px, 1180px);}
+  .hero-actions-row,.hero-trust-list{gap:10px;}
+  .hero-trust-list span{white-space:normal;}
+  .namaa-chat-panel,#namaaChatPanel{bottom:calc(72px + var(--namaa-mobile-safe-bottom))!important;}
+}
+
+/* Utility states coordinated by the flow QA script */
+body.namaa-flow-modal-open{overflow:hidden;}
+body.namaa-flow-modal-open .namaa-chat-float,
+body.namaa-flow-modal-open #namaaChatFloat{z-index:80;}
+body.namaa-flow-modal-open.voice-open .namaa-chat-float,
+body.namaa-flow-modal-open.voice-open #namaaChatFloat{opacity:0;pointer-events:none;}
+
+@media (prefers-reduced-motion: reduce){
+  html{scroll-behavior:auto;}
+  *,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important;scroll-behavior:auto!important;}
+}

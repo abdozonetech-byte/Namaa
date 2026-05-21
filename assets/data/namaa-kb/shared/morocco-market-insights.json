@@ -1,0 +1,28 @@
+{
+  "id": "morocco-market-insights",
+  "description": "Reusable Morocco-focused qualitative context for fallback outputs. These are strategic observations, not exact statistics.",
+  "marketPrinciples": [
+    "Trust and clarity are often more important than complex features in early conversion.",
+    "WhatsApp remains a common conversion/contact path for local service businesses.",
+    "Mobile-first discovery is important for many consumer-facing projects.",
+    "Professional visual identity helps small businesses appear more credible online.",
+    "For B2B or premium services, LinkedIn and a strong website can support authority and credibility."
+  ],
+  "commonChannels": [
+    "Meta Ads",
+    "Instagram",
+    "Facebook",
+    "Google Search",
+    "TikTok",
+    "LinkedIn",
+    "WhatsApp",
+    "SEO"
+  ],
+  "cityLogic": {
+    "casablanca": "Competitive, commercial, high trust requirement, strong need for differentiation.",
+    "rabat": "Institutional and professional tone can perform well.",
+    "marrakech": "Visual identity, tourism/service angle, and premium presentation matter.",
+    "tanger": "Growth-oriented market with logistics, business, and service opportunities.",
+    "morocco": "Start broad, then validate by one city or one audience segment."
+  }
+}
